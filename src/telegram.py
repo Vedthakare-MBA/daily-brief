@@ -29,14 +29,22 @@ def chat_id(token: str) -> str:
     if cid:
         return cid
     # Fallback: whoever last messaged the bot (works if you sent /start in the last 24h)
+    me = _call(token, "getMe")
+    print(f"Telegram token belongs to bot @{me.get('username')} ({me.get('first_name')})")
+    hook = _call(token, "getWebhookInfo")
+    if hook.get("url"):
+        print("  webhook was set (it hides messages from the bot); removing it")
+        _call(token, "deleteWebhook")
     updates = _call(token, "getUpdates")
+    print(f"  messages waiting for the bot: {len(updates)}")
     for u in reversed(updates):
         msg = u.get("message") or u.get("edited_message") or {}
         if msg.get("chat", {}).get("id"):
             cid = str(msg["chat"]["id"])
             print(f"Telegram chat id found: {cid} (add it as the TELEGRAM_CHAT_ID secret to make this permanent)")
             return cid
-    raise RuntimeError("No chat found. Open your bot in Telegram, press Start (or send /start), then run again.")
+    raise RuntimeError(f"No chat found. Open @{me.get('username')} in Telegram (t.me/{me.get('username')}), "
+                       "press Start or send 'hi', then run again.")
 
 
 def build_messages(b: dict, sources: dict, archive_url: str | None, date_long: str, fallback=None) -> list[str]:
