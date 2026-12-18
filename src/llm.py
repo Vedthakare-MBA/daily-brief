@@ -9,7 +9,26 @@ import requests
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 # Tried in order; if Google renames/retires one, the next is used. Override with GEMINI_MODEL.
-DEFAULT_MODELS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
+DEFAULT_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+
+
+def _available_models(key: str) -> list[str]:
+    """Ask Google which Flash models this key can use right now (names change over time)."""
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                         headers={"x-goog-api-key": key}, timeout=30)
+        r.raise_for_status()
+        names = [m["name"].split("/", 1)[1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except Exception as exc:
+        print(f"  gemini: could not list models ({exc})")
+        return []
+    flash = [n for n in names if "flash" in n and not any(x in n for x in ("image", "tts", "audio", "live", "embedding"))]
+    # stable before preview, full before lite, newest version first
+    def rank(n):
+        ver = [int(x) for x in __import__("re").findall(r"(\d+(?:\.\d+)?)", n)[:1][0].split(".")] if any(c.isdigit() for c in n) else [0]
+        return ("preview" in n or "exp" in n, "lite" in n, [-v for v in ver])
+    return sorted(flash, key=rank)
 
 SCHEMA_HINT = """
 Return ONLY a JSON object with exactly these keys:
@@ -75,14 +94,19 @@ PAST WEEK DIGEST (for the quiz / continuity)
 
 def generate_brief(prompt: str) -> dict:
     key = os.environ["GEMINI_API_KEY"]
-    models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else DEFAULT_MODELS
+    models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else []
+    for m in DEFAULT_MODELS + _available_models(key):
+        if m not in models:
+            models.append(m)
+    models = models[:6]
+    print("  gemini models to try:", ", ".join(models))
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4},
     }
     last_err = None
     for model in models:
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 r = requests.post(API.format(model=model), json=body, timeout=180,
                                   headers={"x-goog-api-key": key})
@@ -102,5 +126,5 @@ def generate_brief(prompt: str) -> dict:
             except Exception as exc:
                 last_err = exc
                 print(f"  gemini: {model} attempt {attempt + 1} failed: {exc}")
-                time.sleep(15 * (attempt + 1))
+                time.sleep(20 * (attempt + 1))
     raise RuntimeError(f"Gemini failed: {last_err}")
