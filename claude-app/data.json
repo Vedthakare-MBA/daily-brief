@@ -1,0 +1,1769 @@
+{
+ "updated": "18 Dec 2026, 11:15 pm IST",
+ "edition": "Evening edition",
+ "date_long": "Friday, 18 December 2026",
+ "read_time": "about 20 minutes",
+ "ticker": [
+  [
+   "Nifty 50",
+   "25,728.55",
+   "+0.27%"
+  ],
+  [
+   "Sensex",
+   "83,654.40",
+   "+0.08%"
+  ],
+  [
+   "RBI repo",
+   "6.00%",
+   ""
+  ],
+  [
+   "BoJ",
+   "1.50%",
+   ""
+  ]
+ ],
+ "pages": {
+  "home": {
+   "kick": "Geopolitics and business",
+   "h": "India signs trade deals as the world fragments",
+   "p": "Three trade deals in four days, a fragile US–China truce, and tanker attacks in the Gulf. Below are the five global stories and five business stories every MBA student should know tonight."
+  },
+  "marketing": {
+   "kick": "Marketing and brands",
+   "h": "Quick commerce is becoming a media channel",
+   "p": "Ad money is following the 10-minute apps, brands are buying their way into new channels, and short-form video is asking for results."
+  },
+  "finance": {
+   "kick": "Finance, banking and markets",
+   "h": "Rates are going up in Mumbai and Tokyo",
+   "p": "The RBI minutes show a committee leaning hawkish, Japan is at a 31-year high, and the IPO pipeline is still busy into year-end."
+  },
+  "operations": {
+   "kick": "Operations and supply chain",
+   "h": "Dark stores and shipping lanes decide who wins",
+   "p": "Quick commerce is now a capital-heavy logistics business, and the Gulf is raising shipping costs for everyone."
+  },
+  "hr": {
+   "kick": "HR, talent and the workplace",
+   "h": "AI is reshaping entry-level hiring",
+   "p": "Campus offers for software roles are down, offers that need AI and quantitative skills are up, and business schools are rewriting their courses."
+  },
+  "strategy": {
+   "kick": "Strategy and competition",
+   "h": "Incumbents strike back across Indian markets",
+   "p": "Flipkart is catching up in quick commerce, older brands lead electric two-wheelers, and chip geopolitics is reshaping tech supply chains."
+  },
+  "glossary": {
+   "kick": "Sector vocabulary",
+   "h": "Speak the language of the sector you are interviewing for",
+   "p": "Every key term from tonight's stories, grouped by sector, with a plain definition and a line to use it in. Tap a term inside any story to see it there too."
+  },
+  "practice": {
+   "kick": "Concept, GD, case and quiz",
+   "h": "Turn tonight's news into interview answers",
+   "p": "One concept with a diagram, a GD topic with both sides, a case to crack, and a quiz on today's stories."
+  }
+ },
+ "stories": {
+  "home": [
+   [
+    "Geopolitics",
+    [
+     {
+      "n": "90.7%",
+      "l": "of Indian exports duty-free from day one",
+      "t": "India and the EU sign their free trade agreement",
+      "s": "India and the EU signed the FTA on 16 December, 19 years after talks began. It gives preferential access to 99.5% of Indian exports by value, and 90.7% go duty-free from day one. About $33 billion of labour-intensive exports, including textiles, leather and footwear, benefit straight away. Dairy, rice and wheat stay protected.",
+      "w": "It was India's third trade agreement in four days. In a GD, use it to show how India is diversifying away from the US.",
+      "src": [
+       [
+        "Business Today",
+        "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16"
+       ],
+       [
+        "The Wire",
+        "https://thewire.in/trade/india-eu-sign-free-trade-deal"
+       ]
+      ],
+      "d": "16 Dec",
+      "g": [
+       "fta",
+       "roo",
+       "tariffline"
+      ]
+     },
+     {
+      "n": "95%+",
+      "l": "of India–Canada trade gets tariff cuts",
+      "t": "India and Canada conclude their CEPA after 16 years",
+      "s": "The deal was finalised during PM Modi's visit to Ottawa on 12 December. Talks had broken down in 2023 after the killing of a Sikh activist in Canada.",
+      "w": "This is a diplomatic reset turned into an economic deal. Both sides want to hedge against US tariffs.",
+      "src": [
+       [
+        "Canadian Press",
+        "https://www.advisor.ca/economy/economic-indicators/canada-india-conclude-trade-talks-ink-defence-deal/"
+       ]
+      ],
+      "d": "12 Dec",
+      "g": [
+       "cepa",
+       "fta"
+      ]
+     },
+     {
+      "n": "10 Jan",
+      "l": "deadline for the US–China trade truce",
+      "t": "Trump and Xi dine for 2½ hours at the G20, but announce no truce extension",
+      "s": "China says the two sides agreed to cooperate on semiconductors. Neither side announced an extension of the truce, which expires on 10 January 2027.",
+      "w": "If the truce lapses, tariffs could return and Indian electronics exporters could gain as firms move supply out of China.",
+      "src": [
+       [
+        "Nation Thailand",
+        "https://nationthailand.com/business/trade/40074708"
+       ],
+       [
+        "Outlook",
+        "https://www.outlookindia.com/international/trump-xi-dinner-us-china-trade-rivalry-rare-earths-ai-taiwan"
+       ]
+      ],
+      "d": "15 Dec",
+      "g": [
+       "truce"
+      ]
+     },
+     {
+      "n": "$90",
+      "l": "Brent crude slips below this level",
+      "t": "Tanker attacks in Hormuz, yet oil prices fall",
+      "s": "Iran's Revolutionary Guards claimed several tankers hit mines in the Strait of Hormuz, and a Qatari LNG tanker was struck. Brent still slipped below $90 because traders now treat Hormuz as a chronic risk rather than a crisis.",
+      "w": "More than 40% of India's crude imports pass through Hormuz, which makes it a direct risk to inflation and the rupee.",
+      "src": [
+       [
+        "Oilprice.com",
+        "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html"
+       ],
+       [
+        "Outlook India",
+        "https://www.outlookindia.com/international/oil-trade-in-crisis-markets-anxious-as-attacks-escalate-at-strategically-crucial-strait-of-hormuz"
+       ]
+      ],
+      "d": "this week",
+      "g": [
+       "brent",
+       "cad"
+      ]
+     },
+     {
+      "n": "1.5%",
+      "l": "BoJ rate, highest since 1995",
+      "t": "Japan tightens policy and rewrites its security strategy",
+      "s": "The Bank of Japan raised its policy rate to 1.5%. Separately, PM Sanae Takaichi ordered a review of Japan's core security documents, as China steps up pressure around the Senkaku islands.",
+      "w": "Japan is a Quad partner and a large investor in Indian infrastructure. Its higher rates also make cheap yen funding (the \"carry trade\") less attractive.",
+      "src": [
+       [
+        "Jiji via Nation",
+        "https://www.nationthailand.com/news/world/40074498"
+       ],
+       [
+        "MD Weekly Briefing",
+        "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-14-december"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "carry",
+       "bp"
+      ]
+     }
+    ]
+   ],
+   [
+    "Business",
+    [
+     {
+      "n": "+3.1%",
+      "l": "Nifty PSU Bank index today",
+      "t": "PSU bank stocks rally on talk of 49% FDI",
+      "s": "Shares of public sector banks jumped on reports that the government may let foreign investors own up to 49% of them. The Nifty and Sensex closed higher for a second day.",
+      "w": "This is about cost of capital: foreign equity would replace government recapitalisation, with control questions attached.",
+      "src": [
+       [
+        "DSIJ",
+        "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-gains-68-points-sensex-rises-68-points-psu-bank-stocks-rally-313-61084"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "fdi",
+       "recap",
+       "gnpa",
+       "nim"
+      ]
+     },
+     {
+      "n": "₹1.5 L cr",
+      "l": "government target from its companies",
+      "t": "DIPAM plans to raise ₹1.5 lakh crore in FY27",
+      "s": "The money will come from stake sales, dividends and InvITs. It has already mobilised ₹1.03 lakh crore.",
+      "w": "Non-tax revenue like this helps the government hit its fiscal deficit target without raising taxes.",
+      "src": [
+       [
+        "Trade Brains",
+        "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-18-december-gift-nifty-signals-positive-opening-oil-india-reliance-and-tata-motors-in-focus-12920255"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "disinv",
+       "invit",
+       "fiscal"
+      ]
+     },
+     {
+      "n": "50,000",
+      "l": "jobs targeted by Gujarat's GCC policy",
+      "t": "Gujarat launches GCC 2.0 and fintech policies",
+      "s": "The state is targeting ₹20,000 crore of investment and more than 250 global capability centres (GCCs), the in-house offshore hubs that multinationals run in India.",
+      "w": "GCCs are a fast-growing source of MBA jobs in strategy, finance operations and analytics.",
+      "src": [
+       [
+        "Trade Brains",
+        "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-18-december-gift-nifty-signals-positive-opening-oil-india-reliance-and-tata-motors-in-focus-12920255"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "gcc"
+      ]
+     },
+     {
+      "n": "+30%",
+      "l": "Atomberg above its IPO price",
+      "t": "Atomberg lists at a rich valuation to legacy rivals",
+      "s": "The new-age fan and appliance maker rose as much as 49% on listing day before settling about 30% above its offer price, valued well above Havells and Orient Electric.",
+      "w": "The market pays a premium for a D2C (direct-to-consumer) brand with strong design and energy-efficiency positioning.",
+      "src": [
+       [
+        "Mint (via feed)",
+        "https://www.livemint.com/market/stock-market-news/"
+       ]
+      ],
+      "d": "this week",
+      "g": [
+       "listgain",
+       "pe",
+       "d2c"
+      ]
+     },
+     {
+      "n": "−10%",
+      "l": "Micron shares after guidance",
+      "t": "Micron's outlook knocks AI chip stocks",
+      "s": "Micron beat its current estimates but guided below hopes. Its shares fell more than 10% and pulled Nvidia and AMD down with them.",
+      "w": "When expectations are already priced in, guidance moves a stock more than the results themselves.",
+      "src": [
+       [
+        "Mint (via feed)",
+        "https://www.livemint.com/market/"
+       ]
+      ],
+      "d": "this week",
+      "g": [
+       "guidance"
+      ]
+     }
+    ]
+   ]
+  ],
+  "marketing": [
+   [
+    "Marketing",
+    [
+     {
+      "n": "₹6,000 cr",
+      "l": "projected 2026 ad spend on quick-commerce apps",
+      "t": "Quick commerce becomes India's newest ad medium",
+      "s": "Pitch Madison projects ad spend on quick-commerce apps at about ₹6,000 crore in 2026, up from about ₹4,000 crore in 2025.",
+      "w": "This is retail media: brands pay for visibility at the moment someone is buying. Expect a question on how it differs from search ads.",
+      "src": [
+       [
+        "ClickPost (Pitch Madison data)",
+        "https://www.clickpost.ai/blog/quick-commerce-statistics-india"
+       ]
+      ],
+      "d": "2026",
+      "g": [
+       "retailmedia",
+       "roas"
+      ]
+     },
+     {
+      "n": "Go Zero",
+      "l": "acquired by Kwality Wall's",
+      "t": "Kwality Wall's buys a low-calorie dessert brand",
+      "s": "The deal is an entry into quick commerce and healthier treats, and it also evens out the summer peak in ice-cream sales.",
+      "w": "Use it as an example of a portfolio and channel strategy, and of \"buy rather than build\".",
+      "src": [
+       [
+        "Mint (via feed)",
+        "https://www.livemint.com/companies/news/"
+       ]
+      ],
+      "d": "this week",
+      "g": [
+       "numdist",
+       "aov"
+      ]
+     },
+     {
+      "n": "Microdramas",
+      "l": "won the audience in 2026",
+      "t": "Brands now want results from short vertical series",
+      "s": "Microdramas, short episodic series made for phones, drew big audiences this year. Brands are now asking for measurable outcomes, not just reach.",
+      "w": "This is the classic brand-versus-performance marketing tension, moved to a new format.",
+      "src": [
+       [
+        "Social Samosa",
+        "https://www.socialsamosa.com/?attachment_id=63016"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "perf",
+       "cac"
+      ]
+     },
+     {
+      "n": "Grand Prix",
+      "l": "for Centerfruit at the Abby Awards",
+      "t": "Perfetti Van Melle breaks into an agency-heavy awards list",
+      "s": "Centerfruit's technology-led campaign won a rare Grand Prix for a brand at the 2026 Abby Awards.",
+      "w": "An in-house brand team winning against agencies is a talking point on how marketing work is organised.",
+      "src": [
+       [
+        "Campaign India",
+        "https://campaignindia.in/author/campaign-india-team-1"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "sov"
+      ]
+     },
+     {
+      "n": "7th",
+      "l": "edition of Vivo's #SwitchOff",
+      "t": "Vivo sticks with one campaign idea for seven years",
+      "s": "Vivo India launched the seventh edition of #SwitchOff, again urging families to put their phones away at dinner time.",
+      "w": "A phone brand telling people to use phones less is a lesson in brand purpose and the consistency of a long-running idea.",
+      "src": [
+       [
+        "Campaign India",
+        "https://www.campaignindia.in/latest/new-campaigns"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "purpose",
+       "sov"
+      ]
+     }
+    ]
+   ]
+  ],
+  "finance": [
+   [
+    "Finance",
+    [
+     {
+      "n": "5 : 1",
+      "l": "MPC vote for the 50 bp hike",
+      "t": "RBI minutes: five of six members voted for a 50 bp hike",
+      "s": "The RBI raised the repo rate to 6% on 4 December. Today's minutes show Governor Sanjay Malhotra among the five who voted for 50 bp, with Dr Nagesh Kumar voting for 25 bp. October CPI inflation of 6.1% breached the 6% upper limit.",
+      "w": "Expect costlier loans and higher FD rates. Know the trade-off: the RBI still forecasts 7.5% growth for FY27.",
+      "src": [
+       [
+        "RBI",
+        "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116"
+       ],
+       [
+        "Moneylife",
+        "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "repo",
+       "mpc",
+       "bp",
+       "cpi",
+       "realrate"
+      ]
+     },
+     {
+      "n": "1.5%",
+      "l": "Bank of Japan policy rate",
+      "t": "Japan's third hike of 2026, with more expected in 2027",
+      "s": "The rate path this year was 0.75%, then 1%, then 1.25% and now 1.5%. Economists expect further hikes next year.",
+      "w": "This is the yen carry trade: as Japanese rates rise, cheap yen funding unwinds and money can flow out of emerging markets such as India.",
+      "src": [
+       [
+        "KuCoin News",
+        "https://www.kucoin.com/blog/bank-of-japan-third-rate-hike-2026-interest-rate-1-5-percent"
+       ],
+       [
+        "Nation Thailand",
+        "https://www.nationthailand.com/news/world/40074498"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "carry",
+       "bp"
+      ]
+     },
+     {
+      "n": "₹1,100 cr",
+      "l": "Anjali Labtech IPO size",
+      "t": "The IPO pipeline stays busy into year-end",
+      "s": "Carlsberg India's IPO was 80% subscribed on day one. Silverton Industries' ₹425 crore issue reached 2.21 times by day two. Anjali Labtech opened a ₹1,100 crore issue priced at ₹512–539.",
+      "w": "Learn the terms: subscription multiple, offer for sale (OFS) versus fresh issue, and the categories of investor.",
+      "src": [
+       [
+        "India IPO",
+        "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-18th-december-2026"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "ofs",
+       "sub",
+       "listgain"
+      ]
+     },
+     {
+      "n": "Series A",
+      "l": "for Chennai's InCore Semiconductors",
+      "t": "Peak XV backs a Chennai RISC-V chip-design startup",
+      "s": "InCore raised an undisclosed Series A to expand its RISC-V and AI chip intellectual property.",
+      "w": "Deep-tech VC is scarce: first-time funding for Indian deep-tech startups fell 53% in 2026, so any round stands out.",
+      "src": [
+       [
+        "India IPO",
+        "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-18th-december-2026"
+       ],
+       [
+        "SaveDelete",
+        "https://savedelete.com/news/archive/2026/12/18/"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "seriesa",
+       "deeptech"
+      ]
+     },
+     {
+      "n": "Ad code",
+      "l": "SEBI rules now cover finfluencers",
+      "t": "SEBI's ad code now governs finfluencers",
+      "s": "SEBI's Common Advertisement Code, notified in October, applies to brokers, mutual funds and advisers. Celebrity endorsements, including big influencers, need prior approval.",
+      "w": "This sits where compliance meets marketing. It is a likely question for anyone heading into BFSI marketing.",
+      "src": [
+       [
+        "exchange4media",
+        "https://www.exchange4media.com/marketing-news/sebi-relaxes-advertising-norms-keeps-celebrity-endorsements-under-prior-approval-158597.html"
+       ],
+       [
+        "Fox Mandal",
+        "https://foxmandal.in/news/inside-sebis-new-common-advertisement-code/"
+       ]
+      ],
+      "d": "context",
+      "g": [
+       "finfl"
+      ]
+     }
+    ]
+   ]
+  ],
+  "operations": [
+   [
+    "Operations & SCM",
+    [
+     {
+      "n": "46.6%",
+      "l": "Blinkit's share of quick-commerce orders",
+      "t": "Blinkit leads on orders, Zepto on orders per store",
+      "s": "Blinkit has about 2.5 million orders a day, Zepto about 1.75 million and Instamart about 1.13 million. Only Blinkit reports positive adjusted EBITDA. New Year's Eve is the industry's peak stress test.",
+      "w": "Orders per dark store is the throughput metric to know. It drives fixed-cost absorption.",
+      "src": [
+       [
+        "Business Today",
+        "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12"
+       ]
+      ],
+      "d": "12 Dec",
+      "g": [
+       "darkstore",
+       "throughput",
+       "ebitda",
+       "fill"
+      ]
+     },
+     {
+      "n": "₹2.5 cr",
+      "l": "capex per dark store, up from ₹1 cr",
+      "t": "Quick commerce turns capital-intensive",
+      "s": "UBS estimates that leading players now spend about ₹2.5 crore per dark store, up from ₹1 crore two years ago, on larger and more automated sites.",
+      "w": "Bigger stores mean a wider range of products and higher order values, at the cost of a longer payback period.",
+      "src": [
+       [
+        "Asianet / ANI",
+        "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc"
+       ]
+      ],
+      "d": "2 Dec",
+      "g": [
+       "capex",
+       "payback",
+       "sku"
+      ]
+     },
+     {
+      "n": "Tankers",
+      "l": "policy bends to keep crude flowing",
+      "t": "India eases its ban on Chinese tankers as freight costs climb",
+      "s": "A government order dated 7 December relaxed restrictions on Chinese-linked tankers, at the petroleum ministry's request, as shipping costs climbed amid the Gulf attacks.",
+      "w": "Supply-chain resilience means trading off security against cost. Here policy bent to keep crude flowing.",
+      "src": [
+       [
+        "Oilprice.com",
+        "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "landed",
+       "brent"
+      ]
+     },
+     {
+      "n": "Budget 2027",
+      "l": "logistics industry wish list",
+      "t": "Logistics firms ask for multimodal networks and cheaper finance",
+      "s": "The industry wants stronger rail, road and port links, simpler tax rules and affordable financing in the next Union Budget.",
+      "w": "India's logistics cost as a share of GDP is a classic GD and case data point. Link it to PM Gati Shakti.",
+      "src": [
+       [
+        "BW Businessworld",
+        "https://www.businessworld.in/"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "multimodal",
+       "otif"
+      ]
+     },
+     {
+      "n": "Kanpur",
+      "l": "planned hub for drone components",
+      "t": "India plans a drone-parts manufacturing hub to cut reliance on China",
+      "s": "The planned Kanpur hub would make military drone components in India rather than importing Chinese parts.",
+      "w": "This is \"China+1\" and supplier de-risking in a defence supply chain, and an example of localisation versus cost.",
+      "src": [
+       [
+        "SaveDelete",
+        "https://savedelete.com/news/archive/2026/12/18/"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "china1"
+      ]
+     }
+    ]
+   ]
+  ],
+  "hr": [
+   [
+    "HR & People",
+    [
+     {
+      "n": "−30%",
+      "l": "software engineer offers at IIT Bombay",
+      "t": "AI cuts classic software roles at IIT placements",
+      "s": "Offers for software development engineers at IIT Bombay are down about 30% on last year, while AI, data and quantitative roles are holding up.",
+      "w": "Skills-based hiring is real: recruiters want AI fluency, not just a degree. This applies to MBA roles too.",
+      "src": [
+       [
+        "OffCampusJobs4U",
+        "https://offcampusjobs4u.com/india-job-market-today-6-dec-2026/"
+       ],
+       [
+        "Careers360",
+        "https://news.careers360.com/iit-placements-2026-tough-fewer-big-tech-google-microsoft-criteria-ai-startups-b-tech-jobs-kanpur-kgp-delhi-bombay-madras-package"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "skillsbased"
+      ]
+     },
+     {
+      "n": "40,000",
+      "l": "tech professionals lost jobs, Jan–Nov 2026",
+      "t": "TeamLease counts 40,000 tech job losses this year",
+      "s": "TeamLease estimates about 40,000 tech professionals lost their jobs in the first 11 months of 2026, though \"silent layoffs\" (quiet exits without announcements) are falling.",
+      "w": "TeamLease calls this a structural, not cyclical, correction. That is a useful line in a GD on AI and jobs.",
+      "src": [
+       [
+        "OffCampusJobs4U",
+        "https://offcampusjobs4u.com/india-job-market-today-6-dec-2026/"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "silent",
+       "reskill"
+      ]
+     },
+     {
+      "n": "817",
+      "l": "offers on day one at IIT Kanpur, a record",
+      "t": "Placements open strong but selective",
+      "s": "IIT Kanpur logged its highest-ever day-one tally, with pre-placement offers making up about 40% of it. Recruiters are picky, and median pay is rising while offer numbers stagnate.",
+      "w": "Converting an internship into a pre-placement offer (PPO) is becoming the main route in. That is relevant to your summer internship.",
+      "src": [
+       [
+        "CareerIndia",
+        "https://www.careerindia.com/news/iit-placements-2026-agentic-ai-and-quant-roles-driving-crore-plus-offers-over-software-jobs-011-69729.html"
+       ],
+       [
+        "ThePrint",
+        "https://theprint.in/india/education/iit-placements-start-strong-but-stagnant-offers-cast-shadow-as-jobs-market-turns-selective/3122230/"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "ppo",
+       "ctc"
+      ]
+     },
+     {
+      "n": "1,000",
+      "l": "employees cut by Livspace",
+      "t": "Startups restructure around AI",
+      "s": "Livspace laid off 1,000 employees amid an AI push, one of the biggest startup workforce resets of 2026.",
+      "w": "Change management and redeployment versus layoffs is a core HR strategy question.",
+      "src": [
+       [
+        "Inc42",
+        "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/"
+       ]
+      ],
+      "d": "2026",
+      "g": [
+       "reskill",
+       "attrition"
+      ]
+     },
+     {
+      "n": "AI-fluent",
+      "l": "the new baseline for managers",
+      "t": "Business schools revamp the PGDM for AI",
+      "s": "IMI's CEO says the future manager must be AI-fluent but distinctly human in approach, as B-schools rework their curricula.",
+      "w": "Prepare a clear answer to \"How do you use AI in your work?\", with an example.",
+      "src": [
+       [
+        "Careers360",
+        "https://news.careers360.com/iit-placements-2026-tough-fewer-big-tech-google-microsoft-criteria-ai-startups-b-tech-jobs-kanpur-kgp-delhi-bombay-madras-package/amp"
+       ]
+      ],
+      "d": "Nov",
+      "g": [
+       "skillsbased",
+       "evp"
+      ]
+     }
+    ]
+   ]
+  ],
+  "strategy": [
+   [
+    "Strategy",
+    [
+     {
+      "n": "627 vs 615",
+      "l": "dark stores in top 10 cities, Flipkart vs Instamart",
+      "t": "Flipkart Minutes overtakes Swiggy Instamart",
+      "s": "Flipkart, a late entrant, now has more dark stores than Instamart in India's top 10 quick-commerce cities, behind Blinkit (969) and Zepto (828).",
+      "w": "A late mover with deep pockets can catch up fast. That is a lesson on first-mover advantage and barriers to entry.",
+      "src": [
+       [
+        "Outlook Business",
+        "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities"
+       ]
+      ],
+      "d": "2026",
+      "g": [
+       "mktshare",
+       "fma",
+       "darkstore"
+      ]
+     },
+     {
+      "n": "1.4 mn",
+      "l": "electric two-wheelers sold in FY26",
+      "t": "Legacy brands win the electric two-wheeler race",
+      "s": "Sales grew 22% in FY26, led by TVS, Bajaj, Ather and Hero Vida, while Ola Electric lost share over after-sales and reliability concerns.",
+      "w": "Distribution and service networks beat first-mover hype: a case of incumbents' complementary assets.",
+      "src": [
+       [
+        "Autocar Pro",
+        "https://www.autocarpro.in/analysis-sales/record-14-million-electric-2ws-sold-in-fy2026-command-57-share-of-india-ev-market-131938"
+       ],
+       [
+        "CleanTechnica",
+        "https://cleantechnica.com/2026/04/22/indias-electric-two-wheeler-market-surpassed-targets-in-1st-quarter/"
+       ]
+      ],
+      "d": "FY26",
+      "g": [
+       "fma",
+       "moat"
+      ]
+     },
+     {
+      "n": "Chips",
+      "l": "the new trade battlefield",
+      "t": "China shifts chip spending to domestic suppliers",
+      "s": "After Nvidia's export-control scandal, China's tech giants are moving 2027 chip budgets to domestic suppliers, even as Trump signals more chip exports.",
+      "w": "Geopolitics as a strategic risk: supplier concentration, export controls and decoupling.",
+      "src": [
+       [
+        "MD Weekly Briefing",
+        "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-7-december"
+       ]
+      ],
+      "d": "Dec",
+      "g": [
+       "china1"
+      ]
+     },
+     {
+      "n": "−53%",
+      "l": "deep-tech startups getting first funding",
+      "t": "Indian deep tech faces a funding gap",
+      "s": "The number of Indian deep-tech startups raising their first investment fell 53% in 2026.",
+      "w": "Long R&D cycles clash with VC fund timelines. Know how patient capital and government funds fill the gap.",
+      "src": [
+       [
+        "SaveDelete",
+        "https://savedelete.com/news/archive/2026/12/18/"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "deeptech",
+       "patient",
+       "seriesa"
+      ]
+     },
+     {
+      "n": "2026",
+      "l": "a mixed year for India's top groups",
+      "t": "Ambani and Adani gain in 2026 while Tata struggles",
+      "s": "A year-end review ranks Reliance and Adani as 2026's winners among India's big conglomerates, and calls it a year to forget for the Tata Group.",
+      "w": "Conglomerate strategy: capital allocation across businesses, and when diversification helps or hurts.",
+      "src": [
+       [
+        "SaveDelete",
+        "https://savedelete.com/news/archive/2026/12/18/"
+       ]
+      ],
+      "d": "18 Dec",
+      "g": [
+       "conglom",
+       "moat"
+      ]
+     }
+    ]
+   ]
+  ]
+ },
+ "frameworks": {
+  "home": [
+   {
+    "n": "PESTEL",
+    "w": "A checklist for scanning the outside forces acting on a country, industry or company. It is the fastest way to give a GD answer structure.",
+    "st": [
+     "Political",
+     "Economic",
+     "Social",
+     "Technological",
+     "Environmental",
+     "Legal"
+    ],
+    "e": "India–EU FTA. Political: diversifying away from the US. Economic: 90.7% of exports duty-free from day one. Social: jobs in textiles, leather and footwear. Legal: rules of origin decide who qualifies. Environmental: EU carbon rules stay a friction point.",
+    "s": "\"Let me look at this FTA through PESTEL. The economic gain is clear, but the legal and environmental fine print will decide how much of it we capture.\""
+   },
+   {
+    "n": "Second-order thinking",
+    "w": "Ask \"and then what?\" two or three times. Interviewers love candidates who trace the chain of effects rather than stopping at the headline.",
+    "st": [
+     "Event",
+     "First effect",
+     "Second effect",
+     "Who wins or loses"
+    ],
+    "e": "Hormuz tanker attacks → higher freight and insurance → costlier crude imports → inflation pressure → the RBI stays hawkish → higher loan EMIs for Indian households.",
+    "s": "\"The first-order effect is oil. The second-order effect is on the RBI, and that reaches every borrower in India.\""
+   },
+   {
+    "n": "Trade creation vs trade diversion",
+    "w": "A trade deal can create new trade (more efficient producers win) or just divert it from a cheaper non-member. Good FTAs do more of the first.",
+    "st": [
+     "Who gains access",
+     "Who loses share",
+     "Net effect"
+    ],
+    "e": "Indian textiles get zero duty in the EU, so they can win share from Bangladesh and Vietnam. That diverts trade towards India rather than adding to the total.",
+    "s": "\"For India this is trade diversion in our favour, but only if our exporters can meet EU quality standards at scale.\""
+   },
+   {
+    "n": "Priced in: expectations vs results",
+    "w": "Markets move on surprises, not on news. A good result can still send a stock down if the market expected more.",
+    "st": [
+     "What was expected",
+     "What came out",
+     "The gap moves the price"
+    ],
+    "e": "Micron beat its current estimates, but its guidance fell short of hopes, so the shares fell more than 10%.",
+    "s": "\"The stock didn't fall on bad results; it fell on a gap between expectations and guidance.\""
+   }
+  ],
+  "marketing": [
+   {
+    "n": "STP: segment, target, position",
+    "w": "The core marketing framework. Split the market into segments, pick the one to serve, then decide what you want to mean to that buyer.",
+    "st": [
+     "Segment",
+     "Target",
+     "Position"
+    ],
+    "e": "Kwality Wall's and Go Zero. Segment: health-conscious urban dessert buyers. Target: quick-commerce shoppers ordering late at night. Position: guilt-free indulgence, which an ice-cream brand alone can't credibly claim.",
+    "s": "\"Kwality Wall's bought a position it could not build on its own: guilt-free indulgence.\""
+   },
+   {
+    "n": "Ansoff matrix",
+    "w": "Four growth routes: market penetration, market development, product development and diversification. Each carries more risk than the last.",
+    "st": [
+     "Existing product, existing market",
+     "New market",
+     "New product",
+     "Both new"
+    ],
+    "e": "Go Zero is product development: a new product for existing dessert buyers. Selling through quick commerce adds a new channel, which is market development.",
+    "s": "\"On Ansoff this is product development with lower risk, because they acquired a brand that is already proven.\""
+   },
+   {
+    "n": "Brand vs performance (the 60:40 rule)",
+    "w": "Research by Binet and Field suggests that about 60% of spend on long-term brand building and 40% on short-term activation works best for most categories.",
+    "st": [
+     "Brand: memory and pricing power",
+     "Performance: clicks and sales now",
+     "Balance the two"
+    ],
+    "e": "Brands now want measurable results from microdramas, and ₹6,000 crore is flowing into ads on quick-commerce apps. Both pull spend towards performance.",
+    "s": "\"If all the money goes to performance, brands win this quarter but lose pricing power over time.\""
+   },
+   {
+    "n": "Brand purpose and consistency",
+    "w": "A long-running idea compounds over time. Purpose works when it is credible and consistent, not a one-off stunt.",
+    "st": [
+     "A clear belief",
+     "Proof through actions",
+     "Repetition over years"
+    ],
+    "e": "Vivo's #SwitchOff is in its 7th edition. A phone brand asking families to put phones down at dinner works because it has stuck with the idea for years.",
+    "s": "\"Consistency is what turned Vivo's purpose campaign from a gimmick into a brand asset.\""
+   }
+  ],
+  "finance": [
+   {
+    "n": "Real interest rate",
+    "w": "The real interest rate is the policy rate minus inflation. It tells you whether money is actually tight or loose.",
+    "st": [
+     "Policy rate",
+     "minus inflation",
+     "= real rate"
+    ],
+    "e": "Repo rate 6.0% minus October CPI of 6.1% gives a real rate of about −0.1%. Money is still slightly loose, which explains why five of six MPC members wanted a full 50 bp hike.",
+    "s": "\"Even after the hike, real rates are roughly zero, so the RBI may not be done.\""
+   },
+   {
+    "n": "Carry trade and the impossible trinity",
+    "w": "Investors borrow in a low-rate currency to invest in higher-yielding ones. Separately, the impossible trinity says no country can have a fixed exchange rate, free capital flows and an independent monetary policy all at once.",
+    "st": [
+     "Borrow cheap (yen)",
+     "Invest high (EM assets)",
+     "Unwinds when the rate gap narrows"
+    ],
+    "e": "The BoJ's move to 1.5% narrows the gap, so yen-funded positions in markets like India can be pulled out.",
+    "s": "\"Tokyo's hike matters for Dalal Street through the carry trade, not through trade flows.\""
+   },
+   {
+    "n": "IPO toolkit",
+    "w": "Know the vocabulary: a fresh issue raises money for the company, while an offer for sale (OFS) lets existing holders cash out. The subscription multiple measures demand, and a listing gain often reflects deliberate underpricing.",
+    "st": [
+     "Fresh issue vs OFS",
+     "Subscription (×)",
+     "Price band",
+     "Listing gain"
+    ],
+    "e": "Atomberg settled about 30% above its IPO price, which means money was left on the table. Silverton's issue was 2.21 times subscribed by day two.",
+    "s": "\"A 30% listing pop shows strong demand, but it also means the company could have raised more.\""
+   },
+   {
+    "n": "Relative valuation",
+    "w": "Value a company by comparing its multiples (P/E, EV/EBITDA) with those of its peers. A premium has to be justified by faster growth, higher margins or a stronger moat.",
+    "st": [
+     "Pick peers",
+     "Compare multiples",
+     "Explain the premium"
+    ],
+    "e": "Atomberg trades at a much higher multiple than Havells and Orient Electric. The bet is on D2C growth and energy-efficient design.",
+    "s": "\"The premium is a growth bet. If growth slows, the multiple compresses fast.\""
+   }
+  ],
+  "operations": [
+   {
+    "n": "Unit economics of a dark store",
+    "w": "Contribution per order × orders per day must cover the store's fixed costs, and in time pay back its capex.",
+    "st": [
+     "Orders/day",
+     "× contribution per order",
+     "− fixed costs",
+     "Payback on capex"
+    ],
+    "e": "Zepto gets the most orders per store, while Blinkit is the only player with positive adjusted EBITDA. With capex now about ₹2.5 crore per store, throughput decides the payback period.",
+    "s": "\"In quick commerce, orders per store is the number that turns capex into profit.\""
+   },
+   {
+    "n": "Safety stock and service level",
+    "w": "Safety stock is extra inventory held against demand spikes. A higher service level needs disproportionately more stock, which is a cost trade-off.",
+    "st": [
+     "Forecast demand",
+     "Measure variability",
+     "Choose service level",
+     "Set safety stock"
+    ],
+    "e": "New Year's Eve is quick commerce's peak: last year Blinkit and Zomato together handled more than 75 lakh orders. Running out of stock means lost baskets, but small dark stores have little space.",
+    "s": "\"The trade-off is stock-outs against holding cost, and in a dark store, space is the binding constraint.\""
+   },
+   {
+    "n": "Resilience vs efficiency (China+1)",
+    "w": "Lean supply chains are cheap but fragile. Diversifying suppliers and making locally costs more but cuts risk.",
+    "st": [
+     "Map single points of failure",
+     "Dual-source",
+     "Localise the critical parts",
+     "Accept a cost premium"
+    ],
+    "e": "The Kanpur drone-parts hub reduces reliance on China. Easing the ban on Chinese tankers shows the opposite trade-off: cost won when shipping became expensive.",
+    "s": "\"Resilience is insurance. The question is how much premium a business is willing to pay.\""
+   },
+   {
+    "n": "Logistics cost as a share of GDP",
+    "w": "India's logistics costs are high compared with leading economies. Multimodal transport, port links and digital tracking bring them down.",
+    "st": [
+     "Modal mix (road, rail, sea)",
+     "Turnaround time",
+     "Infrastructure",
+     "Policy (Gati Shakti)"
+    ],
+    "e": "For Budget 2027, the logistics industry is asking for multimodal networks, port infrastructure and cheaper financing.",
+    "s": "\"Lower logistics costs make every FTA we sign more valuable, because exports become price-competitive.\""
+   }
+  ],
+  "hr": [
+   {
+    "n": "Skills-based hiring",
+    "w": "Hire for demonstrated skills rather than degrees or titles. It widens the talent pool and fits jobs that change fast.",
+    "st": [
+     "Define the skills",
+     "Assess with work samples",
+     "Hire",
+     "Reskill continuously"
+    ],
+    "e": "Software engineer offers at IIT Bombay are down about 30%, while AI, data and quantitative roles are holding up.",
+    "s": "\"The degree gets you shortlisted; demonstrated AI skills get you hired.\""
+   },
+   {
+    "n": "Change management (ADKAR)",
+    "w": "A five-step model for helping people through change: Awareness, Desire, Knowledge, Ability, Reinforcement. Most change fails at the people stage, not the strategy stage.",
+    "st": [
+     "Awareness",
+     "Desire",
+     "Knowledge",
+     "Ability",
+     "Reinforcement"
+    ],
+    "e": "Livspace cut 1,000 jobs during its AI push. The question is whether it reskilled and redeployed staff first, or only cut.",
+    "s": "\"AI adoption is a change-management problem before it is a technology problem.\""
+   },
+   {
+    "n": "Employer value proposition (EVP)",
+    "w": "Why should a top candidate join you rather than a rival? It covers pay, growth, culture, brand and purpose.",
+    "st": [
+     "Pay",
+     "Growth",
+     "Culture",
+     "Brand"
+    ],
+    "e": "Gujarat's GCC policy targets 50,000 jobs, so GCCs will compete hard for talent. At IIT Kanpur, about 40% of day-one offers were PPOs, which shows internships are now the hiring pipeline.",
+    "s": "\"Treat the internship as a 10-week interview. PPOs are now the main hiring channel.\""
+   },
+   {
+    "n": "Structural vs cyclical unemployment",
+    "w": "Cyclical job losses come back when the economy recovers. Structural losses do not, because the skills themselves are no longer needed.",
+    "st": [
+     "Cyclical: demand falls",
+     "Structural: skills become obsolete",
+     "Fix: reskilling"
+    ],
+    "e": "TeamLease counts about 40,000 tech job losses this year and calls it a structural correction driven by AI, not a cyclical one.",
+    "s": "\"If it is structural, waiting for the cycle won't help; reskilling will.\""
+   }
+  ],
+  "strategy": [
+   {
+    "n": "Porter's Five Forces",
+    "w": "Analyses how attractive an industry is through five forces: rivalry, the threat of new entrants, buyer power, supplier power and substitutes.",
+    "st": [
+     "Rivalry",
+     "New entrants",
+     "Buyer power",
+     "Supplier power",
+     "Substitutes"
+    ],
+    "e": "In quick commerce, rivalry is intense (Flipkart Minutes now has more stores than Instamart). Entry barriers only stop small players, buyers switch apps easily, and brands are gaining power by selling as advertisers too.",
+    "s": "\"Five Forces says quick commerce is structurally tough, so only scale players like Blinkit make money.\""
+   },
+   {
+    "n": "First mover vs fast follower",
+    "w": "Moving first brings learning and brand recall. Following fast lets a company copy what works and avoid early mistakes.",
+    "st": [
+     "Pioneer advantages",
+     "Follower advantages",
+     "What decides it: capital and assets"
+    ],
+    "e": "Flipkart entered quick commerce late and caught up with deep pockets. In electric two-wheelers, early leader Ola lost share to TVS and Bajaj.",
+    "s": "\"First-mover advantage is overrated when followers bring capital, distribution and service.\""
+   },
+   {
+    "n": "Complementary assets (Teece)",
+    "w": "Innovators often lose to incumbents who own the complementary assets needed to sell the innovation: distribution, service, brand and manufacturing.",
+    "st": [
+     "Core innovation",
+     "Complementary assets",
+     "Who captures the value"
+    ],
+    "e": "Legacy brands lead electric two-wheeler sales. Their dealer and service networks beat Ola's early tech lead after customers complained about after-sales service.",
+    "s": "\"In EVs the winner wasn't the best battery; it was the best service network.\""
+   },
+   {
+    "n": "BCG matrix and capital allocation",
+    "w": "The BCG matrix sorts a portfolio into stars, cash cows, question marks and dogs. A conglomerate wins by moving cash from cows to stars.",
+    "st": [
+     "Stars",
+     "Cash cows",
+     "Question marks",
+     "Dogs"
+    ],
+    "e": "The year-end review ranks Reliance and Adani as 2026's winners and calls it a year to forget for the Tata Group. Discuss which units fund which bets.",
+    "s": "\"Conglomerates live or die on capital allocation, meaning how fast they feed stars and exit dogs.\""
+   }
+  ]
+ },
+ "glossary": {
+  "fta": [
+   0,
+   "FTA",
+   "Free trade agreement",
+   "A deal in which two countries cut or remove tariffs on most goods traded between them.",
+   "\"The FTA helps labour-intensive exporters most, because tariffs there were highest.\""
+  ],
+  "cepa": [
+   0,
+   "CEPA",
+   "Comprehensive economic partnership agreement",
+   "A broader FTA that also covers services, investment and mobility, not just goods.",
+   "\"A CEPA goes beyond tariffs, so services and investment rules matter as much.\""
+  ],
+  "roo": [
+   0,
+   "Rules of origin",
+   "",
+   "Criteria a product must meet to count as \"made in\" a partner country and get the lower duty. They stop third countries routing goods through.",
+   "\"Strict rules of origin will decide how much of the FTA's benefit is real.\""
+  ],
+  "tariffline": [
+   0,
+   "Tariff line",
+   "",
+   "One product category in a country's customs schedule. Deals are measured by the share of tariff lines covered and by the share of trade value.",
+   "\"Coverage by trade value matters more than the count of tariff lines.\""
+  ],
+  "truce": [
+   0,
+   "Trade truce",
+   "",
+   "A temporary agreement to pause tariff increases while talks continue.",
+   "\"A truce buys time, but businesses can't plan multi-year supply chains on it.\""
+  ],
+  "brent": [
+   0,
+   "Brent crude",
+   "",
+   "The global benchmark oil price. India imports most of its crude, so its import bill and inflation move with Brent.",
+   "\"Every sustained rise in Brent widens our import bill and pressures the rupee.\""
+  ],
+  "cad": [
+   0,
+   "CAD",
+   "Current account deficit",
+   "When a country pays more abroad for goods, services and income than it earns. Oil price spikes widen India's.",
+   "\"Higher oil widens the CAD, which weakens the rupee.\""
+  ],
+  "fiscal": [
+   0,
+   "Fiscal deficit",
+   "",
+   "Government spending minus revenue (excluding borrowing), usually shown as a % of GDP.",
+   "\"Disinvestment proceeds help close the fiscal deficit without new taxes.\""
+  ],
+  "disinv": [
+   0,
+   "Disinvestment",
+   "",
+   "The government selling part of its stake in public sector companies.",
+   "\"Disinvestment is about both revenue and efficiency.\""
+  ],
+  "fdi": [
+   0,
+   "FDI",
+   "Foreign direct investment",
+   "A foreign investor taking a lasting ownership stake in a business, usually 10% or more, with some influence over it.",
+   "\"FDI brings capital and know-how, but raises control questions in strategic sectors.\""
+  ],
+  "repo": [
+   1,
+   "Repo rate",
+   "",
+   "The rate at which the RBI lends to banks overnight. It is India's main policy rate.",
+   "\"A higher repo rate feeds into loan rates through monetary transmission.\""
+  ],
+  "mpc": [
+   1,
+   "MPC",
+   "Monetary Policy Committee",
+   "The six-member RBI committee that sets the repo rate. Its target is 4% CPI inflation within a 2–6% band.",
+   "\"The MPC's 5–1 vote shows how worried it is about inflation.\""
+  ],
+  "bp": [
+   1,
+   "Basis point (bp)",
+   "",
+   "One hundredth of a percentage point. 50 bp = 0.50 percentage points.",
+   "\"A 50 bp hike is a strong signal; most moves are 25 bp.\""
+  ],
+  "cpi": [
+   1,
+   "CPI inflation",
+   "Consumer price index",
+   "The yearly change in the prices of a typical consumer basket. It is the RBI's target measure.",
+   "\"CPI above 6% breaches the upper limit of the RBI's band.\""
+  ],
+  "realrate": [
+   1,
+   "Real interest rate",
+   "",
+   "The interest rate minus inflation. A negative real rate means money is still cheap.",
+   "\"With repo at 6% and CPI at 6.1%, real rates are about zero.\""
+  ],
+  "carry": [
+   1,
+   "Carry trade",
+   "",
+   "Borrowing in a low-interest currency, such as the yen, to invest in higher-yielding assets elsewhere.",
+   "\"A BoJ hike can unwind the carry trade and pull money out of India.\""
+  ],
+  "nim": [
+   1,
+   "NIM",
+   "Net interest margin",
+   "Interest earned minus interest paid, as a % of interest-earning assets. It is a bank's core profit engine.",
+   "\"Rate hikes can widen NIMs if loans reprice faster than deposits.\""
+  ],
+  "gnpa": [
+   1,
+   "GNPA",
+   "Gross non-performing assets",
+   "Loans more than 90 days overdue, as a % of total loans. It is the main gauge of a bank's asset quality.",
+   "\"Low GNPA makes PSU banks more attractive to foreign investors.\""
+  ],
+  "casa": [
+   1,
+   "CASA ratio",
+   "Current account savings account",
+   "The share of deposits held in current and savings accounts. This is cheap funding, so a higher CASA usually means a better NIM.",
+   "\"A strong CASA franchise is a bank's cheapest source of money.\""
+  ],
+  "recap": [
+   1,
+   "Recapitalisation",
+   "",
+   "Injecting fresh capital into a bank so it meets capital rules. For PSU banks this has usually come from the government.",
+   "\"Foreign equity could replace taxpayer-funded recapitalisation.\""
+  ],
+  "ofs": [
+   1,
+   "OFS vs fresh issue",
+   "Offer for sale",
+   "In an OFS, existing shareholders sell and the money goes to them. In a fresh issue, new shares are created and the money goes to the company.",
+   "\"A mostly-OFS IPO means insiders are cashing out, not funding growth.\""
+  ],
+  "sub": [
+   1,
+   "Subscription multiple",
+   "",
+   "Bids received divided by shares on offer. 2.2× means demand was more than twice the supply.",
+   "\"A high retail subscription shows hype; a high institutional one shows conviction.\""
+  ],
+  "listgain": [
+   1,
+   "Listing gain",
+   "",
+   "How far the first trading price is above the IPO price. A big gain means the issue was priced low.",
+   "\"A 30% listing gain means money was left on the table.\""
+  ],
+  "pe": [
+   1,
+   "P/E ratio",
+   "Price to earnings",
+   "Share price divided by earnings per share. It shows how much investors pay for each rupee of profit.",
+   "\"A premium P/E is a bet on faster growth.\""
+  ],
+  "seriesa": [
+   1,
+   "Series A",
+   "",
+   "The first major venture capital round after seed funding, usually to scale a proven product.",
+   "\"A Series A says the product works; now it has to scale.\""
+  ],
+  "invit": [
+   1,
+   "InvIT",
+   "Infrastructure investment trust",
+   "A listed trust that owns income-producing infrastructure, such as roads or power lines, and passes the income to its unitholders.",
+   "\"InvITs let the government recycle capital from finished assets into new ones.\""
+  ],
+  "guidance": [
+   1,
+   "Guidance",
+   "",
+   "A company's own forecast of its future results. Markets often react to guidance more than to the latest results.",
+   "\"The stock fell on guidance, not on the quarter.\""
+  ],
+  "finfl": [
+   2,
+   "Finfluencer",
+   "",
+   "A social media creator who posts about money and investing. SEBI regulates their paid work with financial firms.",
+   "\"Finfluencer marketing now needs SEBI compliance, not just reach.\""
+  ],
+  "retailmedia": [
+   2,
+   "Retail media",
+   "",
+   "Advertising sold by a retailer or platform on its own app or site, shown at the moment of purchase.",
+   "\"Quick-commerce apps are becoming retail media networks.\""
+  ],
+  "perf": [
+   2,
+   "Performance marketing",
+   "",
+   "Advertising paid for measurable actions such as clicks, installs or sales.",
+   "\"Performance marketing captures demand; brand marketing creates it.\""
+  ],
+  "roas": [
+   2,
+   "ROAS",
+   "Return on ad spend",
+   "Revenue generated from ads divided by what was spent on them.",
+   "\"High ROAS on retail media comes from targeting people already buying.\""
+  ],
+  "cac": [
+   2,
+   "CAC and LTV",
+   "Customer acquisition cost, lifetime value",
+   "CAC is the cost of winning one customer. LTV is the profit that customer brings over time. A healthy business has LTV well above CAC.",
+   "\"If CAC exceeds LTV, growth destroys value.\""
+  ],
+  "sov": [
+   2,
+   "Share of voice",
+   "",
+   "A brand's share of all advertising in its category. Over time it tends to track market share.",
+   "\"Share of voice above share of market usually predicts growth.\""
+  ],
+  "d2c": [
+   2,
+   "D2C",
+   "Direct to consumer",
+   "Selling straight to customers online or through its own stores, rather than through distributors and retailers.",
+   "\"D2C brands own the customer data, which legacy brands lack.\""
+  ],
+  "purpose": [
+   2,
+   "Brand purpose",
+   "",
+   "What a brand stands for beyond its product. It works when it is credible and consistent.",
+   "\"Purpose only works if the brand stays consistent for years.\""
+  ],
+  "sssg": [
+   3,
+   "Same-store sales growth",
+   "SSSG",
+   "Sales growth only from stores open for more than a year. It strips out growth that comes just from opening new stores.",
+   "\"Strong SSSG shows real demand, not just expansion.\""
+  ],
+  "gmv": [
+   3,
+   "GMV",
+   "Gross merchandise value",
+   "The total value of goods sold on a platform, before discounts, returns and commissions. It is not the platform's revenue.",
+   "\"GMV is the scale metric; take rate turns it into revenue.\""
+  ],
+  "aov": [
+   3,
+   "AOV",
+   "Average order value",
+   "Total sales value divided by the number of orders.",
+   "\"A bigger product range raises AOV, which helps cover delivery costs.\""
+  ],
+  "numdist": [
+   3,
+   "Numeric distribution",
+   "",
+   "The % of retail outlets that stock a product.",
+   "\"In FMCG, numeric distribution is half the battle.\""
+  ],
+  "darkstore": [
+   4,
+   "Dark store",
+   "",
+   "A small warehouse closed to walk-in shoppers, built only for picking online orders fast.",
+   "\"A dark store is a throughput machine; idle hours are pure cost.\""
+  ],
+  "throughput": [
+   4,
+   "Throughput",
+   "",
+   "Output per unit of time, such as orders per store per day.",
+   "\"Throughput per dark store decides whether the economics work.\""
+  ],
+  "otif": [
+   4,
+   "OTIF",
+   "On time, in full",
+   "The % of orders delivered on time and complete. It is a core supply-chain KPI.",
+   "\"OTIF is what the customer actually experiences.\""
+  ],
+  "fill": [
+   4,
+   "Fill rate",
+   "",
+   "The % of demand met from stock on hand, without a stock-out.",
+   "\"Peak nights test fill rate more than any other day.\""
+  ],
+  "safety": [
+   4,
+   "Safety stock",
+   "",
+   "Extra inventory held to absorb swings in demand or supply.",
+   "\"More safety stock means fewer stock-outs, at the cost of space and cash.\""
+  ],
+  "sku": [
+   4,
+   "SKU",
+   "Stock keeping unit",
+   "A unique product variant by size, flavour or pack, tracked on its own.",
+   "\"Dark stores win by picking the right 5,000 SKUs, not 50,000.\""
+  ],
+  "capex": [
+   4,
+   "Capex vs opex",
+   "",
+   "Capex is spending on long-lived assets such as stores and machines. Opex is the day-to-day running cost.",
+   "\"Rising capex per store lengthens the payback period.\""
+  ],
+  "payback": [
+   4,
+   "Payback period",
+   "",
+   "How long an investment takes to earn back its cost from the cash it generates.",
+   "\"At ₹2.5 crore per store, payback depends on orders per day.\""
+  ],
+  "ebitda": [
+   4,
+   "(Adjusted) EBITDA",
+   "Earnings before interest, tax, depreciation and amortisation",
+   "A rough measure of operating profit. \"Adjusted\" excludes items such as stock-based pay, so read it with care.",
+   "\"Positive adjusted EBITDA is a milestone, not proof of profit.\""
+  ],
+  "multimodal": [
+   4,
+   "Multimodal logistics",
+   "",
+   "Moving goods by combining road, rail, sea and air, with smooth handoffs between them.",
+   "\"Multimodal links cut India's logistics cost.\""
+  ],
+  "china1": [
+   4,
+   "China+1",
+   "",
+   "Keeping China as a supplier while adding at least one other country, or India itself, to cut risk.",
+   "\"China+1 trades some cost for resilience.\""
+  ],
+  "landed": [
+   4,
+   "Landed cost",
+   "",
+   "The total cost of getting goods to your door: price, freight, insurance, duties and handling.",
+   "\"Higher insurance premiums raise landed cost even if the price is flat.\""
+  ],
+  "ppo": [
+   5,
+   "PPO",
+   "Pre-placement offer",
+   "A job offer made to an intern before final placements, based on performance during the internship.",
+   "\"I treat my internship as a 10-week interview for a PPO.\""
+  ],
+  "evp": [
+   5,
+   "EVP",
+   "Employer value proposition",
+   "Why talent should choose you: pay, growth, culture, brand and purpose.",
+   "\"GCCs compete on EVP, not just salary.\""
+  ],
+  "ctc": [
+   5,
+   "CTC",
+   "Cost to company",
+   "The total annual cost of an employee, including fixed pay, variable pay and benefits. It is not take-home pay.",
+   "\"Compare offers on fixed pay and growth, not headline CTC.\""
+  ],
+  "reskill": [
+   5,
+   "Upskilling vs reskilling",
+   "",
+   "Upskilling deepens skills for your current role. Reskilling trains you for a different role.",
+   "\"AI makes reskilling a business necessity, not an HR perk.\""
+  ],
+  "silent": [
+   5,
+   "Silent layoffs",
+   "",
+   "Cutting staff quietly, for example through forced resignations or performance exits, without announcing layoffs.",
+   "\"Falling silent layoffs suggest firms are making cuts openly.\""
+  ],
+  "skillsbased": [
+   5,
+   "Skills-based hiring",
+   "",
+   "Selecting people for skills they can demonstrate rather than for degrees or past titles.",
+   "\"Skills-based hiring widens the talent pool.\""
+  ],
+  "attrition": [
+   5,
+   "Attrition rate",
+   "",
+   "The share of employees who leave in a period, usually a year.",
+   "\"High attrition is a hidden cost: rehiring, training and lost productivity.\""
+  ],
+  "mktshare": [
+   6,
+   "Market share",
+   "",
+   "A company's sales as a % of total market sales.",
+   "\"Share gained by discounting rarely lasts.\""
+  ],
+  "fma": [
+   6,
+   "First-mover advantage",
+   "",
+   "The benefits of entering a market first: learning, brand recall and the best locations.",
+   "\"First-mover advantage fades when followers bring more capital.\""
+  ],
+  "moat": [
+   6,
+   "Moat",
+   "",
+   "A lasting advantage that protects profits from competitors, such as brand, network, cost or service reach.",
+   "\"The service network is the moat in electric two-wheelers.\""
+  ],
+  "unitecon": [
+   6,
+   "Unit economics",
+   "",
+   "Revenue and cost per unit (an order, a customer, a store) to see whether each one is profitable.",
+   "\"Fix the unit economics before scaling.\""
+  ],
+  "gcc": [
+   6,
+   "GCC",
+   "Global capability centre",
+   "An in-house offshore centre that a multinational runs in India for tech, finance, analytics or operations work.",
+   "\"GCCs are moving up from support work to strategic work.\""
+  ],
+  "conglom": [
+   6,
+   "Conglomerate",
+   "",
+   "A group that owns businesses in many unrelated industries.",
+   "\"A conglomerate's edge is capital allocation across its businesses.\""
+  ],
+  "deeptech": [
+   6,
+   "Deep tech",
+   "",
+   "Startups built on hard science or engineering, such as chips, space or biotech, with long R&D cycles.",
+   "\"Deep tech needs patient capital, not a 5-year VC fund.\""
+  ],
+  "patient": [
+   6,
+   "Patient capital",
+   "",
+   "Investors willing to wait many years for returns, such as government funds or family offices.",
+   "\"Patient capital fills the gap VC leaves in deep tech.\""
+  ]
+ },
+ "recap": [
+  {
+   "date": "Thu, 17 Dec",
+   "items": [
+    {
+     "t": "Indian markets begin a two-day recovery after a weak Wednesday.",
+     "src": [
+      [
+       "Zee Business",
+       "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
+      ]
+     ]
+    },
+    {
+     "t": "European lawmakers back the India–EU FTA: India will cut or remove duties on more than 90% of EU goods exports.",
+     "src": [
+      [
+       "Free Press Journal",
+       "https://freepressjournal.in/world/india-eu-fta-explained-90-of-eu-goods-exports-to-india-to-get-tariff-cuts"
+      ]
+     ]
+    },
+    {
+     "t": "The Pentagon plans to move troops to Guantánamo Bay, and Cuba warns of a possible US invasion amid a fuel blockade.",
+     "src": [
+      [
+       "Democracy Now",
+       "https://democracynow.org/2026/12/17/headlines"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Wed, 16 Dec",
+   "items": [
+    {
+     "t": "India and the EU sign their free trade agreement; 90.7% of Indian exports get duty-free access from day one.",
+     "src": [
+      [
+       "Business Today",
+       "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-india-seals-eu-trade-deal-third-agreement-in-four-days-573848-2026-12-16"
+      ]
+     ]
+    },
+    {
+     "t": "Sensex and Nifty close lower on drought and inflation worries.",
+     "src": [
+      [
+       "Moneylife",
+       "https://www.moneylife.in/article/sensex-nifty-end-lower-as-drought-and-inflation-worries-spread-wednesday-closing-report/82475.html"
+      ]
+     ]
+    },
+    {
+     "t": "Trump and Xi meet for 2½ hours after the G20 in Miami; the truce deadline of 10 January stays unresolved.",
+     "src": [
+      [
+       "Nation Thailand",
+       "https://nationthailand.com/business/trade/40074708"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "concept": {
+   "area": "Sales & distribution",
+   "name": "Primary, secondary and tertiary sales",
+   "nodes": [
+    [
+     "Company",
+     "FMCG maker"
+    ],
+    [
+     "Distributor",
+     "stockist"
+    ],
+    [
+     "Retailer",
+     "kirana, quick commerce"
+    ],
+    [
+     "Consumer",
+     "end buyer"
+    ]
+   ],
+   "legs": [
+    [
+     "Primary",
+     "Primary sale: the company bills its distributor. This is the revenue it reports, and trade schemes and credit can push it up.",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "Secondary",
+     "Secondary sale: the distributor sells to retailers. It is the best read on real channel demand.",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "Tertiary",
+     "Tertiary sale: the retailer sells to the shopper. Retail audits and point-of-sale data measure this.",
+     [
+      2,
+      3
+     ]
+    ]
+   ],
+   "body": "If primary sales run well ahead of secondary sales for a few quarters, stock is piling up at distributors, which is known as channel stuffing.",
+   "question": "Primary sales are up 12% but secondary sales only 3%. Diagnose it.",
+   "outline": "Check distributor inventory in days, look for scheme-driven pushes, tie incentives to secondary sales, and run consumer promotions to pull stock through."
+  },
+  "gd": {
+   "topic": "Should India allow 49% FDI in public sector banks?",
+   "for": [
+    "Foreign capital replaces taxpayer-funded recapitalisation",
+    "Brings global risk management and technology",
+    "Supports DIPAM's ₹1.5 lakh crore target"
+   ],
+   "against": [
+    "Public sector banks carry social mandates, such as rural branches and priority-sector lending",
+    "Foreign capital can leave quickly in a crisis",
+    "Control of the banking system is a sovereignty issue"
+   ],
+   "conclude": "Raise the limit in stages, keep government majority and board control, and cap voting rights."
+  },
+  "case": {
+   "type": "Case · operations",
+   "title": "A quick-commerce player in Mumbai runs out of top FMCG items between 7 and 10 pm. Fix it.",
+   "hints": [
+    "Split the problem into forecasting, replenishment frequency, dark-store capacity and supplier fill rate.",
+    "Check which SKUs and stores run out, at what time, and how much stock was there at 5 pm.",
+    "Fixes: an extra afternoon restock, ordering by hour of day, safety stock on the top 50 SKUs, and substitution prompts in the app.",
+    "Trade-off: stores now cost about ₹2.5 crore each, so space and working capital are expensive."
+   ]
+  },
+  "quiz": [
+   [
+    "What share of India's exports by value gets duty-free access from day one under the India–EU FTA?",
+    [
+     "50%",
+     "75.2%",
+     "90.7%",
+     "100%"
+    ],
+    2,
+    "90.7% from day one, and 99.5% get preferential access."
+   ],
+   [
+    "The RBI repo rate after the December 2026 policy is…",
+    [
+     "5.50%",
+     "5.75%",
+     "6.00%",
+     "6.25%"
+    ],
+    2,
+    "A 50 bp hike to 6.00%, voted 5 to 1."
+   ],
+   [
+    "Which quick-commerce player has the most orders per dark store?",
+    [
+     "Blinkit",
+     "Zepto",
+     "Instamart",
+     "Flipkart Minutes"
+    ],
+    1,
+    "Blinkit has the most orders overall, but Zepto has the most per store."
+   ],
+   [
+    "Why can a Bank of Japan rate hike hurt Indian stocks?",
+    [
+     "Higher Indian taxes",
+     "The yen carry trade unwinds",
+     "The rupee is pegged to the yen",
+     "Japanese FDI is banned"
+    ],
+    1,
+    "Cheap yen funding gets repaid, so money flows back to Japan."
+   ],
+   [
+    "Which sale does an FMCG company book as its revenue?",
+    [
+     "Primary",
+     "Secondary",
+     "Tertiary",
+     "None of these"
+    ],
+    0,
+    "Company to distributor."
+   ],
+   [
+    "When does the US–China trade truce expire?",
+    [
+     "31 Dec 2026",
+     "10 Jan 2027",
+     "1 Mar 2027",
+     "It has no end date"
+    ],
+    1,
+    "10 January 2027, and no extension was announced at the G20."
+   ]
+  ]
+ }
+}

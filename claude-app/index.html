@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15171d">
+<title>Daily brief 18 Dec 2026</title>
+<meta name="claude:search" content="An evening news brief for MBA students, with a home page of five geopolitics and five business stories and separate pages for marketing, finance, operations and supply chain, HR and strategy, each with five stories. Every story has a large key figure, a short summary, an MBA lens and sources, and each page ends with frameworks such as PESTEL, STP or Five Forces applied to that day's stories. A glossary tab explains sector terms such as NIM, OTIF and PPO, linked from each story, and a 60-second mode shows only headlines and numbers. The home page also recaps the previous two days, and the brief refreshes each morning and night. A practice page has a concept diagram, a group discussion topic, a case prompt and a scored quiz. Dark, low-glare pastel theme for night reading. Similar to a newspaper app or study digest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1b1d24;--card:#23262f;--card2:#2e3240;--ink:#e6e3dc;--soft:#a3a6b0;--line:#333744;--band:#15171d;--on:#15171d;--acc:#f2a99a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
+a{color:inherit}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--c,var(--acc));outline-offset:2px}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{background:var(--band);color:var(--ink);padding-block:24px 4px}
+.mast{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(34px,5vw,52px)}
+.mast .d{font-size:15px;opacity:.8}
+.tick{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:14px 0 18px;opacity:.92}
+.tick b{font-weight:600}.up{color:#8fd3c1}.dn{color:#f2a99a}
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding-block:10px 12px}
+.tabs a{flex:none;text-decoration:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:15px;color:var(--ink);display:flex;gap:8px;align-items:center;background:var(--card)}
+.tabs a i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tabs a[aria-current=page]{background:var(--c);color:var(--on);border-color:var(--c)}
+.tabs a[aria-current=page] i{background:var(--on)}
+@media(max-width:700px){.tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}.tabs a{scroll-snap-align:start}.mast .d{font-size:14px}}
+</style>
+<header class="top"><div class="wrap">
+  <div class="mast"><h1>The MBA Daily</h1><div class="d" id="date">Loading…</div></div>
+  <div class="tick" id="tick"></div>
+</div></header>
+<div class="bar"><div class="wrap"><nav class="tabs" id="tabs" aria-label="Sections"></nav><button id="quick" aria-pressed="false" title="Show only headlines and key numbers">60-sec mode</button></div></div>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:clamp(24px,4vw,44px)}
+.lead h2{font-size:clamp(32px,4.4vw,48px);margin:8px 0 12px}
+.lead p{font-size:17px;max-width:58ch;margin:0;color:var(--soft)}
+.kick{font-size:14px;font-weight:600;color:var(--c,var(--acc))}
+.tk{padding-block:4px 36px}
+.tk>h3{font-size:clamp(24px,3vw,30px);margin-bottom:6px}
+.tk>p{color:var(--soft);margin:0 0 14px}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tool{border-radius:18px;padding:18px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);display:grid;gap:10px;align-content:start}
+.tool h4{font:700 21px/1.2 Newsreader,Georgia,serif;margin:0}
+.tool p{margin:0}
+.steps{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}
+.steps li{font-size:14px;padding:4px 10px;border-radius:999px;background:var(--card2)}
+.say{font-style:italic;color:var(--ink);border-left:3px solid var(--c);padding-left:10px}
+.lab{font-size:13px;font-weight:600;color:var(--c);display:block;margin-bottom:2px}
+@media(max-width:760px){.tools{grid-template-columns:minmax(0,1fr)}}
+.bar .wrap{display:flex;gap:10px;align-items:center}
+.bar .tabs{flex:1}
+#quick{flex:none;min-height:40px;font-size:14px}
+#quick[aria-pressed=true]{background:var(--ink);color:var(--on);border-color:var(--ink)}
+body.quick .st p,body.quick .st .lens,body.quick .st .meta,body.quick .terms,body.quick .lead p,body.quick .tool>p:not(.say),body.quick .tool .steps,body.quick .tk>p{display:none}
+body.quick .st:first-child>div:first-child{grid-row:auto}
+.terms{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--soft)}
+.terms button{min-height:32px;padding:0 10px;font-size:13px;font-weight:500;border-radius:8px;background:var(--card2);border-color:transparent}
+.terms button[aria-expanded=true]{background:var(--c);color:var(--on)}
+.def{font-size:14px;background:var(--card2);border-radius:10px;padding:10px 12px}
+.def b{color:var(--c)}
+.gl{padding-bottom:36px}
+#gq{width:100%;min-height:48px;font:16px Inter,sans-serif;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:18px}
+.gl h3{font-size:24px;margin:22px 0 10px}
+.gg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:6px;align-content:start}
+.gt h4{margin:0;font:700 18px/1.2 Newsreader,Georgia,serif}
+.gt .ff{font-size:13px;color:var(--soft)}
+.gt p{margin:0;font-size:15px}
+.gt .seen{font-size:13px;color:var(--soft)}
+.gt .seen a{color:var(--c)}
+@media(max-width:900px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gg{grid-template-columns:minmax(0,1fr)}#quick{padding:0 10px}}
+.rcg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rcd{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.rcd ul{margin:8px 0 0;padding-left:18px;display:grid;gap:8px}
+@media(max-width:760px){.rcg{grid-template-columns:minmax(0,1fr)}}
+.next{display:flex;justify-content:flex-end;padding-bottom:36px}.next a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--c);color:var(--on);font-weight:600;text-decoration:none}
+.art{width:100%;height:auto;display:block;max-height:300px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr);gap:8px}.art{max-height:130px}}
+.sec{padding-block:8px 36px}
+.sec>h3{font-size:clamp(24px,3vw,30px);margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.sec>h3 i{width:14px;height:14px;border-radius:50%;background:var(--c)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}
+.st:first-child{grid-column:1/-1;grid-template-columns:auto minmax(0,1fr);column-gap:24px;background:color-mix(in srgb,var(--c) 13%,var(--card));border-color:color-mix(in srgb,var(--c) 30%,var(--line))}
+.st:first-child>div:first-child{grid-row:span 4;max-width:200px}
+.st:first-child .n{font-size:clamp(44px,6vw,64px)}
+.n{font:700 clamp(32px,4vw,40px)/1 Newsreader,Georgia,serif;color:var(--c)}
+.nl{font-size:13px;color:var(--soft);margin-top:4px}
+.st h4{font:700 20px/1.2 Newsreader,Georgia,serif;margin:0}
+.st p{margin:0}
+.lens{font-size:15px;border-left:3px solid var(--c);padding-left:10px}
+.meta{font-size:13px;color:var(--soft)}
+.meta a{color:var(--soft)}
+@media(max-width:760px){.list{grid-template-columns:minmax(0,1fr)}.st:first-child{grid-template-columns:minmax(0,1fr)}.st:first-child>div:first-child{grid-row:auto;max-width:none}}
+</style>
+<main id="view" class="wrap"><p style="padding:40px 0;color:var(--soft)">Loading today's brief…</p></main>
+
+<style>
+.prac{display:grid;gap:24px;padding-bottom:40px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,28px)}
+.box h3{font-size:clamp(24px,3vw,30px);margin:6px 0 12px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.node{border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:14px}
+.node small{display:block;font-weight:400;color:var(--soft)}
+.node.on{background:var(--c);color:var(--on);border-color:var(--c)}.node.on small{color:var(--on)}
+.legs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.legs button[aria-pressed=true]{background:var(--c);color:var(--on);border-color:var(--c)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.two>div{border-radius:14px;padding:14px;background:color-mix(in srgb,var(--c) 12%,var(--card))}
+.two ul{margin:6px 0 0;padding-left:20px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.opts button{border-radius:12px;text-align:left;font-weight:400;padding:8px 12px}
+.opts .ok{background:#8fd3c1;color:var(--on);border-color:#8fd3c1;font-weight:600}
+.opts .no{border-color:var(--acc);color:var(--acc)}
+fieldset{border:1px solid var(--line);border-radius:14px;margin:0 0 12px;padding:12px}
+legend{font-weight:600;padding:0 6px}
+.ex{font-size:14px;color:var(--soft);margin-top:6px}
+@media(max-width:700px){.two,.opts{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{border-top:1px solid var(--line);padding-block:20px 40px;font-size:14px;color:var(--soft)}
+</style>
+<footer class="wrap"><span id="upd"></span>Researched and checked by Claude from live web searches. Stories marked "via feed" came from the GitHub bot's news feeds and were not checked separately. Open the source before quoting a number.</footer>
+
+<script>
+{
+const P = {
+home:{name:'Top stories',c:'#9cc6e8',art:'globe'},
+marketing:{name:'Marketing',c:'#f2a99a',art:'mega'},
+finance:{name:'Finance',c:'#8fd3c1',art:'chart'},
+operations:{name:'Operations & SCM',c:'#ebcf86',art:'box'},
+hr:{name:'HR & People',c:'#eeafc9',art:'people'},
+strategy:{name:'Strategy',c:'#d4c3a8',art:'chess'},
+glossary:{name:'Glossary',c:'#c9d6a3',art:'book'},
+practice:{name:'Practice',c:'#a9c4f5',art:'bulb'}
+};
+const GS = ['Economy & trade','Banking & finance','Marketing','Retail & FMCG','Operations & SCM','HR & careers','Strategy'];
+const art = {
+globe:`<svg class="art" viewBox="0 0 400 260"><circle cx="200" cy="130" r="110" fill="var(--card2)"/><ellipse cx="200" cy="130" rx="110" ry="40" fill="none" stroke="var(--soft)" stroke-opacity=".4"/><ellipse cx="200" cy="130" rx="45" ry="110" fill="none" stroke="var(--soft)" stroke-opacity=".4"/><path d="M150 85q50-40 110 10M190 170q40 30 85-15" fill="none" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6"/><circle cx="150" cy="85" r="7" fill="var(--c)"/><circle cx="260" cy="95" r="7" fill="var(--ink)"/><circle cx="190" cy="170" r="7" fill="var(--c)"/><circle cx="275" cy="155" r="7" fill="var(--ink)"/><text x="128" y="72" font-size="13" fill="var(--ink)" font-family="Inter">India</text><text x="268" y="88" font-size="13" fill="var(--ink)" font-family="Inter">EU</text><text x="230" y="190" font-size="13" fill="var(--ink)" font-family="Inter">Canada</text></svg>`,
+mega:`<svg class="art" viewBox="0 0 400 260"><rect x="40" y="40" width="320" height="180" rx="28" fill="var(--card2)"/><path d="M110 150v-40l120-45v130l-120-45z" fill="var(--c)"/><rect x="90" y="108" width="24" height="44" rx="6" fill="var(--ink)"/><path d="M118 152l14 45h22l-12-45" fill="var(--soft)"/><path d="M260 95q30 35 0 70M285 75q50 55 0 110" fill="none" stroke="var(--c)" stroke-width="6" stroke-linecap="round"/></svg>`,
+chart:`<svg class="art" viewBox="0 0 400 260"><rect x="30" y="30" width="340" height="200" rx="24" fill="var(--card2)"/><path d="M60 210H340" stroke="var(--soft)" stroke-opacity=".4"/><path d="M60 150h170v-15h45v-35h65" fill="none" stroke="var(--c)" stroke-width="5"/><path d="M60 200h90v-8h70v-8h50v-8h70" fill="none" stroke="#f2a99a" stroke-width="5"/><text x="292" y="90" font-size="14" font-family="Inter" fill="var(--c)" font-weight="600">RBI 6.0%</text><text x="282" y="166" font-size="14" font-family="Inter" fill="#f2a99a" font-weight="600">BoJ 1.5%</text><text x="60" y="58" font-size="13" font-family="Inter" fill="var(--soft)">Policy rates, 2026</text></svg>`,
+box:`<svg class="art" viewBox="0 0 400 260"><path d="M70 220h270" stroke="var(--soft)" stroke-width="4"/><path d="M90 110l70-30 70 30v80l-70 30-70-30z" fill="var(--c)"/><path d="M90 110l70 30 70-30M160 140v80" fill="none" stroke="var(--bg)" stroke-width="4"/><rect x="250" y="160" width="70" height="44" rx="8" fill="var(--card2)"/><path d="M320 172h24l14 16v16h-38z" fill="var(--card2)"/><circle cx="272" cy="210" r="11" fill="var(--c)"/><circle cx="335" cy="210" r="11" fill="var(--c)"/></svg>`,
+people:`<svg class="art" viewBox="0 0 400 260"><circle cx="130" cy="100" r="34" fill="var(--c)"/><path d="M70 220q0-70 60-70t60 70z" fill="var(--c)"/><circle cx="270" cy="100" r="34" fill="var(--card2)"/><path d="M210 220q0-70 60-70t60 70z" fill="var(--card2)"/><circle cx="200" cy="80" r="26" fill="var(--ink)"/><path d="M155 190q0-60 45-60t45 60z" fill="var(--soft)"/></svg>`,
+chess:`<svg class="art" viewBox="0 0 400 260"><rect x="60" y="200" width="280" height="22" rx="8" fill="var(--card2)"/><path d="M150 200l10-40h-14v-14h12l-10-28q10-30 40-34 30 6 32 40l-20 22h10v14h-14l10 40z" fill="var(--c)"/><path d="M250 200l8-50h-12v-12h38v12h-12l8 50z" fill="var(--soft)"/><circle cx="265" cy="122" r="16" fill="var(--soft)"/></svg>`,
+book:`<svg class="art" viewBox="0 0 400 260"><path d="M200 70q-50-25-110-15v150q60-10 110 15z" fill="var(--c)"/><path d="M200 70q50-25 110-15v150q-60-10-110 15z" fill="var(--card2)"/><path d="M115 90h60M115 115h60M115 140h45M225 90h60M225 115h60M225 140h45" stroke="var(--on)" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/></svg>`,
+bulb:`<svg class="art" viewBox="0 0 400 260"><circle cx="200" cy="110" r="70" fill="var(--c)"/><rect x="172" y="175" width="56" height="34" rx="8" fill="var(--card2)"/><path d="M180 110q20-40 40 0" fill="none" stroke="var(--on)" stroke-width="6" stroke-linecap="round"/><path d="M110 60l-20-16M290 60l20-16M95 120H70M305 120h25" stroke="var(--soft)" stroke-width="6" stroke-linecap="round"/></svg>`
+};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const srcs = l => (l||[]).map(([n,u]) => `<a href="${esc(u)}">${esc(n)}</a>`).join(' · ');
+const tabs = document.getElementById('tabs'), view = document.getElementById('view');
+let D;
+
+const story = x => { const g = (x.g||[]).filter(id => D.glossary[id]);
+  return `<article class="st"><div><div class="n">${esc(x.n)}</div><div class="nl">${esc(x.l)}</div></div><h4>${esc(x.t)}</h4><p>${esc(x.s)}</p><div class="lens"><b>MBA lens:</b> ${esc(x.w)}</div>${g.length ? `<div class="terms">Key terms: ${g.map(id => `<button data-g="${esc(id)}" aria-expanded="false">${esc(D.glossary[id][1])}</button>`).join('')}</div><div class="def" hidden></div>` : ''}<div class="meta">${esc(x.d)} · ${srcs(x.src)}</div></article>`; };
+const tool = x => `<article class="tool"><h4>${esc(x.n)}</h4><p>${esc(x.w)}</p><ul class="steps">${(x.st||[]).map(t => `<li>${esc(t)}</li>`).join('')}</ul><p><b>For example:</b> ${esc(x.e)}</p><p class="say"><span class="lab" style="font-style:normal">Say it in a GD or interview</span>${esc(x.s)}</p></article>`;
+
+function recap(){
+  if (!(D.recap||[]).length) return '';
+  return `<section class="sec rc"><h3><i></i>The last two days</h3><div class="rcg">${D.recap.slice(0,2).map(d => `<div class="rcd"><div class="kick">${esc(d.date)}</div><ul>${d.items.map(i => `<li>${esc(i.t)} <span class="meta">${srcs(i.src)}</span></li>`).join('')}</ul></div>`).join('')}</div></section>`;
+}
+function practice(){
+  const c = D.practice.concept, gd = D.practice.gd, cs = D.practice.case;
+  return `<div class="prac">
+ <div class="box"><div class="kick">Concept of the day · ${esc(c.area)}</div><h3>${esc(c.name)}</h3>
+  <div class="flow">${c.nodes.map((n,i) => `<div class="node" id="n${i}">${esc(n[0])}<small>${esc(n[1])}</small></div>`).join('')}</div>
+  <div class="legs">${c.legs.map((l,i) => `<button id="b${i}" aria-pressed="${i===0}">${esc(l[0])}</button>`).join('')}</div>
+  <p id="legtxt" aria-live="polite"></p>
+  <p>${esc(c.body)} <b>Interview question:</b> ${esc(c.question)} <i>Outline:</i> ${esc(c.outline)}</p></div>
+ <div class="box"><div class="kick">GD topic</div><h3>${esc(gd.topic)}</h3>
+  <div class="two"><div><b>For</b><ul>${gd.for.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><b>Against</b><ul>${gd.against.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+  <p><b>A good way to conclude:</b> ${esc(gd.conclude)}</p></div>
+ <div class="box"><div class="kick">${esc(cs.type)}</div><h3>${esc(cs.title)}</h3>
+  <button id="hb" aria-expanded="false">Show hints</button><ol id="hl" hidden>${cs.hints.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+ <div class="box"><div class="kick">Quiz</div><h3 id="score">Score: 0 / ${D.practice.quiz.length}</h3><div id="qz"></div></div>
+</div>`;
+}
+function bindPractice(){
+  const c = D.practice.concept, Q = D.practice.quiz;
+  const pick = i => { c.legs.forEach((l,j) => document.getElementById('b'+j).setAttribute('aria-pressed', j===i)); c.nodes.forEach((n,k) => document.getElementById('n'+k).classList.toggle('on', c.legs[i][2].includes(k))); document.getElementById('legtxt').textContent = c.legs[i][1]; };
+  c.legs.forEach((l,i) => document.getElementById('b'+i).addEventListener('click', () => pick(i))); pick(0);
+  const hb = document.getElementById('hb'), hl = document.getElementById('hl');
+  hb.addEventListener('click', () => { hl.hidden = !hl.hidden; hb.setAttribute('aria-expanded', !hl.hidden); hb.textContent = hl.hidden ? 'Show hints' : 'Hide hints'; });
+  let score = 0; const qz = document.getElementById('qz');
+  qz.innerHTML = Q.map((q,i) => `<fieldset><legend>${i+1}. ${esc(q[0])}</legend><div class="opts">${q[1].map((o,j) => `<button id="q${i}o${j}" data-q="${i}" data-o="${j}">${esc(o)}</button>`).join('')}</div><div class="ex" id="ex${i}"></div></fieldset>`).join('');
+  qz.addEventListener('click', e => { const b = e.target.closest('button[data-q]'); if (!b) return; const i = +b.dataset.q, j = +b.dataset.o, box = b.parentElement; if (box.dataset.done) return; box.dataset.done = 1;
+    if (j === Q[i][2]) { b.classList.add('ok'); score++; } else { b.classList.add('no'); document.getElementById(`q${i}o${Q[i][2]}`).classList.add('ok'); }
+    document.getElementById('ex'+i).textContent = Q[i][3]; document.getElementById('score').textContent = `Score: ${score} / ${Q.length}`; });
+}
+function seenIn(id){
+  const out = [];
+  for (const [tab, groups] of Object.entries(D.stories)) for (const [,list] of groups) for (const x of list) if ((x.g||[]).includes(id)) out.push([tab, x.t]);
+  return out;
+}
+function glossary(){
+  return `<div class="gl"><input id="gq" type="search" placeholder="Search terms, e.g. NIM, OTIF, PPO" aria-label="Search the glossary">` + GS.map((sec,i) => {
+    const items = Object.entries(D.glossary).filter(([,g]) => g[0] === i);
+    if (!items.length) return '';
+    return `<section data-sec><h3>${esc(sec)}</h3><div class="gg">${items.map(([id,g]) => { const seen = seenIn(id);
+      return `<article class="gt" data-s="${esc((g[1]+' '+g[2]+' '+g[3]).toLowerCase())}"><h4>${esc(g[1])}</h4>${g[2] ? `<div class="ff">${esc(g[2])}</div>` : ''}<p>${esc(g[3])}</p><p class="say">${esc(g[4])}</p>${seen.length ? `<div class="seen">Seen in: ${seen.map(([tab,t]) => `<a href="#${tab}">${esc(t)}</a>`).join(' · ')}</div>` : ''}</article>`; }).join('')}</div></section>`;
+  }).join('') + `</div>`;
+}
+function bindGlossary(){
+  const q = document.getElementById('gq');
+  q.addEventListener('input', () => { const v = q.value.toLowerCase().trim();
+    document.querySelectorAll('.gt').forEach(c => c.hidden = v && !c.dataset.s.includes(v));
+    document.querySelectorAll('[data-sec]').forEach(sct => sct.hidden = ![...sct.querySelectorAll('.gt')].some(c => !c.hidden)); });
+}
+function show(){
+  const k = P[location.hash.slice(1)] ? location.hash.slice(1) : 'home', p = P[k], t = D.pages[k] || {};
+  document.documentElement.style.setProperty('--c', p.c);
+  tabs.querySelectorAll('a').forEach(a => { if (a.dataset.k === k) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  let h = `<section class="lead" style="--c:${p.c}"><div><div class="kick">${esc(t.kick)}</div><h2>${esc(t.h)}</h2><p>${esc(t.p)}</p></div>${art[p.art]}</section>`;
+  const keys = Object.keys(P), nk = keys[(keys.indexOf(k)+1) % keys.length];
+  if (k === 'home') h += `<div style="--c:${p.c}">${recap()}</div>`;
+  if (k === 'practice') h += practice();
+  else if (k === 'glossary') h += glossary();
+  else h += (D.stories[k]||[]).map(([title, list]) => `<section class="sec" style="--c:${p.c}"><h3><i></i>${esc(title)}: ${list.length} stories</h3><div class="list">${list.map(story).join('')}</div></section>`).join('');
+  if ((D.frameworks||{})[k]) h += `<section class="tk" style="--c:${p.c}"><h3>Frameworks to use</h3><p>${D.frameworks[k].length} tools for GDs and interviews, with examples.</p><div class="tools">${D.frameworks[k].map(tool).join('')}</div></section>`;
+  h += `<div class="next"><a href="#${nk}" style="--c:${P[nk].c}">Next: ${esc(P[nk].name)} →</a></div>`;
+  view.innerHTML = h;
+  if (k === 'practice') bindPractice();
+  if (k === 'glossary') bindGlossary();
+  tabs.querySelector('[aria-current=page]')?.scrollIntoView({block:'nearest',inline:'center'});
+}
+
+tabs.innerHTML = Object.entries(P).map(([k,p]) => `<a href="#${k}" style="--c:${p.c}" data-k="${k}"><i></i>${esc(p.name)}</a>`).join('');
+view.addEventListener('click', e => {
+  const b = e.target.closest('.terms button'); if (!b) return;
+  const box = b.closest('.st').querySelector('.def'), open = b.getAttribute('aria-expanded') === 'true';
+  b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-expanded','false'));
+  if (open) { box.hidden = true; return; }
+  const g = D.glossary[b.dataset.g]; b.setAttribute('aria-expanded','true');
+  box.innerHTML = `<b>${esc(g[1])}</b>${g[2] ? ` (${esc(g[2])})` : ''}: ${esc(g[3])}`; box.hidden = false;
+});
+const qb = document.getElementById('quick');
+const setQuick = on => { document.body.classList.toggle('quick', on); qb.setAttribute('aria-pressed', on); qb.textContent = on ? 'Full read' : '60-sec mode'; try { localStorage.setItem('mbadaily.quick', on ? '1' : '0'); } catch (e) {} };
+let q0 = false; try { q0 = localStorage.getItem('mbadaily.quick') === '1'; } catch (e) {}
+setQuick(q0);
+qb.addEventListener('click', () => setQuick(!document.body.classList.contains('quick')));
+addEventListener('hashchange', () => { if (D) { show(); scrollTo(0,0); } });
+
+fetch('data.json', {cache:'no-store'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  D = d;
+  document.getElementById('date').textContent = `${D.date_long} · ${D.edition} · ${D.read_time}`;
+  document.getElementById('tick').innerHTML = D.ticker.map(([n,v,c]) => `<span><b>${esc(n)}</b> ${esc(v)}${c ? ` <span class="${c.startsWith('-')||c.startsWith('−') ? 'dn' : 'up'}">${esc(c)}</span>` : ''}</span>`).join('');
+  document.getElementById('upd').textContent = `Last updated ${D.updated}. `;
+  show();
+}).catch(() => { view.innerHTML = '<p style="padding:40px 0">Couldn\'t load today\'s brief. Pull to refresh or try again in a minute.</p>'; });
+}
+
+</script>
+</body>
+</html>
