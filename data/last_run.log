@@ -1,0 +1,5 @@
+Fetched 188 headlines, 10 market rows
+  warn: Business Standard - Top: 403 Client Error: Forbidden for url: https://www.business-standard.com/rss/home_page_top_stories.rss
+  warn: Business Standard - Markets: 403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss
+Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/1
+Archived 2026-12-18
