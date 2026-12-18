@@ -1,4 +1,7 @@
-Fetched 203 headlines, 10 market rows
-Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/2
-  delivery error: telegram: No chat found. Open your bot in Telegram, press Start (or send /start), then run again.
+Fetched 204 headlines, 10 market rows
+Telegram token belongs to bot @dailybreifsbot (Dailybreifsbot)
+  messages waiting for the bot: 3
+Telegram chat id found: 8871598798 (add it as the TELEGRAM_CHAT_ID secret to make this permanent)
+Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/3
+  delivery error: telegram: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 Archived 2026-12-18
