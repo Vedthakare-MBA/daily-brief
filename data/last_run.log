@@ -1,14 +1,15 @@
 Fetched 205 headlines, 10 market rows
+  gemini models to try: gemini-flash-latest, gemini-flash-lite-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash
   gemini: gemini-flash-latest attempt 1 failed: gemini-flash-latest: HTTP 503
   gemini: gemini-flash-latest attempt 2 failed: gemini-flash-latest: HTTP 503
-  gemini: gemini-flash-latest attempt 3 failed: gemini-flash-latest: HTTP 503
-  gemini: model gemini-2.5-flash not found, trying next model
   gemini: gemini-flash-lite-latest attempt 1 failed: gemini-flash-lite-latest: HTTP 503
   gemini: gemini-flash-lite-latest attempt 2 failed: gemini-flash-lite-latest: HTTP 503
-  gemini: gemini-flash-lite-latest attempt 3 failed: gemini-flash-lite-latest: HTTP 503
-  gemini: model gemini-2.5-flash-lite not found, trying next model
-AI summary failed: Gemini failed: model gemini-2.5-flash-lite not found
+  gemini: gemini-3.8-flash attempt 1 failed: gemini-3.8-flash: HTTP 503
+  gemini: gemini-3.8-flash attempt 2 failed: gemini-3.8-flash: HTTP 503
+  gemini: gemini-3.7-flash attempt 1 failed: gemini-3.7-flash: HTTP 503
+  gemini: gemini-3.7-flash attempt 2 failed: gemini-3.7-flash: HTTP 503
 Telegram token belongs to bot @dailybreifsbot (Dailybreifsbot)
   messages waiting for the bot: 3
 Telegram chat id found: 8871598798 (add it as the TELEGRAM_CHAT_ID secret to make this permanent)
 Delivered via: telegram
+Archived 2026-12-18
