@@ -1,7 +1,14 @@
-Fetched 204 headlines, 10 market rows
+Fetched 205 headlines, 10 market rows
+  gemini: gemini-flash-latest attempt 1 failed: gemini-flash-latest: HTTP 503
+  gemini: gemini-flash-latest attempt 2 failed: gemini-flash-latest: HTTP 503
+  gemini: gemini-flash-latest attempt 3 failed: gemini-flash-latest: HTTP 503
+  gemini: model gemini-2.5-flash not found, trying next model
+  gemini: gemini-flash-lite-latest attempt 1 failed: gemini-flash-lite-latest: HTTP 503
+  gemini: gemini-flash-lite-latest attempt 2 failed: gemini-flash-lite-latest: HTTP 503
+  gemini: gemini-flash-lite-latest attempt 3 failed: gemini-flash-lite-latest: HTTP 503
+  gemini: model gemini-2.5-flash-lite not found, trying next model
+AI summary failed: Gemini failed: model gemini-2.5-flash-lite not found
 Telegram token belongs to bot @dailybreifsbot (Dailybreifsbot)
   messages waiting for the bot: 3
 Telegram chat id found: 8871598798 (add it as the TELEGRAM_CHAT_ID secret to make this permanent)
-Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/3
-  delivery error: telegram: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-Archived 2026-12-18
+Delivered via: telegram
