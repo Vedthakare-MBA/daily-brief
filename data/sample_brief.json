@@ -1,0 +1,56 @@
+{
+  "markets": [
+    {"name": "Nifty 50", "value": 24000.0, "change_pct": 0.42, "as_of": "—"},
+    {"name": "Sensex", "value": 79000.0, "change_pct": 0.38, "as_of": "—"},
+    {"name": "S&P 500", "value": 6000.0, "change_pct": -0.21, "as_of": "—"},
+    {"name": "Brent crude ($)", "value": 75.0, "change_pct": 1.10, "as_of": "—"},
+    {"name": "USD/INR", "value": 85.0, "change_pct": 0.05, "as_of": "—"}
+  ],
+  "headlines": [
+    {"id": 1, "title": "Placeholder", "url": "https://example.com", "source": "Mint - Economy"},
+    {"id": 2, "title": "Placeholder", "url": "https://example.com", "source": "BBC - World"},
+    {"id": 3, "title": "Placeholder", "url": "https://example.com", "source": "ET - Markets"}
+  ],
+  "brief": {
+    "headline_of_the_day": "[Placeholder] The day's single most important story and why it matters appears here.",
+    "markets": {"commentary": "[Placeholder] Four to six sentences explaining why Indian and US markets moved today, using only the real closing numbers in the table above.", "source_ids": [3]},
+    "india_economy": [
+      {"title": "[Placeholder] An RBI or government policy story", "summary": "Two to three sentences summarising the story from the linked source.", "why_it_matters": "What it means for companies, consumers or a GD argument.", "source_ids": [1]},
+      {"title": "[Placeholder] A macro data release", "summary": "Two to three sentences summarising the story.", "why_it_matters": "The interview-ready takeaway.", "source_ids": [1]}
+    ],
+    "geopolitics": [
+      {"title": "[Placeholder] A major international development", "summary": "Two to three sentences on what happened.", "india_angle": "How it touches India's trade, security or diplomacy.", "source_ids": [2]}
+    ],
+    "business": [
+      {"title": "[Placeholder] A brand launches a new campaign", "summary": "Two sentences on the deal, launch or result.", "management_lens": "Illustrates brand repositioning (STP).", "source_ids": [1]}
+    ],
+    "concept_deep": {
+      "area": "Marketing",
+      "name": "Price Skimming vs Penetration Pricing",
+      "definition": "Two opposite launch-pricing strategies: start high and come down (skimming), or start low to grab share fast (penetration).",
+      "how_it_works": "Skimming targets early adopters who value novelty and will pay a premium, recovering R&D costs quickly before competitors arrive. Penetration prices low to build volume, network effects or habit, accepting thin early margins in exchange for scale and lower unit costs. The choice depends on how differentiated the product is, how price-sensitive the market is, how fast competitors can copy, and whether costs fall with volume.",
+      "framework_steps": ["Assess differentiation and how long it lasts", "Estimate price elasticity of the target segment", "Check scale economies and capacity", "Map competitor response time", "Pick, then plan the price path over time"],
+      "indian_example": "Reliance Jio's free-then-cheap data in 2016 is a textbook penetration play; premium smartphone launches in India usually skim, then cut prices after a few months.",
+      "interview_question": "You're launching a premium electric scooter in India. Skimming or penetration?",
+      "answer_hint": "Structure it: segment price sensitivity, competitive intensity (Ola, Ather, TVS, Bajaj), subsidy dependence and cost curve. A hybrid answer — skim a flagship variant while a cheaper variant builds volume — usually scores well."
+    },
+    "concepts_quick": [
+      {"area": "Operations & Supply Chain", "name": "Bullwhip Effect", "one_liner": "Small swings in consumer demand become large swings in orders further up the supply chain.", "example": "FMCG distributors over-ordering before festive season, leaving factories with excess stock."},
+      {"area": "Finance & Accounting", "name": "Working Capital Cycle", "one_liner": "Days to turn cash into inventory, inventory into sales, and sales back into cash.", "example": "Quick-commerce players run negative cycles by collecting from customers before paying suppliers."}
+    ],
+    "gd_topic": {
+      "topic": "[Placeholder] A GD topic drawn from today's news",
+      "context": "Two to three sentences of background.",
+      "points_for": ["Argument one", "Argument two"],
+      "points_against": ["Counter-argument one", "Counter-argument two"],
+      "data_points": ["A figure from today's headlines"],
+      "way_forward": "A balanced closing you can use to summarise."
+    },
+    "case_practice": {"type": "guesstimate", "prompt": "Estimate the number of cups of filter coffee sold in Chennai on a weekday.", "hints": ["Segment by home vs. outside consumption", "Population × share of coffee drinkers × cups per day", "Sanity-check against number of outlets × cups per outlet"]},
+    "jargon_of_the_day": {"term": "Operating leverage", "meaning": "How much operating profit swings for a given change in sales, driven by the share of fixed costs.", "use_in_a_sentence": "Airlines have high operating leverage, so a 5% rise in passengers can lift profits far more than 5%."},
+    "quiz": [
+      {"question": "Which pricing strategy did Jio's 2016 launch use?", "options": ["Skimming", "Penetration", "Cost-plus", "Value-based"], "answer_index": 1, "explanation": "Low price to grab share fast"},
+      {"question": "The bullwhip effect is amplified mainly by…", "options": ["Stable demand", "Order batching and forecasting lags", "Low inventory", "Price cuts by retailers only"], "answer_index": 1, "explanation": "Batching and lagged forecasts magnify swings upstream"}
+    ]
+  }
+}

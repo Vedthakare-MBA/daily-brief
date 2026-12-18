@@ -1,0 +1,47 @@
+name: Daily Brief
+
+on:
+  schedule:
+    - cron: "0 16 * * *"   # 16:00 UTC = 9:30 PM IST, every day (GitHub may start it a few minutes late)
+  workflow_dispatch:        # lets you press "Run workflow" to test any time
+
+permissions:
+  contents: write           # to commit the archive back to the repo
+  issues: write             # to post the brief as an issue when no email secrets are set
+
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build and send the brief
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENTS: ${{ secrets.RECIPIENTS }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python src/main.py
+
+      - name: Save archive
+        run: |
+          git config user.name "daily-brief-bot"
+          git config user.email "daily-brief-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Brief for $(TZ=Asia/Kolkata date +%F)"
+          git push

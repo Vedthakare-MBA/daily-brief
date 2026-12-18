@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Brief · {{ date_long }}</title>
+</head>
+<body style="margin:0;padding:0;background:#f3f1ec;font-family:Georgia,'Times New Roman',serif;color:#1d1d1b;">
+{% macro src(ids) -%}
+  {%- for i in ids or [] if sources.get(i) -%}
+    <a href="{{ sources[i].url }}" style="color:#8a5a00;font-family:Arial,sans-serif;font-size:11px;text-decoration:none;margin-right:8px;">↗ {{ sources[i].source }}</a>
+  {%- endfor -%}
+{%- endmacro %}
+{% macro h2(label, minutes) -%}
+  <tr><td style="padding:28px 28px 6px 28px;">
+    <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8a5a00;border-bottom:2px solid #1d1d1b;padding-bottom:6px;">
+      {{ label }}<span style="float:right;color:#9b9b95;letter-spacing:0;">~{{ minutes }} min</span>
+    </div>
+  </td></tr>
+{%- endmacro %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f1ec;">
+<tr><td align="center" style="padding:16px 8px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#ffffff;border:1px solid #e2ded4;">
+
+  <!-- Masthead -->
+  <tr><td style="padding:26px 28px 18px 28px;background:#1d1d1b;color:#f3f1ec;">
+    <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d9a441;">The Daily Brief{% if archive_link %} · <a href="{{ archive_link }}" style="color:#d9a441;">archive</a>{% endif %}</div>
+    <div style="font-size:26px;line-height:1.2;margin-top:6px;">{{ date_long }}</div>
+    {% if b.headline_of_the_day %}<div style="font-size:15px;line-height:1.5;margin-top:10px;color:#d8d4ca;">{{ b.headline_of_the_day }}</div>{% endif %}
+  </td></tr>
+
+  {% if notice %}
+  <tr><td style="padding:14px 28px;background:#fff4dc;font-family:Arial,sans-serif;font-size:13px;color:#6b4a00;">{{ notice }}</td></tr>
+  {% endif %}
+
+  <!-- Markets -->
+  {% if markets %}
+  {{ h2("Markets", 2) }}
+  <tr><td style="padding:6px 28px 0 28px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-family:Arial,sans-serif;font-size:13px;">
+      {% for m in markets %}
+      <tr>
+        <td style="padding:5px 0;border-bottom:1px solid #efece5;">{{ m.name }}</td>
+        <td align="right" style="padding:5px 0;border-bottom:1px solid #efece5;">{{ "{:,.2f}".format(m.value) }}</td>
+        <td align="right" style="padding:5px 0 5px 12px;border-bottom:1px solid #efece5;width:70px;color:{{ '#1a7f37' if m.change_pct >= 0 else '#c0392b' }};">{{ "%+.2f"|format(m.change_pct) }}%</td>
+      </tr>
+      {% endfor %}
+    </table>
+    <div style="font-family:Arial,sans-serif;font-size:10px;color:#9b9b95;margin-top:4px;">Last available close · Yahoo Finance</div>
+  </td></tr>
+  {% endif %}
+  {% if b.markets and b.markets.commentary %}
+  <tr><td style="padding:10px 28px 0 28px;font-size:15px;line-height:1.6;">{{ b.markets.commentary }}<div>{{ src(b.markets.source_ids) }}</div></td></tr>
+  {% endif %}
+
+  <!-- India -->
+  {% if b.india_economy %}
+  {{ h2("India & the Economy", 4) }}
+  {% for s in b.india_economy %}
+  <tr><td style="padding:10px 28px 4px 28px;">
+    <div style="font-size:17px;font-weight:bold;line-height:1.35;">{{ s.title }}</div>
+    <div style="font-size:15px;line-height:1.6;margin-top:4px;">{{ s.summary }}</div>
+    {% if s.why_it_matters %}<div style="font-size:14px;line-height:1.5;margin-top:6px;padding-left:10px;border-left:3px solid #d9a441;color:#4a4a45;"><b>Why it matters:</b> {{ s.why_it_matters }}</div>{% endif %}
+    <div style="margin-top:4px;">{{ src(s.source_ids) }}</div>
+  </td></tr>
+  {% endfor %}
+  {% endif %}
+
+  <!-- Geopolitics -->
+  {% if b.geopolitics %}
+  {{ h2("Geopolitics", 3) }}
+  {% for s in b.geopolitics %}
+  <tr><td style="padding:10px 28px 4px 28px;">
+    <div style="font-size:17px;font-weight:bold;line-height:1.35;">{{ s.title }}</div>
+    <div style="font-size:15px;line-height:1.6;margin-top:4px;">{{ s.summary }}</div>
+    {% if s.india_angle %}<div style="font-size:14px;line-height:1.5;margin-top:6px;padding-left:10px;border-left:3px solid #d9a441;color:#4a4a45;"><b>India angle:</b> {{ s.india_angle }}</div>{% endif %}
+    <div style="margin-top:4px;">{{ src(s.source_ids) }}</div>
+  </td></tr>
+  {% endfor %}
+  {% endif %}
+
+  <!-- Business -->
+  {% if b.business %}
+  {{ h2("Business & Brands", 3) }}
+  {% for s in b.business %}
+  <tr><td style="padding:10px 28px 4px 28px;">
+    <div style="font-size:16px;font-weight:bold;line-height:1.35;">{{ s.title }}</div>
+    <div style="font-size:15px;line-height:1.6;margin-top:4px;">{{ s.summary }}</div>
+    {% if s.management_lens %}<div style="font-family:Arial,sans-serif;font-size:12px;margin-top:5px;color:#8a5a00;">◆ {{ s.management_lens }}</div>{% endif %}
+    <div style="margin-top:4px;">{{ src(s.source_ids) }}</div>
+  </td></tr>
+  {% endfor %}
+  {% endif %}
+
+  <!-- Concept Corner -->
+  {% if b.concept_deep %}
+  {{ h2("Concept Corner", 5) }}
+  <tr><td style="padding:10px 28px 4px 28px;">
+    <div style="background:#1d1d1b;color:#f3f1ec;padding:18px 20px;">
+      <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#d9a441;">{{ b.concept_deep.area }}</div>
+      <div style="font-size:22px;margin-top:4px;">{{ b.concept_deep.name }}</div>
+      <div style="font-size:15px;line-height:1.55;margin-top:8px;color:#e8e4da;"><i>{{ b.concept_deep.definition }}</i></div>
+    </div>
+    <div style="font-size:15px;line-height:1.6;margin-top:12px;">{{ b.concept_deep.how_it_works }}</div>
+    {% if b.concept_deep.framework_steps %}
+    <ol style="font-size:15px;line-height:1.6;margin:10px 0 0 0;padding-left:22px;">{% for st in b.concept_deep.framework_steps %}<li>{{ st }}</li>{% endfor %}</ol>
+    {% endif %}
+    {% if b.concept_deep.indian_example %}<div style="font-size:15px;line-height:1.6;margin-top:10px;"><b>Indian example:</b> {{ b.concept_deep.indian_example }}</div>{% endif %}
+    {% if b.concept_deep.interview_question %}
+    <div style="margin-top:12px;padding:12px 14px;background:#faf6ec;border:1px solid #eadcb8;">
+      <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#8a5a00;">Interview question</div>
+      <div style="font-size:15px;line-height:1.5;margin-top:4px;font-weight:bold;">{{ b.concept_deep.interview_question }}</div>
+      <div style="font-size:14px;line-height:1.55;margin-top:6px;color:#4a4a45;">{{ b.concept_deep.answer_hint }}</div>
+    </div>
+    {% endif %}
+  </td></tr>
+  {% for q in b.concepts_quick or [] %}
+  <tr><td style="padding:12px 28px 0 28px;">
+    <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#9b9b95;">{{ q.area }}</div>
+    <div style="font-size:16px;font-weight:bold;margin-top:2px;">{{ q.name }}</div>
+    <div style="font-size:15px;line-height:1.55;margin-top:2px;">{{ q.one_liner }} <span style="color:#4a4a45;">e.g. {{ q.example }}</span></div>
+  </td></tr>
+  {% endfor %}
+  {% endif %}
+
+  <!-- GD -->
+  {% if b.gd_topic %}
+  {{ h2("GD Topic of the Day", 3) }}
+  <tr><td style="padding:10px 28px 4px 28px;">
+    <div style="font-size:18px;font-weight:bold;line-height:1.35;">“{{ b.gd_topic.topic }}”</div>
+    <div style="font-size:15px;line-height:1.6;margin-top:6px;">{{ b.gd_topic.context }}</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:10px;font-size:14px;line-height:1.5;">
+      <tr>
+        <td valign="top" width="50%" style="padding-right:8px;"><div style="font-family:Arial,sans-serif;font-size:11px;font-weight:bold;color:#1a7f37;">FOR</div><ul style="margin:4px 0;padding-left:18px;">{% for p in b.gd_topic.points_for %}<li>{{ p }}</li>{% endfor %}</ul></td>
+        <td valign="top" width="50%" style="padding-left:8px;"><div style="font-family:Arial,sans-serif;font-size:11px;font-weight:bold;color:#c0392b;">AGAINST</div><ul style="margin:4px 0;padding-left:18px;">{% for p in b.gd_topic.points_against %}<li>{{ p }}</li>{% endfor %}</ul></td>
+      </tr>
+    </table>
+    {% if b.gd_topic.data_points %}<div style="font-size:14px;line-height:1.5;margin-top:6px;"><b>Data to quote:</b> {{ b.gd_topic.data_points|join(" · ") }}</div>{% endif %}
+    {% if b.gd_topic.way_forward %}<div style="font-size:14px;line-height:1.5;margin-top:6px;"><b>Way forward:</b> {{ b.gd_topic.way_forward }}</div>{% endif %}
+  </td></tr>
+  {% endif %}
+
+  <!-- Case -->
+  {% if b.case_practice %}
+  {{ h2("Case Practice", 3) }}
+  <tr><td style="padding:10px 28px 4px 28px;">
+    <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#9b9b95;">{{ b.case_practice.type }}</div>
+    <div style="font-size:16px;line-height:1.5;margin-top:4px;font-weight:bold;">{{ b.case_practice.prompt }}</div>
+    <details style="margin-top:6px;font-size:14px;line-height:1.5;"><summary style="cursor:pointer;color:#8a5a00;">Hints (try first!)</summary><ul style="padding-left:18px;">{% for h in b.case_practice.hints %}<li>{{ h }}</li>{% endfor %}</ul></details>
+  </td></tr>
+  {% endif %}
+
+  <!-- Jargon -->
+  {% if b.jargon_of_the_day %}
+  {{ h2("Jargon of the Day", 1) }}
+  <tr><td style="padding:10px 28px 4px 28px;font-size:15px;line-height:1.55;">
+    <b>{{ b.jargon_of_the_day.term }}</b>: {{ b.jargon_of_the_day.meaning }}<br>
+    <span style="color:#4a4a45;"><i>“{{ b.jargon_of_the_day.use_in_a_sentence }}”</i></span>
+  </td></tr>
+  {% endif %}
+
+  <!-- Quiz -->
+  {% if b.quiz %}
+  {{ h2(("Weekly Revision Quiz" if is_sunday else "Quick Quiz"), (6 if is_sunday else 2)) }}
+  {% for q in b.quiz %}
+  <tr><td style="padding:10px 28px 0 28px;font-size:15px;line-height:1.5;">
+    <b>{{ loop.index }}. {{ q.question }}</b>
+    <div style="font-family:Arial,sans-serif;font-size:13px;margin-top:3px;">{% for o in q.options %}<span style="display:inline-block;margin-right:14px;">{{ "ABCD"[loop.index0] }}) {{ o }}</span>{% endfor %}</div>
+  </td></tr>
+  {% endfor %}
+  <tr><td style="padding:14px 28px 0 28px;font-family:Arial,sans-serif;font-size:12px;line-height:1.6;color:#6b6b66;">
+    <b>Answers:</b> {% for q in b.quiz %}{{ loop.index }}-{{ "ABCD"[q.answer_index] if q.answer_index is number and q.answer_index < 4 else "?" }} ({{ q.explanation }}){% if not loop.last %} · {% endif %}{% endfor %}
+  </td></tr>
+  {% endif %}
+
+  <!-- Raw headlines fallback -->
+  {% if fallback_headlines %}
+  {{ h2("Today's Headlines", 10) }}
+  {% for h in fallback_headlines %}
+  <tr><td style="padding:6px 28px 0 28px;font-size:14px;line-height:1.45;"><a href="{{ h.url }}" style="color:#1d1d1b;">{{ h.title }}</a> <span style="font-family:Arial,sans-serif;font-size:11px;color:#9b9b95;">{{ h.source }}</span></td></tr>
+  {% endfor %}
+  {% endif %}
+
+  <tr><td style="padding:28px;font-family:Arial,sans-serif;font-size:11px;line-height:1.6;color:#9b9b95;border-top:1px solid #efece5;margin-top:20px;">
+    AI-summarised from public RSS feeds{% if b._model %} by {{ b._model }}{% endif %}. Check the linked source before quoting a figure in an interview.
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

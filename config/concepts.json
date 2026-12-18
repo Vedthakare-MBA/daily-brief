@@ -1,0 +1,22 @@
+{
+  "_comment": "Concept Corner: one deep concept from today's focus area + quick concepts from other areas. Weekday 0 = Monday.",
+  "quick_concepts_per_day": 2,
+  "focus_by_weekday": {
+    "0": "Marketing",
+    "1": "Finance & Accounting",
+    "2": "Operations & Supply Chain",
+    "3": "Strategy",
+    "4": "Sales & Distribution",
+    "5": "Economics & Analytics",
+    "6": "HR, Leadership & Organisational Behaviour"
+  },
+  "all_areas": [
+    "Marketing",
+    "Finance & Accounting",
+    "Operations & Supply Chain",
+    "Strategy",
+    "Sales & Distribution",
+    "Economics & Analytics",
+    "HR, Leadership & Organisational Behaviour"
+  ]
+}
