@@ -3,22 +3,85 @@
   "max_items_per_feed": 15,
   "max_age_hours": 30,
   "feeds": [
-    {"name": "Mint - Economy",            "section": "india",       "url": "https://www.livemint.com/rss/economy"},
-    {"name": "Mint - Markets",            "section": "markets",     "url": "https://www.livemint.com/rss/markets"},
-    {"name": "Mint - Companies",          "section": "business",    "url": "https://www.livemint.com/rss/companies"},
-    {"name": "ET - Top Stories",          "section": "india",       "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"},
-    {"name": "ET - Markets",              "section": "markets",     "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"},
-    {"name": "ET - Economy",              "section": "india",       "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"},
-    {"name": "Business Standard - Top",   "section": "india",       "url": "https://www.business-standard.com/rss/home_page_top_stories.rss"},
-    {"name": "Business Standard - Markets","section": "markets",    "url": "https://www.business-standard.com/rss/markets-106.rss"},
-    {"name": "Moneycontrol - Business",   "section": "business",    "url": "https://www.moneycontrol.com/rss/business.xml"},
-    {"name": "The Hindu - Business",      "section": "business",    "url": "https://www.thehindu.com/business/feeder/default.rss"},
-    {"name": "The Hindu - International", "section": "geopolitics", "url": "https://www.thehindu.com/news/international/feeder/default.rss"},
-    {"name": "BBC - World",               "section": "geopolitics", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"name": "BBC - Business",            "section": "global",      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-    {"name": "Google News - RBI & policy","section": "india",       "url": "https://news.google.com/rss/search?q=RBI+OR+SEBI+OR+%22finance+ministry%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"},
-    {"name": "Google News - US markets",  "section": "global",      "url": "https://news.google.com/rss/search?q=%22Wall+Street%22+OR+%22Federal+Reserve%22+stocks+when:1d&hl=en-US&gl=US&ceid=US:en"},
-    {"name": "Google News - India geopolitics","section": "geopolitics","url": "https://news.google.com/rss/search?q=India+foreign+policy+OR+MEA+OR+trade+deal+when:1d&hl=en-IN&gl=IN&ceid=IN:en"},
-    {"name": "Google News - Marketing India","section": "business", "url": "https://news.google.com/rss/search?q=marketing+campaign+brand+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en"}
+    {
+      "name": "Mint - Economy",
+      "section": "india",
+      "url": "https://www.livemint.com/rss/economy"
+    },
+    {
+      "name": "Mint - Markets",
+      "section": "markets",
+      "url": "https://www.livemint.com/rss/markets"
+    },
+    {
+      "name": "Mint - Companies",
+      "section": "business",
+      "url": "https://www.livemint.com/rss/companies"
+    },
+    {
+      "name": "ET - Top Stories",
+      "section": "india",
+      "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"
+    },
+    {
+      "name": "ET - Markets",
+      "section": "markets",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"
+    },
+    {
+      "name": "ET - Economy",
+      "section": "india",
+      "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"
+    },
+    {
+      "name": "Business Standard (via Google News)",
+      "section": "india",
+      "url": "https://news.google.com/rss/search?q=site:business-standard.com+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    },
+    {
+      "name": "Moneycontrol - Business",
+      "section": "business",
+      "url": "https://www.moneycontrol.com/rss/business.xml"
+    },
+    {
+      "name": "The Hindu - Business",
+      "section": "business",
+      "url": "https://www.thehindu.com/business/feeder/default.rss"
+    },
+    {
+      "name": "The Hindu - International",
+      "section": "geopolitics",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss"
+    },
+    {
+      "name": "BBC - World",
+      "section": "geopolitics",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "BBC - Business",
+      "section": "global",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "name": "Google News - RBI & policy",
+      "section": "india",
+      "url": "https://news.google.com/rss/search?q=RBI+OR+SEBI+OR+%22finance+ministry%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    },
+    {
+      "name": "Google News - US markets",
+      "section": "global",
+      "url": "https://news.google.com/rss/search?q=%22Wall+Street%22+OR+%22Federal+Reserve%22+stocks+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Google News - India geopolitics",
+      "section": "geopolitics",
+      "url": "https://news.google.com/rss/search?q=India+foreign+policy+OR+MEA+OR+trade+deal+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    },
+    {
+      "name": "Google News - Marketing India",
+      "section": "business",
+      "url": "https://news.google.com/rss/search?q=marketing+campaign+brand+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    }
   ]
 }

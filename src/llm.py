@@ -97,8 +97,10 @@ def generate_brief(prompt: str) -> dict:
                 return data
             except LookupError as exc:
                 last_err = exc
+                print(f"  gemini: {exc}, trying next model")
                 break  # try next model
             except Exception as exc:
                 last_err = exc
+                print(f"  gemini: {model} attempt {attempt + 1} failed: {exc}")
                 time.sleep(15 * (attempt + 1))
     raise RuntimeError(f"Gemini failed: {last_err}")
