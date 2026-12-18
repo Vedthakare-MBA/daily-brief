@@ -137,10 +137,10 @@ def markdown(b: dict, markets: list[dict], sources: dict, archive_url: str | Non
     return "\n".join(md)
 
 
-def render(env, b, markets, sources, today, is_sunday, notice=None, fallback=None, archive_link=None):
+def render(env, b, markets, sources, today, is_sunday, notice=None, fallback=None, archive_link=None, chart_url=None):
     return env.get_template("brief.html").render(
         b=b, markets=markets, sources=sources, is_sunday=is_sunday, notice=notice,
-        fallback_headlines=fallback, archive_link=archive_link,
+        fallback_headlines=fallback, archive_link=archive_link, chart_url=chart_url,
         date_long=today.strftime("%A, %d %B %Y"),
     )
 
@@ -164,7 +164,25 @@ def rebuild_index(env):
     (DOCS / "index.html").write_text(env.get_template("index.html").render(entries=entries))
 
 
+class _Redact:
+    """Keep secrets out of the run log (it is committed to the repo)."""
+    KEYS = ("GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "GMAIL_APP_PASSWORD", "RESEND_API_KEY", "GITHUB_TOKEN")
+
+    def __init__(self, stream):
+        self.stream = stream
+        self.secrets = [os.environ[k] for k in self.KEYS if len(os.environ.get(k, "")) > 6]
+
+    def write(self, text):
+        for s in self.secrets:
+            text = text.replace(s, "***")
+        return self.stream.write(text)
+
+    def flush(self):
+        self.stream.flush()
+
+
 def main():
+    sys.stdout, sys.stderr = _Redact(sys.stdout), _Redact(sys.stderr)
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="don't send email")
     ap.add_argument("--mock", action="store_true", help="no network; render data/sample_brief.json")
@@ -175,7 +193,7 @@ def main():
     date_key = today.strftime("%Y-%m-%d")
     is_sunday = today.weekday() == 6
     history = load_json(HISTORY, {"concepts": []})
-    notice, fallback = None, None
+    notice, fallback, chart = None, None, None
 
     if args.mock:
         sample = load_json(DATA / "sample_brief.json", {})
@@ -183,11 +201,16 @@ def main():
         notice = "DESIGN PREVIEW: placeholder news and numbers, not real. The real brief is built from live feeds."
     else:
         from news import fetch_headlines
-        from markets import fetch_markets
+        from markets import fetch_markets, draw_chart
         from llm import build_prompt, generate_brief
 
         headlines, news_err = fetch_headlines()
-        markets, mkt_err = fetch_markets()
+        markets, series, mkt_err = fetch_markets()
+        try:
+            chart = draw_chart(series, DOCS / "charts" / f"{date_key}.png")
+        except Exception as exc:
+            chart = None
+            mkt_err.append(f"chart: {exc}")
         print(f"Fetched {len(headlines)} headlines, {len(markets)} market rows")
         for e in news_err + mkt_err:
             print("  warn:", e)
@@ -204,23 +227,48 @@ def main():
 
     sources = {h["id"]: {"url": h["url"], "source": h["source"].split(" - ")[0]} for h in headlines}
 
-    # Email
-    html_email = render(env, b, markets, sources, today, is_sunday, notice, fallback)
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    site = None
+    if repo:
+        owner, name = repo.split("/")
+        site = f"https://{owner.lower()}.github.io/{name}"
+    archive_url = f"{site}/briefs/{date_key}.html" if site and not fallback else None
+    chart_abs = f"{site}/charts/{date_key}.png" if site and chart else None
+    date_long = today.strftime("%A, %d %B %Y")
+
+    html_email = render(env, b, markets, sources, today, is_sunday, notice, fallback, chart_url=chart_abs)
     out = ROOT / "out"
     out.mkdir(exist_ok=True)
     (out / "latest_email.html").write_text(html_email)
     subject = f"Daily Brief · {today.strftime('%d %b')} · {b.get('concept_deep', {}).get('name', 'Headlines')}"
+
+    delivered, failed = [], []
     if args.dry_run or args.mock:
         print(f"[dry run] would send: {subject}  ->  out/latest_email.html")
     else:
-        from mailer import send
-        repo = os.environ.get("GITHUB_REPOSITORY", "")
-        archive_url = None
-        if repo and not fallback:
-            owner, name = repo.split("/")
-            archive_url = f"https://{owner.lower()}.github.io/{name}/briefs/{date_key}.html"
-        how = send(subject, html_email, plain_text(b, markets), markdown(b, markets, sources, archive_url, fallback))
-        print(f"Delivered via {how}: {subject}")
+        from mailer import send_email, post_issue
+        import telegram
+
+        if os.environ.get("TELEGRAM_BOT_TOKEN"):
+            try:
+                telegram.send(telegram.build_messages(b, sources, archive_url, date_long, fallback), chart)
+                delivered.append("telegram")
+            except Exception as exc:
+                failed.append(f"telegram: {exc}")
+        try:
+            how = send_email(subject, html_email, plain_text(b, markets))
+            if how:
+                delivered.append(how)
+        except Exception as exc:
+            failed.append(f"email: {exc}")
+        if not delivered:
+            try:
+                delivered.append(post_issue(subject, markdown(b, markets, sources, archive_url, fallback)))
+            except Exception as exc:
+                failed.append(f"github issue: {exc}")
+        print("Delivered via:", ", ".join(delivered) or "NOTHING")
+        for f in failed:
+            print("  delivery error:", f)
 
     if args.mock:
         return
@@ -232,12 +280,16 @@ def main():
         (DATA / "briefs" / f"{date_key}.json").write_text(json.dumps(b, indent=1, ensure_ascii=False))
         (DOCS / "briefs").mkdir(parents=True, exist_ok=True)
         (DOCS / "briefs" / f"{date_key}.html").write_text(
-            render(env, b, markets, sources, today, is_sunday, archive_link="../index.html"))
+            render(env, b, markets, sources, today, is_sunday, archive_link="../index.html",
+                   chart_url=f"../charts/{date_key}.png" if chart else None))
         names = [b.get("concept_deep", {}).get("name")] + [q.get("name") for q in b.get("concepts_quick", [])]
         history["concepts"] = history.get("concepts", []) + [n for n in names if n]
         HISTORY.write_text(json.dumps(history, indent=1, ensure_ascii=False))
         rebuild_index(env)
         print("Archived", date_key)
+
+    if not args.dry_run and not args.mock and not delivered:
+        sys.exit("Delivery failed on every channel")
 
 
 if __name__ == "__main__":

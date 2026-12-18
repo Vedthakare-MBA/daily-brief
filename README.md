@@ -34,11 +34,12 @@ If the AI step fails, you still get an email with the raw headlines.
 
 1. **Secrets:** in the repo, go to *Settings → Secrets and variables → Actions → New repository secret*.
    - `GEMINI_API_KEY` (required): a free key from Google AI Studio (aistudio.google.com → Get API key)
-   - **Delivery:** the bot uses the first option that is set up:
+   - **Telegram (recommended):** in Telegram, message @BotFather → `/newbot` → copy the token into the secret `TELEGRAM_BOT_TOKEN`. Open your new bot and press **Start**. The first run finds your chat id and prints it in `data/last_run.log`; add it as the secret `TELEGRAM_CHAT_ID`.
+   - **Email (optional):** the bot uses the first option that is set up:
      1. *Gmail:* `GMAIL_ADDRESS` + `GMAIL_APP_PASSWORD` (needs 2-Step Verification on the Google account). `RECIPIENTS` is optional.
      2. *Resend:* `RESEND_API_KEY` from resend.com (free tier) + `RECIPIENTS` = the email you signed up to Resend with.
-     3. *Nothing set:* the brief is posted as an issue in this repo, and GitHub emails it to you as a notification. You receive these because you're watching your own repo; check *github.com/settings/notifications* if they don't arrive.
-2. **Test:** *Actions → Daily Brief → Run workflow*. The email should arrive within about 2 minutes.
+     3. *No Telegram and no email:* the brief is posted as an issue in this repo, and GitHub emails it to you as a notification. You receive these because you're watching your own repo; check *github.com/settings/notifications* if they don't arrive.
+2. **Test:** *Actions → Daily Brief → Run workflow* (or edit `.github/run-now`). The brief should arrive within about 3 minutes. Every run writes its output to `data/last_run.log`.
 3. **Archive site (optional):** *Settings → Pages → Deploy from a branch → `main` / `/docs`*. Pages on a private repo needs GitHub Pro, which is free with the GitHub Student Developer Pack.
 
 ## Customising

@@ -1,8 +1,9 @@
-"""Deliver the brief. Uses the first option whose secrets are set:
+"""Email delivery. Uses the first option whose secrets are set:
 
 1. Gmail SMTP      -> GMAIL_ADDRESS + GMAIL_APP_PASSWORD   (needs 2-step verification on the Google account)
 2. Resend          -> RESEND_API_KEY (+ RECIPIENTS = the email you signed up to Resend with)
-3. GitHub issue    -> no setup: posts the brief as an issue in this repo; GitHub emails it to you
+Telegram is handled in telegram.py. If neither Telegram nor email is set up, the brief is
+posted as a GitHub issue in this repo, and GitHub emails it to you.
 """
 from __future__ import annotations
 
@@ -56,13 +57,16 @@ def _github_issue(subject, markdown_body):
     return r.json().get("html_url")
 
 
-def send(subject: str, html_body: str, text_body: str, markdown_body: str) -> str:
+def send_email(subject: str, html_body: str, text_body: str) -> str | None:
+    """Send via Gmail or Resend if configured; return the method used, or None if neither is set up."""
     if os.environ.get("GMAIL_ADDRESS") and os.environ.get("GMAIL_APP_PASSWORD"):
         _gmail(subject, html_body, text_body)
         return "gmail"
     if os.environ.get("RESEND_API_KEY"):
         _resend(subject, html_body, text_body)
         return "resend"
-    if os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY"):
-        return f"github issue {_github_issue(subject, markdown_body)}"
-    raise RuntimeError("No delivery method configured")
+    return None
+
+
+def post_issue(subject: str, markdown_body: str) -> str:
+    return f"github issue {_github_issue(subject, markdown_body)}"
