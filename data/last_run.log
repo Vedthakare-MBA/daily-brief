@@ -1,5 +1,4 @@
-Fetched 188 headlines, 10 market rows
-  warn: Business Standard - Top: 403 Client Error: Forbidden for url: https://www.business-standard.com/rss/home_page_top_stories.rss
-  warn: Business Standard - Markets: 403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss
-Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/1
+Fetched 203 headlines, 10 market rows
+Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/2
+  delivery error: telegram: No chat found. Open your bot in Telegram, press Start (or send /start), then run again.
 Archived 2026-12-18
