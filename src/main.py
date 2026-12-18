@@ -255,6 +255,7 @@ def main():
                 delivered.append("telegram")
             except Exception as exc:
                 failed.append(f"telegram: {exc}")
+                import traceback; traceback.print_exc()
         try:
             how = send_email(subject, html_email, plain_text(b, markets))
             if how:

@@ -17,7 +17,18 @@ def _e(text) -> str:
 
 
 def _call(token, method, **kwargs):
-    r = requests.post(API.format(token=token, method=method), timeout=60, **kwargs)
+    for attempt in range(4):
+        try:
+            if "files" in kwargs:  # rewind uploaded files before each retry
+                for f in kwargs["files"].values():
+                    f.seek(0)
+            r = requests.post(API.format(token=token, method=method), timeout=60, **kwargs)
+            break
+        except requests.RequestException as exc:
+            if attempt == 3:
+                raise
+            print(f"  telegram {method}: network error ({exc}), retrying")
+            time.sleep(5 * (attempt + 1))
     data = r.json()
     if not data.get("ok"):
         raise RuntimeError(f"Telegram {method}: {data.get('description')}")
