@@ -1,7 +1,18 @@
-Fetched 194 headlines, 10 market rows
+Fetched 168 headlines, 10 market rows
   gemini models to try: gemini-flash-latest, gemini-flash-lite-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash
+  gemini: gemini-flash-latest attempt 1 failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+  gemini: gemini-flash-latest attempt 2 failed: gemini-flash-latest: HTTP 503
 Telegram token belongs to bot @dailybreifsbot (Dailybreifsbot)
-  messages waiting for the bot: 1
-Telegram chat id found: 8871598798 (add it as the TELEGRAM_CHAT_ID secret to make this permanent)
-Delivered via: telegram
-Archived 2026-12-20
+  messages waiting for the bot: 0
+Traceback (most recent call last):
+  File "/home/runner/work/daily-brief/daily-brief/src/main.py", line 254, in main
+    telegram.send(telegram.build_messages(b, sources, archive_url, date_long, fallback), chart)
+  File "/home/runner/work/daily-brief/daily-brief/src/telegram.py", line 154, in send
+    cid = chat_id(token)
+          ^^^^^^^^^^^^^^
+  File "/home/runner/work/daily-brief/daily-brief/src/telegram.py", line 57, in chat_id
+    raise RuntimeError(f"No chat found. Open @{me.get('username')} in Telegram (t.me/{me.get('username')}), "
+RuntimeError: No chat found. Open @dailybreifsbot in Telegram (t.me/dailybreifsbot), press Start or send 'hi', then run again.
+Delivered via: github issue https://github.com/Vedthakare-MBA/daily-brief/issues/4
+  delivery error: telegram: No chat found. Open @dailybreifsbot in Telegram (t.me/dailybreifsbot), press Start or send 'hi', then run again.
+Archived 2026-12-21
