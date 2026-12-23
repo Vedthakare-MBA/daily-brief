@@ -1,0 +1,729 @@
+{
+ "headline_of_the_day": "India's exports to free trade agreement partners surged 89% over nine years to $123.1 billion in H1 FY27, underscoring the strategic shift toward bilateral trade diplomacy amid rising global protectionism.",
+ "india_economy": [
+  {
+   "title": "GST Overhaul: Arrest Powers Curbed and Prosecution Threshold Raised to ₹5 Crore",
+   "summary": "The Union government has moved comprehensive GST amendment bills aimed at lowering compliance friction and enhancing the ease of doing business. Key provisions include removing GST officers' power to arrest, raising the prosecution threshold from ₹2 crore to ₹5 crore, and abolishing tax demand notices where disputed amounts fall below ₹10,000.",
+   "why_it_matters": "Decriminalizing routine tax procedural lapses reduces regulatory extortion risk and legal overheads, creating a predictable operating climate for mid-sized enterprises and institutional investors.",
+   "source_ids": [
+    67
+   ]
+  },
+  {
+   "title": "FTA Trade Push: H1 Exports to Partner Nations Surge 15.7% to $123.1 Billion",
+   "summary": "According to the Commerce Ministry's year-end review, India's exports to Free Trade Agreement (FTA) partner nations rose 15.7% year-on-year to $123.1 billion during April–September FY27, marking an 89% increase over a nine-year horizon. ICRA projections further estimate that expanding trade deals could add $6.6 billion above baseline export trends across five key sectors by FY31.",
+   "why_it_matters": "Demonstrates structural export diversification away from traditional single-market dependencies, giving Indian manufacturing and engineering hubs preferential access into fast-growing economic corridors.",
+   "source_ids": [
+    65,
+    66,
+    130
+   ]
+  },
+  {
+   "title": "Insolvency Reform: Government Evaluates 'Negative List' for Group Resolution",
+   "summary": "To address the inefficiencies of resolving interrelated group entities piecemeal under the Insolvency and Bankruptcy Code (IBC), the Ministry of Corporate Affairs is weighing a negative list for creditors. Currently, the lack of a statutory group insolvency framework forces individual company resolutions, creating delays, litigation gridlocks, and significant enterprise value destruction.",
+   "why_it_matters": "A group insolvency framework prevents fire-sale discounts on cross-collateralized corporate assets, preserving enterprise value in large leveraged infrastructure and manufacturing conglomerates.",
+   "source_ids": [
+    3
+   ]
+  }
+ ],
+ "markets": {
+  "commentary": "Indian benchmarks witnessed cautious trading, with the Nifty 50 declining 0.65% to close at 25,562.55 and the Sensex slipping 0.45% to 83,277.82, while the Nifty Bank index dropped 1.57% to 62,906.95. Despite domestic selling pressure, sovereign debt markets found relief as Brent crude tumbled 5.75% to $88.5 per barrel, triggering selective buying in government paper. Meanwhile, the Indian Rupee fell 0.50% to 92.83 against the US dollar amid persistent year-end corporate dollar outflows. On Wall Street, trading remained choppy as the Dow Jones advanced 0.62% to 50,106.31, the S&P 500 gained 0.40% to 7,378.45, and the Nasdaq edged up 0.05% to 25,028.96. US gains were tempered by robust Q3 GDP growth of 4.3% and stubborn inflation prints, which drove the US 10-year Treasury yield up 0.36% to 5.03% and solidified expectations of further Federal Reserve rate hikes.",
+  "source_ids": [
+   9,
+   10,
+   46,
+   52,
+   53,
+   57,
+   79,
+   80
+  ]
+ },
+ "geopolitics": [
+  {
+   "title": "US Tightens Semiconductor Curbs on China Amid Enforcement Skepticism",
+   "summary": "Renewed US export restrictions targeting advanced computing and AI chips bound for China have triggered sharp sell-offs in global semiconductor counters, including Intel and AMD. However, trade experts note that complex transshipment networks and customs loopholes will make airtight enforcement of these bilateral tech embargoes exceedingly difficult.",
+   "india_angle": "As Western semiconductor firms navigate stringent China curbs, India's subsidised domestic electronics manufacturing ecosystem emerges as an attractive alternative for testing, assembly, and packaging facilities.",
+   "source_ids": [
+    7,
+    60,
+    113
+   ]
+  },
+  {
+   "title": "Turkey and Saudi Arabia Forge Joint 5th-Generation Fighter and Drone Partnership",
+   "summary": "Ankara and Riyadh have initiated high-level bilateral negotiations to jointly manufacture defense hardware, prominently featuring Turkey's fifth-generation 'Kaan' stealth fighter jet and indigenous combat drone platforms. The initiative reflects regional efforts to pool capital and technological capabilities to lessen dependence on Western defense supply chains.",
+   "india_angle": "Deepening military-industrial cooperation between Ankara and Riyadh requires close monitoring by New Delhi, given Turkey's traditional geopolitical alignment with Islamabad on South Asian defense matters.",
+   "source_ids": [
+    84
+   ]
+  }
+ ],
+ "business": [
+  {
+   "title": "Tata Group Architects Enterprise Cybersecurity Architecture for Agentic AI",
+   "summary": "Tata Group is developing an enterprise-wide cyber assurance platform to mitigate mounting AI-driven threats, following operational lessons from earlier production-halting disruptions at Jaguar Land Rover. Chairman N. Chandrasekaran emphasized that unlocking AI value requires re-engineering legacy corporate workflows rather than merely procuring software tools.",
+   "management_lens": "Illustrates the Strategic IT Alignment and Enterprise Risk Management (ERM) frameworks needed when managing digital transformation across massive, diversified conglomerates.",
+   "source_ids": [
+    27,
+    34,
+    74
+   ]
+  },
+  {
+   "title": "L&T Consolidates Full Ownership of Mitsubishi Power JVs for ₹661.5 Crore",
+   "summary": "Larsen & Toubro agreed to acquire Mitsubishi's remaining 49% equity stakes in their joint ventures manufacturing boilers and turbine-generators for ₹661.50 crore. The transaction gives L&T complete operational and strategic control over its heavy thermal equipment assets.",
+   "management_lens": "Exemplifies Vertical Integration and JV Buyout economics, allowing a parent company to eliminate joint-governance frictions and capture full residual earnings.",
+   "source_ids": [
+    28
+   ]
+  },
+  {
+   "title": "EV Startup Shoffr Halts Delhi and Bengaluru Fleets Amid Cash Crunch",
+   "summary": "Electric mobility startup Shoffr has halted airport cab operations across Bengaluru and Delhi due to severe working capital shortages and vehicle loan defaults. The suspension underscores cooling venture sentiment toward asset-heavy fleet mobility models following the April 2025 collapse of BluSmart.",
+   "management_lens": "Highlights the vulnerability of asset-heavy operational models with high fixed-debt obligations when venture-funded runway dries up before reaching unit-economics profitability.",
+   "source_ids": [
+    31
+   ]
+  },
+  {
+   "title": "Food Industry Body Urges Clear Norms on 'No Palm Oil' Product Claims",
+   "summary": "The Indian Food and Beverage Association has petitioned regulators for definitive guidelines on 'No Palm Oil' packaging declarations. The industry group argues that negative-claim labelling often misleads consumers by positioning common vegetable fats as inherently harmful to gain an unfair premium.",
+   "management_lens": "Demonstrates Clean-Label Marketing and Perception-Based Differentiation strategies, where brands deploy exclusion claims to influence health-conscious purchasing choices.",
+   "source_ids": [
+    76
+   ]
+  }
+ ],
+ "gd_topic": {
+  "topic": "Group Insolvency Framework: Balancing Enterprise Value Preservation vs. Creditor Autonomy",
+  "context": "The Ministry of Corporate Affairs is actively considering a negative list for creditors to facilitate consolidated group insolvency resolutions. Under the present IBC mechanism, individual subsidiaries of defaulting conglomerates are resolved in silos, frequently leading to value destruction, operational standstills, and protracted jurisdictional disputes.",
+  "points_for": [
+   "Consolidated resolution allows interconnected assets, parent guarantees, and operational synergies to be evaluated as a single going concern, maximizing overall recovery value.",
+   "Prevents tactical litigation between distinct sets of financial creditors across holding and operating companies that currently stalls resolution processes."
+  ],
+  "points_against": [
+   "Breaches the sacrosanct corporate law principle of separate legal entity status, potentially penalizing well-run subsidiaries for parent holding-company distress.",
+   "Secured creditors with exclusive, high-quality collateral at a specific subsidiary level face dilution of their claims when pooled with unsecured or group-wide lenders."
+  ],
+  "data_points": [
+   "Absence of group bankruptcy rules currently forces individual firm resolution, driving severe value-destruction across distressed conglomerates (Headline 3)."
+  ],
+  "way_forward": "India should adopt a procedural coordination model akin to UNCITRAL guidelines, consolidating group administration while maintaining separate liability pools unless deliberate commingling of corporate assets is legally proven."
+ },
+ "concept_deep": {
+  "area": "Strategy",
+  "name": "Dynamic Capabilities Framework",
+  "definition": "The Dynamic Capabilities Framework, formulated by David Teece, defines an enterprise's ability to integrate, build, and reconfigure internal and external competences to address rapidly changing, volatile business environments.",
+  "how_it_works": "Unlike static Resource-Based Views that focus on exploiting existing competitive advantages, Dynamic Capabilities emphasize sustaining competitive advantage over time. The framework operates across three distinct organizational clusters: Sensing, Seizing, and Transforming. 'Sensing' involves scanning, identifying, and interpreting technological disruptions, customer shifts, and market opportunities. 'Seizing' requires mobilizing financial, operational, and organizational resources to capture value from sensed opportunities through viable business models. 'Transforming' (or reconfiguring) entails continuously realigning assets, legacy processes, and organizational structures to manage obsolescence and mitigate disruptions.",
+  "framework_steps": [
+   "Sensing: Systematic market scanning, technological forecasting, and customer problem identification.",
+   "Seizing: Business model design, capital commitment, partner ecosystem selection, and leadership decision-making.",
+   "Transforming / Reconfiguring: Realigning organizational structures, redesigning legacy workflows, and redeploying physical or intellectual assets.",
+   "Continuous Learning & Adaptation: Institutionalizing feedback loops to refresh operational routines."
+  ],
+  "indian_example": "Tata Motors' transformation over the past decade exemplifies dynamic capabilities: sensing the structural transition toward clean mobility, seizing early market leadership by electrifying proven platforms (such as Nexon EV) rather than waiting for ground-up architectures, and continuously reconfiguring manufacturing capacities and supply chain joint ventures.",
+  "interview_question": "A legacy conglomerate is suffering market share erosion from agile digital-native competitors. How would you apply the Dynamic Capabilities Framework to architect their turnaround strategy?",
+  "answer_hint": "Structure the response around Teece's triad: First, detail how the firm must institutionalize 'Sensing' by decoupling customer discovery from legacy bureaucracy. Second, outline 'Seizing' mechanisms by establishing ring-fenced venture units and establishing capital allocation hurdles specific to digital channels. Finally, address 'Transforming' by re-engineering legacy supply chains, incentivizing cross-functional agile teams, and divesting non-core subscale assets."
+ },
+ "concepts_quick": [
+  {
+   "area": "Economics & Analytics",
+   "name": "Conjoint Analysis",
+   "one_liner": "A survey-based statistical analytics technique used in market research to determine how consumers value different attributes (features, benefits, price points) that make up a product or service.",
+   "example": "An automotive OEM presenting buyers with combinations of battery range, charging speed, and price to calculate part-worth utilities and determine optimal EV trim packaging."
+  },
+  {
+   "area": "HR, Leadership & Organisational Behaviour",
+   "name": "Organizational Ambidexterity",
+   "one_liner": "An organization's capacity to simultaneously excel at 'exploitation' (optimizing existing business models, operational efficiency) and 'exploration' (pioneering radical innovations and new growth engines).",
+   "example": "A legacy IT services major driving cost-optimization across traditional maintenance contracts while housing a separate, autonomous skunkworks division focused on Agentic AI development."
+  }
+ ],
+ "case_practice": {
+  "type": "operations",
+  "prompt": "An Indian heavy engineering machinery manufacturer has just completed a 100% buyout of its foreign joint venture partner in a power equipment manufacturing unit. Post-acquisition, operating margins have declined by 350 bps over the last two quarters despite stable revenue. The Chief Operating Officer has brought you in to diagnose the operational drivers of margin contraction and formulate an operational turnaround roadmap.",
+  "hints": [
+   "Decompose Operating Profit into Component Unit Economics: Check whether royalty fee eliminations were offset by higher component procurement costs previously subsidized by the global partner's master supply agreements.",
+   "Capacity Utilization and Plant Floor Bottlenecks: Analyze Overall Equipment Effectiveness (OEE), maintenance turnaround cycles, and scrap rates following the exit of foreign technical supervisors.",
+   "Working Capital and Inventory Carrying Costs: Evaluate raw material safety stock levels—did supply chain lead times lengthen due to localized re-sourcing of high-precision turbine components?"
+  ]
+ },
+ "jargon_of_the_day": {
+  "term": "Negative List",
+  "meaning": "A regulatory mechanism specifying sectors, entities, or actions that are explicitly excluded from a particular policy, process, or benefit, while everything not listed is automatically permitted.",
+  "use_in_a_sentence": "By introducing a negative list of non-cooperative creditors in group insolvency proceedings, the ministry aims to streamline cross-entity corporate debt restructuring without bureaucratic delays."
+ },
+ "quiz": [
+  {
+   "question": "What is the new minimum tax demand threshold proposed in the GST amendment bills below which tax notices will be abolished?",
+   "options": [
+    "₹1,000",
+    "₹5,000",
+    "₹10,000",
+    "₹50,000"
+   ],
+   "answer_index": 2,
+   "explanation": "The GST amendment bills entail removing officers' power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000."
+  },
+  {
+   "question": "How much did Larsen & Toubro (L&T) agree to pay to acquire Mitsubishi's 49% stakes in their two power equipment joint ventures?",
+   "options": [
+    "₹408.0 crore",
+    "₹661.5 crore",
+    "₹1,250.0 crore",
+    "₹2,115.0 crore"
+   ],
+   "answer_index": 1,
+   "explanation": "L&T agreed to acquire Mitsubishi's remaining 49% stakes in two power equipment JVs for ₹661.50 crore to take full ownership of its boiler and turbine-generator business."
+  },
+  {
+   "question": "By what percentage did Brent crude prices move on 23 December 2026 according to market data?",
+   "options": [
+    "+0.77%",
+    "-1.57%",
+    "-5.75%",
+    "+0.50%"
+   ],
+   "answer_index": 2,
+   "explanation": "According to the provided market data, Brent crude fell by 5.75% to stand at $88.5 per barrel on 23 December 2026."
+  }
+ ],
+ "_model": "gemini-flash-latest",
+ "_sources": {
+  "1": {
+   "url": "https://www.livemint.com/economy/as-china-and-us-compete-for-economic-dominance-how-are-nigeria-and-tanzania-targeting-1-trillion-economies-11798013791031.html",
+   "source": "Mint"
+  },
+  "2": {
+   "url": "https://www.livemint.com/economy/chinas-bond-yields-dive-to-1-5-what-it-reveals-about-japan-style-stagnation-and-its-disconnect-from-global-markets-11797998161589.html",
+   "source": "Mint"
+  },
+  "3": {
+   "url": "https://www.livemint.com/economy/govt-weighs-negative-list-creditors-expedite-group-insolvency-resolution-framework-time-consuming-value-destructive-11797941794843.html",
+   "source": "Mint"
+  },
+  "4": {
+   "url": "https://www.livemint.com/economy/green-mobility-auto-r-d-testing-vehicles-lithium-ion-battery-budget-11797932464609.html",
+   "source": "Mint"
+  },
+  "5": {
+   "url": "https://www.livemint.com/market/grains-and-soybeans-rise-as-trade-remains-light-ahead-of-holiday-11798059368324.html",
+   "source": "Mint"
+  },
+  "6": {
+   "url": "https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html",
+   "source": "Mint"
+  },
+  "7": {
+   "url": "https://www.livemint.com/market/copper-slips-as-traders-weigh-uncertainty-over-us-chip-curbs-11798056798362.html",
+   "source": "Mint"
+  },
+  "8": {
+   "url": "https://www.livemint.com/market/arabica-coffee-surges-amid-forecast-for-dry-hot-weather-in-brazil-11798055326949.html",
+   "source": "Mint"
+  },
+  "9": {
+   "url": "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html",
+   "source": "Mint"
+  },
+  "10": {
+   "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
+   "source": "Mint"
+  },
+  "11": {
+   "url": "https://www.livemint.com/market/ipo/upcoming-ipo-shriram-food-industry-s-public-issue-launch-date-price-band-shares-listing-and-key-details-11798047549635.html",
+   "source": "Mint"
+  },
+  "12": {
+   "url": "https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html",
+   "source": "Mint"
+  },
+  "13": {
+   "url": "https://www.livemint.com/market/stock-market-news/indias-rooftop-solar-sector-could-subsidy-and-billing-changes-trigger-a-slowdown-after-march-2027-bernstein-explains-11798033824073.html",
+   "source": "Mint"
+  },
+  "14": {
+   "url": "https://www.livemint.com/market/sebi-bars-12-entities-orders-deposit-of-47-59-crore-over-unregistered-investment-advice-11798031772951.html",
+   "source": "Mint"
+  },
+  "15": {
+   "url": "https://www.livemint.com/market/sebi-bans-infinite-intelligence-infinix-infotech-winwealth-algos-and-9-others-impounds-rs-47-59-crore-11798033960587.html",
+   "source": "Mint"
+  },
+  "16": {
+   "url": "https://www.livemint.com/market/up-70-per-cent-ai-stock-frenzy-puts-asia-neck-and-neck-with-the-americas-for-wall-street-s-hedge-fund-riches-11798032030414.html",
+   "source": "Mint"
+  },
+  "17": {
+   "url": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html",
+   "source": "Mint"
+  },
+  "18": {
+   "url": "https://www.livemint.com/market/stock-market-news/stock-up-25550-in-5-years-bonus-share-interim-dividend-announced-what-shareholders-should-know-11798027409014.html",
+   "source": "Mint"
+  },
+  "19": {
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-24-bulls-eye-26000-but-this-crucial-level-could-spoil-the-party-check-levels-11798028682107.html",
+   "source": "Mint"
+  },
+  "20": {
+   "url": "https://www.livemint.com/companies/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-11798051334966.html",
+   "source": "Mint"
+  },
+  "21": {
+   "url": "https://www.livemint.com/companies/luxuryneeds-to-shrink-or-die-in-new-china-11798050902343.html",
+   "source": "Mint"
+  },
+  "22": {
+   "url": "https://www.livemint.com/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html",
+   "source": "Mint"
+  },
+  "23": {
+   "url": "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html",
+   "source": "Mint"
+  },
+  "24": {
+   "url": "https://www.livemint.com/companies/news/delhi-hc-allows-spicejet-lessor-to-inspect-leased-aircraft-assets-11798043475797.html",
+   "source": "Mint"
+  },
+  "25": {
+   "url": "https://www.livemint.com/companies/news/tvs-ends-norton-s-dual-leadership-taps-ducati-veteran-to-lead-global-push-11798041748286.html",
+   "source": "Mint"
+  },
+  "26": {
+   "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
+   "source": "Mint"
+  },
+  "27": {
+   "url": "https://www.livemint.com/companies/news/tata-cybersecurity-platform-ai-jlr-cyberattack-11798042759570.html",
+   "source": "Mint"
+  },
+  "28": {
+   "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
+   "source": "Mint"
+  },
+  "29": {
+   "url": "https://www.livemint.com/companies/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-groups-energy-business-11798039030079.html",
+   "source": "Mint"
+  },
+  "30": {
+   "url": "https://www.livemint.com/companies/people/steel-lifts-lakshmi-mittal-to-biggest-percentage-jump-on-forbes-india-list-his-wealth-up-74-per-cent-to-34-7-billion-11798038138608.html",
+   "source": "Mint"
+  },
+  "31": {
+   "url": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html",
+   "source": "Mint"
+  },
+  "32": {
+   "url": "https://www.livemint.com/companies/news/tata-chair-chandra-strikes-caution-skips-projection-in-annual-employee-letter-11798028503024.html",
+   "source": "Mint"
+  },
+  "33": {
+   "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
+   "source": "Mint"
+  },
+  "34": {
+   "url": "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html",
+   "source": "Mint"
+  },
+  "35": {
+   "url": "https://economictimes.indiatimes.com/world/money/irs-tax-refunds-2027-forecast-why-will-900000-fewer-americans-get-refunds-who-is-affected-check-here-if-you-will-get-a-refund/articleshow/136990701.cms",
+   "source": "ET"
+  },
+  "36": {
+   "url": "https://economictimes.indiatimes.com/world/money/nearly-9-in-10-trump-accounts-havent-been-claimed-leaving-billions-unmanaged-what-happens-to-your-childs-money-if-you-never-claim-it/articleshow/136982481.cms",
+   "source": "ET"
+  },
+  "37": {
+   "url": "https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks/articleshow/136983255.cms",
+   "source": "ET"
+  },
+  "38": {
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
+   "source": "ET"
+  },
+  "39": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/could-free-spacex-stock-through-a-trump-account-make-your-child-a-millionaire-heres-how-parents-can-claim-elon-musks-gift-eligibility-rules-and-deadline-explained/articleshow/136995077.cms",
+   "source": "ET"
+  },
+  "40": {
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/no-more-one-click-payouts-banks-tighten-rules-for-business-payments-amid-cyber-scares/articleshow/136994268.cms",
+   "source": "ET"
+  },
+  "41": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/nj-state-of-emergency-new-jersey-declares-emergency-ahead-of-christmas-storm-heavy-rain-strong-winds-and-flooding-expected/articleshow/136993957.cms",
+   "source": "ET"
+  },
+  "42": {
+   "url": "https://economictimes.indiatimes.com/news/india/nsa-ajit-doval-says-shift-from-humanity-to-materialism-fuels-global-turmoil/articleshow/136993670.cms",
+   "source": "ET"
+  },
+  "43": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-soon-larry-ellisons-263-billion-ai-bet-sparks-fears-of-41000-more-job-cuts-as-employees-face-100-hour-workweeks-and-sleepless-nights/articleshow/136992328.cms",
+   "source": "ET"
+  },
+  "44": {
+   "url": "https://economictimes.indiatimes.com/news/india/delhi-weather-imd-issues-orange-alert-as-dense-fog-returns-visibility-drops-to-150-metres-at-palam/articleshow/136990379.cms",
+   "source": "ET"
+  },
+  "45": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/who-is-elissa-slotkin-meet-the-former-cia-analyst-and-iraq-veteran-behind-supreme-court-reform-bill-her-net-worth-jewish-faith-and-personal-life-explained/articleshow/136990102.cms",
+   "source": "ET"
+  },
+  "46": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-economy-grows-4-3-in-q3-2026-fastest-pace-in-two-years-as-consumer-spending-investment-pick-up/articleshow/136989555.cms",
+   "source": "ET"
+  },
+  "47": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/what-is-mers-virus-china-confirms-3-cases-including-1-death-as-us-expert-warns-of-a-hospital-nightmare-where-infections-could-spread-undetected-among-patients-and-doctors/articleshow/136987485.cms",
+   "source": "ET"
+  },
+  "48": {
+   "url": "https://economictimes.indiatimes.com/news/india/heinous-acts-of-aggression-india-condemns-pakistans-airstrikes-on-afghanistan-calls-for-respect-for-kabuls-sovereignty/articleshow/136987978.cms",
+   "source": "ET"
+  },
+  "49": {
+   "url": "https://economictimes.indiatimes.com/world/business/us-stocks-to-watch-today-december-23-nvidia-anthropic-intel-and-rare-earth-stocks-in-focus-as-dow-sp-500-and-nasdaq-futures-edge-higher/articleshow/136981843.cms",
+   "source": "ET"
+  },
+  "50": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+   "source": "ET"
+  },
+  "51": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+   "source": "ET"
+  },
+  "52": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+   "source": "ET"
+  },
+  "53": {
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+   "source": "ET"
+  },
+  "54": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
+   "source": "ET"
+  },
+  "55": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+   "source": "ET"
+  },
+  "56": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+   "source": "ET"
+  },
+  "57": {
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
+   "source": "ET"
+  },
+  "58": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+   "source": "ET"
+  },
+  "59": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+   "source": "ET"
+  },
+  "60": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+   "source": "ET"
+  },
+  "61": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+   "source": "ET"
+  },
+  "62": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+   "source": "ET"
+  },
+  "63": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
+   "source": "ET"
+  },
+  "64": {
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
+   "source": "ET"
+  },
+  "65": {
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-nearly-89-over-nine-years-commerce-ministry/articleshow/136977309.cms",
+   "source": "ET"
+  },
+  "66": {
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/articleshow/136969634.cms",
+   "source": "ET"
+  },
+  "67": {
+   "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+   "source": "The Hindu"
+  },
+  "68": {
+   "url": "https://www.thehindu.com/business/government-eases-fdi-disclosure-norms-for-investors-linked-to-land-border-countries/article71850178.ece",
+   "source": "The Hindu"
+  },
+  "69": {
+   "url": "https://www.thehindu.com/business/ongc-announces-two-new-oil-gas-discoveries-in-assam-and-tripura/article71850157.ece",
+   "source": "The Hindu"
+  },
+  "70": {
+   "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece",
+   "source": "The Hindu"
+  },
+  "71": {
+   "url": "https://www.thehindu.com/business/Industry/castrol-india-focussed-on-increasing-rural-business-premium-ise-urban-offerings-md/article71835825.ece",
+   "source": "The Hindu"
+  },
+  "72": {
+   "url": "https://www.thehindu.com/business/markets/from-geopolitical-shocks-to-record-fpi-buying-how-indian-equities-clawed-back-losses-in-2026/article71849747.ece",
+   "source": "The Hindu"
+  },
+  "73": {
+   "url": "https://www.thehindu.com/business/Industry/bsnl-breaks-tradition-appoints-nokia-india-executive-as-first-private-sector-cmd/article71848794.ece",
+   "source": "The Hindu"
+  },
+  "74": {
+   "url": "https://www.thehindu.com/business/Industry/tata-group-builds-cyber-assurance-platform-for-agentic-ai-era/article71849552.ece",
+   "source": "The Hindu"
+  },
+  "75": {
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-allows-irish-lessor-to-inspect-aircraft-engines-parts-held-by-spicejet/article71848951.ece",
+   "source": "The Hindu"
+  },
+  "76": {
+   "url": "https://www.thehindu.com/sci-tech/health/food-industry-body-seeks-regulatory-clarity-on-no-palm-oil-claims/article71849280.ece",
+   "source": "The Hindu"
+  },
+  "77": {
+   "url": "https://www.thehindu.com/business/Industry/tech-leaders-2027-priority-funding-ai-with-measurable-returns-and-controls/article71848622.ece",
+   "source": "The Hindu"
+  },
+  "78": {
+   "url": "https://www.thehindu.com/business/Economy/coal-stocks-at-thermal-plants-rise-to-251-mt-mos-coal/article71849197.ece",
+   "source": "The Hindu"
+  },
+  "79": {
+   "url": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
+   "source": "The Hindu"
+  },
+  "80": {
+   "url": "https://www.thehindu.com/business/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848501.ece",
+   "source": "The Hindu"
+  },
+  "81": {
+   "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
+   "source": "The Hindu"
+  },
+  "82": {
+   "url": "https://www.thehindu.com/news/international/bangladesh-ex-minister-books-flight-home-despite-death-sentence/article71850210.ece",
+   "source": "The Hindu"
+  },
+  "83": {
+   "url": "https://www.thehindu.com/news/international/restricting-childrens-access-to-social-media-leads-to-drop-in-online-harm-australian-study/article71849584.ece",
+   "source": "The Hindu"
+  },
+  "84": {
+   "url": "https://www.thehindu.com/news/international/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/article71850135.ece",
+   "source": "The Hindu"
+  },
+  "85": {
+   "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+   "source": "The Hindu"
+  },
+  "86": {
+   "url": "https://www.thehindu.com/news/international/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai/article71850085.ece",
+   "source": "The Hindu"
+  },
+  "87": {
+   "url": "https://www.thehindu.com/news/international/ugandan-ruling-party-leadership-endorsesmusevenis-son-to-succeed-him/article71850061.ece",
+   "source": "The Hindu"
+  },
+  "88": {
+   "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+   "source": "The Hindu"
+  },
+  "89": {
+   "url": "https://www.thehindu.com/news/international/two-oil-tankers-attacked-off-iraqs-basra-port/article71849976.ece",
+   "source": "The Hindu"
+  },
+  "90": {
+   "url": "https://www.thehindu.com/news/international/death-toll-in-lampedusa-migrant-shipwreck-rises/article71849422.ece",
+   "source": "The Hindu"
+  },
+  "91": {
+   "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+   "source": "The Hindu"
+  },
+  "92": {
+   "url": "https://www.thehindu.com/news/international/nine-killed-in-suspected-mass-shooting-near-johannesburg/article71849023.ece",
+   "source": "The Hindu"
+  },
+  "93": {
+   "url": "https://www.thehindu.com/entertainment/movies/clint-the-icon-of-baby-boomers-gen-x-and-millennials-bids-adieu/article71848616.ece",
+   "source": "The Hindu"
+  },
+  "94": {
+   "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+   "source": "The Hindu"
+  },
+  "95": {
+   "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+   "source": "The Hindu"
+  },
+  "96": {
+   "url": "https://www.thehindu.com/news/international/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/article71841006.ece",
+   "source": "The Hindu"
+  },
+  "97": {
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "98": {
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "99": {
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "100": {
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "101": {
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "102": {
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "103": {
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "104": {
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "105": {
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "106": {
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "107": {
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "108": {
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "109": {
+   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "110": {
+   "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "111": {
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "112": {
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "113": {
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "114": {
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "115": {
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "116": {
+   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "117": {
+   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "118": {
+   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "119": {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFd3eEhvSWdsQldIcmFCT0h0NjFZbVo0S2xQYUJud1Uwd05fOVVxUW9EQ2VQbnBUOFo4LVVLZ2t6eWxsdHlwMDdmbHVIUVVVRzk3c0hjU2NhcmNnQ3VNNVBKUUp5dllSVHZEMU94X0dWZVhzUXR4empoMUp5VENXWkFYdEx1dWlYMGF3SkRNQlQ3d05tb1E?oc=5",
+   "source": "Google News"
+  },
+  "120": {
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYjRrR1hFMkU1aE80WXBXZVE3ZFM5V1NXS0tERFVrUkYyN3JZV0RfWmUtS2l6TkROR1hBczBsS1g5UUllMmFlQUdoX3ZTZVJudWxyN1lMRV9xbWxuMnJ1TlcwQ0o3MG43eHQ0OEQ5WEFjYjROaF8zVWRpRDlZQ1drVkFnM05acW1XTWdmSHNpbFVpZVMxYTZNNXdBcjlINXNPRmpHVWdrOVBrTGstZndNZ1pSc2E0S3hySEVoU2xoel9OU0QyaFBjelQzV2Z1RnFEODVzU0N5b3c3ZngzX3k4NC1tZkdrRHhYSXlvdGp0Z1FJMUp4c2EybDRR0gH_AUFVX3lxTE8xOFVhXzFZZ2ZhdzRKNklsVFFXM2EzOF9vdnY5NGJ4OEg4M01tRTNoWkhTYklmSmhDUDdmOXI4Q2ZhMmQ1QkJRbTVxcDJKMmpEbUtPLU5EZ251V3dVc051VlA5NXFCUUFpQ1FSX2I3YUJtcFFGNXJORXZ2OEx3NzBZbk1lSDV6NE9MeGEza0R2M0VqbGZvdEtrY25USEREZjZjd1VOb3NBOWExUTNPWkVHZ1BFY3VzRTZ2MHhGVWpSakI5TnV5bjNwR1p6bDlQS1pSbE5XZml4a2pwWWp1OWItd1RyMlJ4WjlScXBaci1sR2FRVWFZTWdrMUM3N1dJWQ?oc=5",
+   "source": "Google News"
+  },
+  "121": {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVFdXRXVycnNleWx6Z0FPclZtUGVDV0JIOHpsbjZyalE0V2J4bkJmc2swenFzLXUxb0ZISWh1SjJKNU8ycjktZzlVczQzSmdmNkhSbzk3dXV2NFNtVW9IbklUVEpqazhxVXdTemlyWW54dVAyUlR1dnhFSTY4UWdZTXRVUjg2RWRfNkJvejVQMWNuSGhUR2FtLTVscG94anZ2b3hMTVp3RUVELXNobjhSV2RRTEZIdXpBY3FBTm43ZlBGdnVuY2ZQTkMzcjFPSS0w0gHWAUFVX3lxTE5jWWllWE1nZVItck5ZX2xyTGVyODIwRi0wbGJZMURjRHdMSDJQM2ZfaHV6U1E1c0R4NV9aN0xUM3JjUFJfS3ZHYXpPQ1RONmNtWmdGY2M2R05KY3E1bzBlXzcwNmFlVGthN21jVFNMMmRsQ0ZZYWtDUDQ0OHZVT2pWOHJYLWgzS0YwVExEZjliYlZOYXNLX1pQaXhVNlF6ZmpfY1JSQS1UTFJMZUZTSmd2REhnN19Tb194UjBKR3RpSnQ1WjVPQlRxQk1aSHhxblBnWGEtbXc?oc=5",
+   "source": "Google News"
+  },
+  "122": {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM3JjRlRkUG1TeFRnYTVOeUVQR1E4NjVINzlVdllHVHhDOEdDZ3NSSi1JMFhyS19Ga0FncU1XNGFkSUZEcEV4ZG9hV0w3WGwzaUk0b2RnR0pvS1NWX1ZrX0dtMXQtTkVqVjJrcTlUd0R0U0pPbW1lME9KU0lDaDVjTUN2VzdOcjVMUXV1RlFSWVJrdzBQNFZNMl9UREMxYWVXOTgxUjJzcE5Fcll1TGZvOWNoZktDYVhpS2NhZUlhUUFIaE9xZWxEekRmTXFWNm9wR2hzeDlnMzFoQjk5NFYyOVNXX0E3T09lT3R1ckUxNHg?oc=5",
+   "source": "Google News"
+  },
+  "123": {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWtzdFBaSG5leWR0VTdLdWxmaFNRcEJQTkcwbm82RXVyUDNHWDZYNVJCTkRzZENNc0Z2RE1nQzlFRXVzeHpUVXdDNkZrcXg5UVo5TUwtOWR0VlBiUmR2MFB0X05LemdDTVVyNVhNZHpjNGpZbjdpdXl2VGtKeC13S0NZbWdtYnMxWGZBWE04RHJoTUw5Sm1oSTFrb2pvMVpZ?oc=5",
+   "source": "Google News"
+  },
+  "124": {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdElncWl2YVJtSFRrWU16Rzg3UzJYQlJuczZ1YXZEa1h2UmhhaHpRNWZOUXVMbmVuVGNWcGlfWmozdlhOY1pXUUdrNlp0aUFmZmNVM0VvLWlFTk1fVVF2YU8yUWlNMm5CWkNrc3FuUzlhNUUyUlhLT3ZrbmViMlFQNjRKd3EtSHZCdUNlNFBNRVprejlsUno4Y2xNMXp2UQ?oc=5",
+   "source": "Google News"
+  },
+  "125": {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHcwTHZEMjQ3WUh2ajAwRHhRakxrQ3RyU0prMDc2NGtwUkJiR2FqeGU4ZDJFTUtlWDFiaDRWejdDY1h6bUFrT1I3U2dhRVVQNVBMYUVzaGV2U01wbHNWX1lweTJPTjBtS3ZzRUpDSU8zNUVDNEJZRURIb0xISjFDMDJqNzR1TERORHotZ1pBaFUzbERrY3hpYUE5NkkyRU9wQ1BCN08tUnNjTnU2YW5uOTJ4c0JaLUdXVXR3X9IBwwFBVV95cUxNbHd0alk3RnM5Y09QVW54d0JMTXVpSFg1Z1g3NFFET25RMDRPYTRLNnpPNzNJMk50NmJ2QTQ3cGJzUzViT3VXQ0NwU2JSMzNxazJSMjRpS2o0Q09xN1A3d0FZcGdSMzZyeTVCMjlaNVVNZVFnMFA1aGhzcDBlOWtyYmJBSUJRNVpzYzdpRjY2M0FQekhlZ0x4ZTRhODJKOWJma0k0eUV5Yjh4by0xMGM3T2ZrTGEyeDI0Q2xybWdnSkpBdjQ?oc=5",
+   "source": "Google News"
+  },
+  "126": {
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4MWlJcUxxcEY1eG1LQzdEQ0h6QldqV3FzdUxfMFVyRk9QRzdIRE5RYTBOOWJjNEdwQUJn?oc=5",
+   "source": "Google News"
+  },
+  "127": {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR054V3hnYVRjejRFNGhrNGtOMWVGSlU5SXVkSXN6UmZBMUVEb21sNUpXclU2Tnc0VFlqamQybU1yeWhLM1ZIR3FoSzRTZjFWOHFsa2g1TG5HOW9FT1AxYjdld3ZYQ1htMGdyX2dCN1Y4Q28tSF9heWNUYVd5cHhITWw4dXRwQm1ucTNCY3NSXzUwcm1LY0o5QUptNNIBngFBVV95cUxQMUZZQ3NlQUh0X1ZxTnVWNnpBdjNmb2hDRGpHaWdMaVNXRW13NW1YZnBmSDF4U2d0SWlrXzRCVXo0eVFxUUdvU3lSLWhaM0xiNU9SdWpMWG5Xcm1DNkl5TkJodFBQbGJvTTlJakctcHhkSUpIVkFDNUhXaVdJd0hpcm12UXZkQmFyR0pmbDRIOGFUOVBJWWRVdzN1Q1pIUQ?oc=5",
+   "source": "Google News"
+  },
+  "128": {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU21qV25GZHh5bkhJOExoMVZiNmpXLUN1QTFPOEp2ODg4OVljRmdMWXdIWGN5aVFlRE5hNFEwTFhXZmRrTWpwdkt4ZWRHQnJTb2pvUnQ2dm9wem1oNS1RS0tKc3VIcDZsaVU4b1YzY2NKaVN4cVdHOC1GclZhOE9tNGhyM2JwWnRxZzAtZ1MxM1lBODFpQ0RaQjRscUo2WXljS2l0cFV2YmZza2ZsOUE?oc=5",
+   "source": "Google News"
+  },
+  "129": {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zeDhFaWFZbktCM0REc0d1eDVzV2lzbTRsdU5rX2RMY3pwRlBMNmd6ekhfV3M5d1JXcjVPc2VELXhxZVdXelFGaHZBbm5XYXVxWlVqODhud0FKRWhTeDFrQUU2VnRqTTg1UzByVkd4R0pwdVROWDFvQV9IaHVzQQ?oc=5",
+   "source": "Google News"
+  },
+  "130": {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTlJjelBKYUZwbm1hUjlaTk1DZ2s5d21FODVhdWZDTjl5eDdlME9oNDdGWW8zZUhTT21lQlJHNjE1c0NRdW55OVlDbUY1dEpUdENCa1pDWDZqRGFUWVM4M2JreWpVMXFaR1kyMGhJRTRYQ1RqOG5tV0ZBM0F6NU9qa3daTDRyOUN0Mk9saF9OVlBPMnpVd1NMRUFhTTA3NWNrdGQ4bk1hUVpYWC1VbGw2UlBaUEYtZ0ZTc3JEY3FSdUgxckZWYV9Ud2N2bm0wTXFGZ1HSAdcBQVVfeXFMT1FTdzJfZU5oUkRva3ZFMXh2bGYwX29SOTJnaUUtU2FnMV9LYUczdUV1S1JJbS0yMHMyM2dxYlpXWkY2dEtpUTYyMDM5Q2t3NDJfWnowYnZTZVBCQnN1RFZjMDFPVUM2U1ZZeW5fbFN4VV9oNVgxbHl3VTF0Yk03OHRzcnRYU3pqaXM5NDhRRXNoZG5mNEFHN0tPdnFDc1JjSlpESEdFVzh6QUJBVFZRVldfUFhTSnhwSDFveHdnMHRnWl92LVJQY3U3T3pSMFBYeXgwZktMM3c?oc=5",
+   "source": "Google News"
+  },
+  "131": {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0lWaV9sNmdacHdmVUtLcTRNalZWcm9FMnp6Q0hRenRVZEh4TWdORGV2MkZic0RUZU9JcWNBOFl2NkI1REl6LTN6WF9pMnZnMVE0SUhiZjJ0VEV5VUFtYTBZenpaZ3hWOTJsSFh4VEJ6UHBNT0g3cGVqVjNEaXl1djFReU5XMC1pdWpzRFdhS0VxNVM5R0o2NDcyRE8?oc=5",
+   "source": "Google News"
+  },
+  "132": {
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORjE1Vzg4ZW5uOFBOamI1eDJTSHA3MWdWeXo4LV9UUm5kNUxqaWZIcklsaTUzZTdWVWhVakE3ZWtZUHdicHYtdnNuRTE1VFdkUW5JUzZmM0QwVXZWSHRIaDFQS19tR3RlczJrUHNOUlQ2NmNvRGV2bzhncWtfMGhxYXAzaXB4TUFFZnA0RnlTV2h2amxGby1ZMVVwM3RndEVYNURESGxOR0ZRby0zUWU4UTF6QVpfQmFVRzNueko4M2llbWRrZDZ1eFR0dW1TWW5zZGdsTEV6Q2k3T0ZCbDJldW1iVkJhbWxZMmxwaEJyemxSVlc3S3U2T1Q5SzFpSGNCc2ZOTUxQbnhVd2JrS2c?oc=5",
+   "source": "Google News"
+  },
+  "133": {
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcmp2MnUybUx4d0JnUFpwak0tcHNxbkFkc19SLUk1RWdBV280RWl6WWRyaUpzXzJzLWJWdXRwQ3FzemxVWGFJdWNaaFFmcVJZdkhVaUJwTDUzSFhySE11WXNYWk9TdG9ZbmZGZncxcy1VYVZFR3lsalltRUNaMnFUbFgyUHJuQXRnN3p2YjFyb25KTkI3VWE5bnBMdUJYNUVrVkc4VUVzWU5uLTlaZUtiRTdac1ZvUE1LRmF5NW1sQk9ibVFtRTdPQWo4XzllbEV1TDlxZnhZTGozVmFCMG43MHc4S1VEaDhoeXltY0c2R2V6cEFldTE3SnFzaVlxMWZNTkJpQTNBUFdmZ2cwRnpnMHEzZzlpOEVEZmVFTkZRY0t5VUlYVnR0X9IBrgJBVV95cUxQN0dnVW8wSFdoMEFiajlicFJtb3h2dnJlWEdKNGVqc19oZ0tZTDVuSlZndGlhTVd1THhGTGk3WTduSHJqRzg2NUdsSHg3X1paNXVyOGJONEU1QW5Ycnd6cmE1X0F0anY3aEY3bVlqR0MyeTFBSDRDcUxOVGdmM3hPYUdlVG5nSVdVTnduMFM2c0Q3dXF1SmkwVlp2Uk43ZmpFTGc0RjBoRGczak5jQ2EyY2V0MlBYNHVYaURxOEZhU3ZNcnBPUWFSZlFOcjZtTXJVRkdYWVJrWmlNR3dwY3ZpRUdTaWNvOEV1ZDBwbGh5OE5UR2gyNUVPMkgybGJxbGpVa0otRE55TnU1Vi11VzRfdVRsQXZHMmVsNGVHWE9iQ1pTVTJpZF9ueFduNVVMQQ?oc=5",
+   "source": "Google News"
+  }
+ }
+}
