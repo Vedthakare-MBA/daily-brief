@@ -1,0 +1,981 @@
+{
+ "headline_of_the_day": "The Lok Sabha passes historic GST amendment bills removing tax officers' arrest powers as the RBI warns that persistent food inflation has kept headline CPI above the 6% tolerance band for a second month.",
+ "india_economy": [
+  {
+   "title": "Lok Sabha Passes Landmark GST Amendment Bills Decriminalizing Tax Administration",
+   "summary": "The Lok Sabha cleared three comprehensive GST amendment bills designed to significantly streamline tax compliance and ease operating conditions for businesses. The legislation strips tax officials of arrest powers, elevates the monetary threshold for initiating criminal prosecution to ₹5 crore, and eliminates retrospective tax demand notices for amounts below ₹10,000.",
+   "why_it_matters": "Decriminalizing procedural infractions lowers compliance anxiety and litigation overhead for corporates, marking a decisive shift from enforcement-heavy taxation to trust-based voluntary compliance.",
+   "source_ids": [
+    86,
+    89
+   ]
+  },
+  {
+   "title": "Entrenched Food Inflation Breaches RBI's 6% Upper Tolerance Band Across States",
+   "summary": "The Reserve Bank of India, in its latest State of the Economy report, cautioned that food price pressures remain entrenched and will continue to strain household budgets through December. Headline consumer inflation has now stayed above the central bank's upper tolerance limit of 6% for the second consecutive month, with an expanding number of states recording readings exceeding 6%.",
+   "why_it_matters": "Broadening price pressures diminish the likelihood of near-term monetary easing, forcing the central bank to maintain elevated policy rates and tight banking liquidity.",
+   "source_ids": [
+    1,
+    87
+   ]
+  },
+  {
+   "title": "Net FDI Reaches $9.6 Billion as Current Account Deficit Widens to 2.0% of GDP",
+   "summary": "India's net foreign direct investment inflows rose to $9.6 billion during the April-October period alongside accelerating foreign portfolio investment flows. Meanwhile, official data revealed that India's current account deficit (CAD) expanded to $19.2 billion (2.0% of GDP) in Q2 FY27, compared to $18.8 billion (2.1% of GDP) recorded in Q2 FY26.",
+   "why_it_matters": "While resilient FDI and FPI flows offer external financing support, a widening trade deficit and strong corporate dollar outflows continue to test the rupee's external stability.",
+   "source_ids": [
+    90
+   ]
+  }
+ ],
+ "markets": {
+  "commentary": "Indian benchmarks logged modest gains on December 23, with the Nifty 50 rising 0.24% to 25526.0 and the Sensex adding 0.16% to 82965.33, led by banking resilience as the Nifty Bank gained 0.40% to 62990.5. However, weekly performance remained constrained as foreign institutional investors turned net sellers amid elevated crude benchmarks and persistent yield pressure. In US holiday trading on December 24, Wall Street advanced with the Dow Jones climbing 0.86% to 50539.15, the S&P 500 rising 0.71% to 7430.93, and the Nasdaq gaining 0.63% to 25187.15, energized by an extension of the US-China trade truce. Energy markets provided immediate relief as Brent crude dropped 2.68% to $88.22 per barrel with uninterrupted maritime transit through the Strait of Hormuz. The US 10-year yield held unchanged at 5.03%, while spot gold advanced 0.78% to $3646.7 per ounce and the USD/INR ended slightly weaker at 92.83.",
+  "source_ids": [
+   4,
+   13,
+   50,
+   52
+  ]
+ },
+ "geopolitics": [
+  {
+   "title": "US and China Extend Bilateral Trade Truce for Six Months",
+   "summary": "Washington and Beijing have finalized an agreement to prolong their trade truce by six months, temporarily halting escalating tariff escalations and export restrictions. The extension provided immediate relief across global equity desks, although underlying friction remains high as the US continues to draft tighter semiconductor technology curbs.",
+   "india_angle": "A prolonged bilateral trade truce stabilizes broader Asian supply chains, though any secondary sanctions or technology trade restrictions could impact Indian manufacturing joint ventures reliant on dual-use inputs.",
+   "source_ids": [
+    5,
+    44,
+    50,
+    52
+   ]
+  },
+  {
+   "title": "Fragile 48-Hour Christmas Ceasefire Takes Effect in Ukraine",
+   "summary": "A 48-hour Christmas truce between Russia and Ukraine took effect following heavy missile and drone exchanges that damaged residential and logistics infrastructure. Both sides traded accusations of tactical violations, but high-level leadership indicated that frontlines remained broadly quiet as negotiations for holiday extensions continue.",
+   "india_angle": "Any operational de-escalation in Eastern Europe reduces extreme risk premiums in crude and fertilizer shipping lanes, moderating input costs for Indian farm and energy sectors.",
+   "source_ids": [
+    100,
+    102,
+    107,
+    110
+   ]
+  },
+  {
+   "title": "Bangladesh Procures Chinese J-10CE Combat Aircraft Amid Regional Shifts",
+   "summary": "The Bangladeshi Defence Ministry finalized an agreement to acquire Chinese J-10CE fighter jets, withholding contract valuation and delivery schedules. The procurement coincides with political turbulence as former Prime Minister Sheikh Hasina announced plans to end her exile in India and return home via the West Bengal border.",
+   "india_angle": "Dhaka's deepening military dependence on Beijing alongside volatile cross-border political movements poses direct security and diplomatic recalibration challenges for New Delhi along its eastern corridor.",
+   "source_ids": [
+    98,
+    108
+   ]
+  }
+ ],
+ "business": [
+  {
+   "title": "Godrej Foods Outpaces Five-Year Target on Branded Consumer Pivot",
+   "summary": "Godrej Foods announced it is positioned to surpass its long-term strategic plan driven by 50% year-on-year sales growth in branded chicken and frozen snack categories. The portfolio shift reflects consumer willingness to trade up to hygienic packaged proteins.",
+   "management_lens": "Illustrates value-chain migration from low-margin bulk commodity trading to high-margin branded FMCG products to expand gross margins.",
+   "source_ids": [
+    29
+   ]
+  },
+  {
+   "title": "Eicher Motors Deploys ₹43 Crore in Bounce to Enter EV Rental Fleet Ecosystem",
+   "summary": "Royal Enfield parent Eicher Motors led a ₹43 crore strategic investment into Bounce as part of the electric vehicle startup's ₹225 crore funding round. The move secures commercial mobility exposure for the legacy automaker.",
+   "management_lens": "Represents strategic corporate venturing to acquire early capabilities and distribution access in downstream electric mobility fleets.",
+   "source_ids": [
+    28
+   ]
+  },
+  {
+   "title": "Surging Cyberattacks Hit Indian Financial Institutions",
+   "summary": "CSB Bank, Bank of India, and SBI Life detected unauthorized transactions and digital perimeter breaches, triggering widespread IP address blocks and regulatory disclosures. The incidents follow previous security anomalies reported across private and public lenders.",
+   "management_lens": "Highlights operational risk management, where failures in digital infrastructure and API gateways create catastrophic systemic and reputational liabilities.",
+   "source_ids": [
+    26,
+    88,
+    91
+   ]
+  },
+  {
+   "title": "Murugan Idli Drives Northern Footprint with Delhi Flagship",
+   "summary": "Madurai-headquartered Murugan Idli opened its first Delhi outlet in Karol Bagh, bringing its quick-service South Indian format to a 22-restaurant global footprint. The opening tests the regional scalability of its hyper-focused traditional menu.",
+   "management_lens": "Exemplifies geographical market penetration and standardized operational product delivery in the food services sector.",
+   "source_ids": [
+    22
+   ]
+  }
+ ],
+ "gd_topic": {
+  "topic": "Decriminalization of Economic Offences: Striking the Balance Between Ease of Doing Business and Tax Compliance",
+  "context": "The Lok Sabha passed three GST amendment bills removing arrest powers of tax officials, raising the prosecution threshold to ₹5 crore, and ending notices under ₹10,000. While corporate lobbies celebrate the reduction in regulatory harassment, questions arise regarding deterrence against systemic evasion.",
+  "points_for": [
+   "Curtailing discretionary arrest powers curbs predatory tax rent-seeking and improves foreign investor sentiment regarding regulatory predictability.",
+   "Raising prosecution thresholds frees bureaucratic capacity to focus administrative and forensic resources on high-value, organized tax syndicates."
+  ],
+  "points_against": [
+   "Diluting punitive physical deterrence may encourage fraudulent shell companies and circular trading invoicing rings to exploit higher financial buffers.",
+   "At a time when food inflation remains above 6% and fiscal pressures mount, any transient compromise in indirect tax mobilization could widen state revenue deficits."
+  ],
+  "data_points": [
+   "Arrest powers abolished and prosecution monetary threshold raised to ₹5 crore under new GST bills (Sources: 86, 89).",
+   "Notices abolished for disputed sums below ₹10,000 (Source: 89).",
+   "Food inflation continues to hold headline CPI above the 6% upper tolerance band (Sources: 1, 87)."
+  ],
+  "way_forward": "The government must offset the removal of custodial threats by deploying advanced automated data triangulation between e-way bills, banking flows, and corporate income filings. Replacing arbitrary enforcement with algorithmic risk-scoring guarantees tax compliance without jeopardizing executive ease of doing business."
+ },
+ "concept_deep": {
+  "area": "Sales & Distribution",
+  "name": "Distributor ROI (Return on Investment) Architecture",
+  "definition": "Distributor ROI Architecture is the financial framework used by FMCG and consumer durables companies to evaluate the operational profitability and working capital health of their channel distribution partners (Redistribution Stockists).",
+  "how_it_works": "FMCG firms do not manage retail points of sale directly; they rely on exclusive or semi-exclusive distributors who invest private equity into inventory and market credit. To ensure channel partner retention and commitment, companies calibrate trade margins such that the distributor achieves an annualized Return on Working Capital of 18% to 24%. The calculation weighs Net Profit (gross margins minus operational costs like godown rent, sales rep salaries, fuel, and damages) against Capital Employed (average inventory value plus market credit extended to retailers, minus credit extended by the company). The critical operational lever is inventory velocity (stock turns): a distributor operating on a slim 4% net margin can deliver a stellar 24% annual ROI if their stock rotates six times a year. Companies systematically optimize beat planning, SKU assortment, and order fill-rates to protect distributor turns and liquidity.",
+  "framework_steps": [
+   "1. Gross Margin Realization: Compute secondary sales value minus primary procurement cost (gross trade spread).",
+   "2. Operating Cost Deduction: Tally godown warehousing, delivery van logistics, salesman incentives, shrinkage, and bad debts.",
+   "3. Working Capital Sizing: Calculate Working Capital = Average Inventory + Market Accounts Receivable - Accounts Payable from Principal.",
+   "4. Velocity & Turns Calculation: Establish Stock Turn Ratio = Annual Sales at Cost / Average Working Capital Employed.",
+   "5. Annualized Distributor ROI: Formulate (Net Annual Operating Profit / Total Working Capital Employed) × 100."
+  ],
+  "indian_example": "Hindustan Unilever Limited (HUL) designs strict Normative Working Capital norms for its Redistribution Stockists (RS). If an RS holds ₹20 lakh in stock and ₹10 lakh in retailer credit with ₹5 lakh credit from HUL, capital employed is ₹25 lakh. Generating ₹5 lakh in net annual earnings equates to a target 20% ROI, preventing distributor attrition.",
+  "interview_question": "A tier-2 distributor complains that their gross margin of 5% is unviable compared to direct-to-retail competitors offering 8%. How would you diagnose and address this in an FMCG sales operations review?",
+  "answer_hint": "I would dissect their Distributor ROI rather than absolute gross margin. First, I would assess their stock rotation velocity; if inventory turns are high (e.g., 18-20 turns a year due to fast-moving SKUs), their annualized capital return will exceed the competitor's slow-moving 8% margin. Second, I would audit their Days of Inventory (DOI) and market credit to eliminate capital locked in non-performing SKUs, improving their working capital efficiency."
+ },
+ "concepts_quick": [
+  {
+   "area": "HR, Leadership & Organisational Behaviour",
+   "name": "Peter Principle",
+   "one_liner": "An organizational rule stating that employees in a hierarchy tend to be promoted based on performance in their current role until they reach their level of incompetence.",
+   "example": "A top-performing technical software architect at an IT firm who is promoted to an engineering director role despite lacking people leadership and conflict management skills."
+  },
+  {
+   "area": "Marketing",
+   "name": "Loss Leader Pricing Strategy",
+   "one_liner": "A retail pricing strategy where a popular product is deliberately sold at a breakeven or loss-making price to drive foot traffic and induce purchases of higher-margin merchandise.",
+   "example": "Supermarkets pricing staple cooking oil or sugar below acquisition cost to draw shoppers inside who subsequently fill their baskets with high-margin packaged snacks and cosmetics."
+  }
+ ],
+ "case_practice": {
+  "type": "operations",
+  "prompt": "A major Indian dairy and packaged foods manufacturer is experiencing severe distributor attrition in Western India. Distributors report their annualized Return on Investment (ROI) has dropped from 21% to 10% over the last 18 months despite steady consumer demand. As an Operations and Supply Chain Consultant, diagnose the underlying bottlenecks and formulate a turnaround roadmap.",
+  "hints": [
+   "Audit working capital lock-up: Examine whether aggressive primary loading has bloated distributor warehouses with slow-turning ambient or frozen SKUs, stalling velocity.",
+   "Review Route-to-Market (RTM) economics: Evaluate the vehicle capacity utilization and drop-size distribution of beat delivery routes to see if logistics costs have escalated.",
+   "Analyze trade promotion administration: Check whether delays in processing promotional scheme chargebacks (bill-back credits) are trapping distributor cash flows."
+  ]
+ },
+ "jargon_of_the_day": {
+  "term": "Greenium (Green Premium)",
+  "meaning": "The pricing benefit or yield discount an issuer obtains when issuing green bonds compared to conventional vanilla debt, reflecting strong institutional demand for sustainable paper.",
+  "use_in_a_sentence": "India's sovereign green bond issuance demonstrated a steady greenium, allowing the government to borrow long-term capital at lower yields than traditional dated securities."
+ },
+ "quiz": [
+  {
+   "question": "Under the new GST amendment bills cleared by the Lok Sabha, what is the raised threshold for initiating criminal prosecution?",
+   "options": [
+    "₹1 crore",
+    "₹2 crore",
+    "₹5 crore",
+    "₹10 crore"
+   ],
+   "answer_index": 2,
+   "explanation": "The newly cleared GST bills raise the minimum tax evasion threshold for launching criminal prosecution proceedings to ₹5 crore and eliminate tax arrest powers."
+  },
+  {
+   "question": "For how many consecutive months has headline CPI inflation remained above the RBI's upper tolerance threshold of 6% as of December 2026?",
+   "options": [
+    "Two consecutive months",
+    "Three consecutive months",
+    "Four consecutive months",
+    "Five consecutive months"
+   ],
+   "answer_index": 0,
+   "explanation": "According to the RBI State of the Economy report, headline CPI inflation has stayed above the upper tolerance level of 6% for the second consecutive month."
+  },
+  {
+   "question": "Which public sector defense undertaking recently secured orders worth ₹1,035 crore in less than two weeks, supporting its FY27 inflow targets?",
+   "options": [
+    "Hindustan Aeronautics Limited (HAL)",
+    "Bharat Electronics Limited (BEL)",
+    "Bharat Dynamics Limited (BDL)",
+    "Mazagon Dock Shipbuilders"
+   ],
+   "answer_index": 1,
+   "explanation": "Bharat Electronics Limited (BEL) secured ₹1,035 crore in new contracts within two weeks, boosting progress toward its FY27 order-inflow target of ₹25,000 crore."
+  }
+ ],
+ "_model": "gemini-flash-latest",
+ "_sources": {
+  "1": {
+   "url": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
+   "source": "Mint"
+  },
+  "2": {
+   "url": "https://www.livemint.com/economy/richest-countries-by-2040-these-five-economies-set-to-lead-the-global-gdp-per-capita-rankings-11798119032362.html",
+   "source": "Mint"
+  },
+  "3": {
+   "url": "https://www.livemint.com/economy/india-trinidad-and-tobago-explore-geospatial-land-cooperation-expertise-uav-based-survey-lidar-global-geospatial-data-11798107918319.html",
+   "source": "Mint"
+  },
+  "4": {
+   "url": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
+   "source": "Mint"
+  },
+  "5": {
+   "url": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
+   "source": "Mint"
+  },
+  "6": {
+   "url": "https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html",
+   "source": "Mint"
+  },
+  "7": {
+   "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+   "source": "Mint"
+  },
+  "8": {
+   "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+   "source": "Mint"
+  },
+  "9": {
+   "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+   "source": "Mint"
+  },
+  "10": {
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html",
+   "source": "Mint"
+  },
+  "11": {
+   "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
+   "source": "Mint"
+  },
+  "12": {
+   "url": "https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html",
+   "source": "Mint"
+  },
+  "13": {
+   "url": "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html",
+   "source": "Mint"
+  },
+  "14": {
+   "url": "https://www.livemint.com/market/stock-market-news/gmdc-share-price-today-shares-surge-7-5-on-massive-volume-spike-snap-3-week-losing-streak-what-triggered-rally-11798116443717.html",
+   "source": "Mint"
+  },
+  "15": {
+   "url": "https://www.livemint.com/market/stock-market-news/cdsl-hits-20-crore-demat-accounts-milestone-what-does-it-mean-for-investors-and-should-you-buy-its-stock-11798116982210.html",
+   "source": "Mint"
+  },
+  "16": {
+   "url": "https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html",
+   "source": "Mint"
+  },
+  "17": {
+   "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
+   "source": "Mint"
+  },
+  "18": {
+   "url": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
+   "source": "Mint"
+  },
+  "19": {
+   "url": "https://www.livemint.com/companies/news/nvidia-chip-smuggling-to-china-singapore-to-charge-megaspeed-over-criminal-proceeds-11798134307359.html",
+   "source": "Mint"
+  },
+  "20": {
+   "url": "https://www.livemint.com/companies/news/shoffr-boardroom-battle-ev-cab-startup-co-founder-moves-nclt-alleges-financial-lapses-what-we-know-11798131942333.html",
+   "source": "Mint"
+  },
+  "21": {
+   "url": "https://www.livemint.com/companies/news/oracle-layoffs-what-co-ceo-mike-sicilia-said-about-ai-retraining-and-hiring-as-reports-of-40-000-job-cuts-go-viral-11798130241151.html",
+   "source": "Mint"
+  },
+  "22": {
+   "url": "https://www.livemint.com/companies/news/murugan-idli-opens-its-first-delhi-outlet-what-is-restaurant-bringing-to-national-capital-from-madurai-check-location-11798124626124.html",
+   "source": "Mint"
+  },
+  "23": {
+   "url": "https://www.livemint.com/companies/news/did-byd-s-ti7-copy-the-land-rover-defender-dutch-court-dismisses-jlr-lawsuit-what-is-the-case-11798124444659.html",
+   "source": "Mint"
+  },
+  "24": {
+   "url": "https://www.livemint.com/companies/firing-line-sebi-says-it-may-oust-sundaram-clayton-company-secretary-11798118847210.html",
+   "source": "Mint"
+  },
+  "25": {
+   "url": "https://www.livemint.com/companies/news/why-donald-trump-thanked-air-india-as-airline-deploys-new-787-9-aircraft-on-mumbai-new-york-route-from-jan-9-11798120646818.html",
+   "source": "Mint"
+  },
+  "26": {
+   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+   "source": "Mint"
+  },
+  "27": {
+   "url": "https://www.livemint.com/companies/people/who-is-tom-lee-fundstrat-co-founder-defends-whopping-188-million-bitmine-pay-package-11798117311342.html",
+   "source": "Mint"
+  },
+  "28": {
+   "url": "https://www.livemint.com/companies/news/royal-enfield-maker-eicher-motors-invests-43-crore-in-bounce-as-ev-startup-raises-225-crore-what-the-deal-means-11798113314181.html",
+   "source": "Mint"
+  },
+  "29": {
+   "url": "https://www.livemint.com/companies/godrej-foods-likely-to-outpace-5-year-growth-plan-as-consumer-business-takes-off-11798095249445.html",
+   "source": "Mint"
+  },
+  "30": {
+   "url": "https://www.livemint.com/companies/start-ups/nuclear-fusion-startup-pranos-in-early-talks-with-premji-invest-vss-family-office-to-raise-100-crore-11798099577241.html",
+   "source": "Mint"
+  },
+  "31": {
+   "url": "https://www.livemint.com/companies/news/larry-ellison-loses-86-billion-in-a-year-why-oracle-billionaire-s-fortune-plunged-in-2026-11798108658094.html",
+   "source": "Mint"
+  },
+  "32": {
+   "url": "https://www.livemint.com/companies/news/certus-capital-looks-beyond-real-estate-to-tap-india-corporate-credit-gap-11798086770823.html",
+   "source": "Mint"
+  },
+  "33": {
+   "url": "https://www.livemint.com/companies/news/uae-ruling-family-linked-investors-quit-trumps-crypto-firm-amid-potential-scrutiny-over-us-ai-chip-access-report-11798106779631.html",
+   "source": "Mint"
+  },
+  "34": {
+   "url": "https://economictimes.indiatimes.com/world/money/an-anthropic-co-founder-plans-to-give-one-share-to-nearly-20-million-american-kids-which-children-qualify-and-what-parents-need-to-do/articleshow/137014211.cms",
+   "source": "ET"
+  },
+  "35": {
+   "url": "https://economictimes.indiatimes.com/world/business/oracles-300-billion-openai-deal-sent-its-stock-to-a-record-since-then-its-lost-two-thirds-heres-why-michael-burry-is-worried-as-co-ceo-reportedly-says-500-people-could-run-its-cloud-business-it-has-141000-employees/articleshow/137014458.cms",
+   "source": "ET"
+  },
+  "36": {
+   "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/india-private-company-capex-india-inc-takes-a-turn-in-2026-after-years-of-coaxing-and-cajoling-corporate-investment-data-centre-investments-manufaturing/articleshow/137006119.cms",
+   "source": "ET"
+  },
+  "37": {
+   "url": "https://economictimes.indiatimes.com/news/economy/indicators/2026-india-gdp-inflation-rupee-trade-deals-oil-shock-year-when-economy-had-more-twists-than-expected/articleshow/137013208.cms",
+   "source": "ET"
+  },
+  "38": {
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-effective-us-tariff-could-fall-to-11-5-after-trade-deal-rbi-bulletin/articleshow/137018281.cms",
+   "source": "ET"
+  },
+  "39": {
+   "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-inc-finds-human-judgement-precious-as-ai-seeps-in/articleshow/137026257.cms",
+   "source": "ET"
+  },
+  "40": {
+   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/govt-plans-to-shorten-pilot-notice-period/articleshow/137026071.cms",
+   "source": "ET"
+  },
+  "41": {
+   "url": "https://economictimes.indiatimes.com/world/money/anthropic-stock-has-more-than-doubled-since-its-nov-25-low-and-briefly-passed-spacex-if-you-own-a-nasdaq-fund-youre-along-for-the-ride/articleshow/137022086.cms",
+   "source": "ET"
+  },
+  "42": {
+   "url": "https://economictimes.indiatimes.com/world/business/nvidia-stock-faces-a-new-test-beyond-ai-can-jensen-huang-restore-trust-after-his-apology-as-sps-downgrade-governance-concerns-and-china-chip-restrictions-threaten-investor-confidence-and-future-growth/articleshow/137016008.cms",
+   "source": "ET"
+  },
+  "43": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasinas-bangladesh-return-fraught-with-danger-rahman-govt-unlikely-to-issue-travel-papers-to-awami-leaders/articleshow/137025462.cms",
+   "source": "ET"
+  },
+  "44": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms",
+   "source": "ET"
+  },
+  "45": {
+   "url": "https://economictimes.indiatimes.com/news/sports/cricket/ishan-kishans-82-indias-bowling-blitz-sink-sri-lanka-as-hosts-win-by-30-runs-to-seal-series-2-0/articleshow/137023394.cms",
+   "source": "ET"
+  },
+  "46": {
+   "url": "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-4-8-strikes-himachal-pradeshs-kangra/articleshow/137022211.cms",
+   "source": "ET"
+  },
+  "47": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-to-attack-cuba-pentagon-weighs-military-options-as-cuban-military-prepares-for-possible-us-strikes-amid-rising-tensions/articleshow/137021388.cms",
+   "source": "ET"
+  },
+  "48": {
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-amid-41000-job-cut-reports-co-ceo-hints-at-slashing-93-of-one-divisions-workforce/articleshow/137012144.cms",
+   "source": "ET"
+  },
+  "49": {
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+   "source": "ET"
+  },
+  "50": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+   "source": "ET"
+  },
+  "51": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+   "source": "ET"
+  },
+  "52": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+   "source": "ET"
+  },
+  "53": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+   "source": "ET"
+  },
+  "54": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
+   "source": "ET"
+  },
+  "55": {
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+   "source": "ET"
+  },
+  "56": {
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+   "source": "ET"
+  },
+  "57": {
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
+   "source": "ET"
+  },
+  "58": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+   "source": "ET"
+  },
+  "59": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+   "source": "ET"
+  },
+  "60": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
+   "source": "ET"
+  },
+  "61": {
+   "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+   "source": "ET"
+  },
+  "62": {
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+   "source": "ET"
+  },
+  "63": {
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
+   "source": "ET"
+  },
+  "64": {
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/a-10-percentage-point-tax-cut-could-unlock-rs-60000-crore-in-government-revenue/articleshow/137011236.cms",
+   "source": "ET"
+  },
+  "65": {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUHpTdWtTUEZReXBWYmhlM2FDeWNNVzNyd0hmbi11WEhiWHZPRFkyY1AyVmFyU2xvUlVxbW16WXcxTmlUamZzTUs0V0VxRUl1d2ppdUNCVDJsOUlMOHVTaFU5QkdhOTFEMmtvcUZhWFlOcFBLWFVjSTZtME02UHd0Vm1YWm82a29xTzZ0LTNDUnhCWnlKeU1QV2hLUTVwSmtMLTdCQ3hWTFNkZzVfYjFNQnVtMnQtcHVkb2tadTN6TElGeXRvV2VLUUc0azhDdXlaVjhPU05R0gHbAUFVX3lxTFA1dnpNT3RPajJpXzlfcnNoMWRJUUQ0dVU0MUM4X1pFUjJiZHRpYTRncHVkR0swRExkVHNiTWxmRTBuQjllMnZxVWx2Z0M3c3NNczdsQW1OandSRUZweVdHcnB4dGgwTnNDMk9VYjdrNmplZ21FMEotUmQ2cnhqcWRaRk44OHNnYkVvNlRONXp1LXhJSXRJTFJMSEIyQ08xajNTV1pGMFlTR3RaMXJWZllnSW9qMWg0amc3d3RnbWNibkJXaGR1eUFGNEcwdVNBWmxscVJjYW9UM2NIaw?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "66": {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSEZKMFhYZmNJeWx4UmZIOFBxMUQxQmFmVTFWUmVmMFdLNFBzb0xXZ2FwbTl5azQyZVBxMVZkRkt6RnN1T0ppQmxHV0pvV1RVSjNwdm9felJNOTA0eEJxcWk0RFdnNVdWZVB4dERBLXRSZnI1QzBERjBwQ0JnMk1nWHJfc09xVVZzWlFBTTByWGdLNm5pcGlsb1U4UVlseDVZQnJJR0tnN0FWZXFPa0EyeFZIbWhtMnpPSGdkYloyenBWc0FOYTN3UVNGanhGXy1uMDFLVlpQa3HSAd4BQVVfeXFMTkZVcEE1azdXRDgtWGZfR0l5RGo2cnRDX3JwbllicTFmZUprRVBnZFBlN3FPUTZzYmNUTmtSOS13d3FJUk5WelpVYmh0YU0wTXRIcmJlak1wY2NMOE9kcE5hSEVyOEtOQTNmT1l6c1RyaEtnbW94NnJROFpNUkg1Yk01S053VWpzYzFrcnRPMWl5UXB1M1B4QjJ1MzY0b0dxcUZ5RUFBTFhkRWZHZnBYTzFiS2tWRDM0cTRBUURkVjhhRWp1bXdkMXRLSjRESTZlN0NVT01EQzYxZFlfUlRn?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "67": {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTFpaaWFORVF0M0tUY2h2N1JFZUw1a2hvcU5scC16TGxna3hvNEF6QnAyWE1nRUpJUml4MHFOaTJMb01wUWVwaGNvcURVZk0zOGxHNmVtN0ZVZXRVNzRpNTlCNU1vVE9raHBMWjJodTVDeUxpVmFXR09qOVNmMDg0NHBPQkhyb0VFTk9aTGp0Z3BUaUNmN241UTJnUDhKdTFPaXA1TDdESjI5ZjEtbXNaN2J4Xzc4cHMtcGpRaTk5R0trZTVPM1pQNVNVVnlGUS14eDhNQ1lDclBlUHZCNHFGSzZESmvSAeoBQVVfeXFMT2tQdlZPd19VTGZUSWFaM2xGaFpGQlh5cWtNdENCOXpRTGJFM0tGUjhWMGVrTDVXSld3VWhfUDZ4UkJYcGRsZGVHcVk5SG52QXJBQTh1MW1DSmdqQTVxQ00ybUUtTGd5R2tfZHRrUDh2Q19IQ181UHZoaHJNcl9xQmJrYnpSYjFoS2dKdTJGX0FvOUJ1U2FleGd2a1hVN1lQcFo5M3htcVp0ZHJsWUY4SFF1V0VUOElrTmlmQVdFclhrSDhmakx4bjAyNEVJTE05Y3Bnc0xtN1JRa0MtRV9tVmhSNjRnYXhudXJn?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "68": {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNy15SlFFc1JVSFkzS1JKUXB3Z3BOME9IZjZWYmJNOU0xMjdmcXlmTkQ0ay1ZWklsNl80ZzJCbFNSZHFyU05Wdkw2QU9ldDhPbTdvSFBsazUycXFCeGlja3RqQ3MydmpILXI1bVB5QTl1amtpQTZrbFhHM0tuZG91ZzM2WkdjSzBuSlhXRDdROWZrdE1mZFp0WGZsb0lVcHlTc1JZY2ZsRTc1d2Z0amx4bFZBamxZdDBQOHZXRkU4UDZjdDBFUzRhcHB2b3l5dWpNMGEyZGV1d2ZrUdIB3wFBVV95cUxNZmRYMGV1TXdkZmhta2VrdmJIQURUTVd6eUZ4YXBPME93R1B1ZDNKZ3lOS2VtTm5HNmx4SDRNU3Z0YVAzbTYxbWRJMllRMHA3anJGZDdoQlJ1R0tuQmt6dE1vd193ME4tdDhzdzI5T3RDRDlwUDBrV0VGTGxRRFpNMEpRQS1ERmlnNHNrZHFZWFdSR3dGX01xekZ3NlNwNWYtVlc1S3NUMjh1SlhhbjV1LUlBR3RqMjdtcS1JWEFKTHNxaW5ZbjhYX2V1QmlISWtrNzg3a3BSeDM1b2Z2QmNn?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "69": {
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVUcwZlVuak02czJZbml4Z3JORTRPRFNwTFBxMUJsc3N6VDlDaURJdWdNeFBlejk5eXBjWTR4YjA5VmFJZDc0UXpXUlB3bTQzLXRNUjJhYzQ4RWg4RXQ0dkp5b0FnSklDNFloSjk1N3ZuY25uQ01tZFZ4RUpxMVFxdzZTU1dVY3JwNkRFOWRHVjN4bDkyUHd4QkkwYlMtU0Ytc0hHWFMycmJjaGhvQVQ1Sm5NT0tVZWk1Nld4LU5pa2JtTWhqVGs0NVFjSnk3Q1RGanNNdWRXQzJiUHNVYld4Y2dwTTQ4Yk8w0gHuAUFVX3lxTE5jNTEwZW5VNVhJSGlqX1pCTy1ZbGtPZlowMWtTZk5idzQ5TzNiaDVKU1BaVVJtX3p4X2RySVQwZmVUekJVdnFMNzR0MUI1US01UHhXeEQ1WHFZN096aE5FcFU4dUlpcTNCQVVENFBwT2U0WHZ4Sm0wcm9iOUFZRV9yYXVHUmt3Zkd6X0dYRGxTTE1oODdFam1IVWFzdzV4UkYxRFJZbGFJdEs0N1JKWVl1RmNYallGOEd4cWVzX1daRDlWcVNOQkVnaGlLOTEtQXkyXzF1UWpwWXBTdGRZVkgxZmQ1R3ROMDhNSHJEWEE?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "70": {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNQZUl2VVpWajIydVZfdXhYVUZxOGxXV0NPTmduWkFNNWQ5RnJnUkxXaU5YdVk0MU1vX2VDTUJyWmpBWjRYOXFYZHpUSUVLTV9LeGtzSlhYRUM0V2szcUJNdzc1Mm5iRXNvYWpJRXpBSHhOZWxJbVQzRk5iYThwZTVOblQ2MkFyM2NremRlY3RkMmNmS3dNRmI5OEViQkFMVHF2MzE1VUgxTGhxZmVleEZYWmRkamtobHZzQXJlT0pBVnBsRlB0X0lDb3J2T1ZEUWfSAdcBQVVfeXFMTUNpVnd2NUdYb3BNdklSZXBqWkxYdWt1VlY3Z2VGNDhSUGVDZnFBN1RGZUtxbjZaTl9UMFpRU2FIelVUM0x3TVJqSXE1bTJ1cmRXUENZQVpZSHNYMXE3N2tadmRuVmo4Q3lPMDV4ZGh4dEJLRGp6bUtTX1RvSVRuTWlYZjF2QmtCUzNEeU1oVWVHcGZiTS1abUNaV3NrMmRBamFPT3d5eUFsNjJBQUNhMmtCT1NfekQ4bHlVMjNrV0ZBNGxZeFYzN1piSWZSWUJGM2tNbU1XUTA?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "71": {
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeTFmTWQxdDA5eDY3R2dURmFDTnBlYU9vTEJpRWVNc1FzdFFabEVxN2oxYzJhd0c0cUUycHdpb0xMYTVIMUUwcFM4Uzcwb0c2Vkg4eGhmenNHWjRKSGhOZXNfaS1JZzhiMEVmMGs1UGdEbDFTTXF3T19Cc3VzWnUwSE56a2J0QUt2X3liMmYxWk9qRzhFTEpCXy1HMjJYN0NoV2g0MUZnNF9rS01sNlBuNXUtbjVYR3ItcDhuckJSYVBwOFI0VXJfMUFVd3FPMXJCMFNUMnozWkZTdFNWWEHSAeMBQVVfeXFMUGhLSlVtd1JaWU5ZVkpIdUJaTmxSU3VwTjA0eVVUUTlpN0UyUE9qaEZvS1JJME9RbzEwOEhRalRQQjRtWG5lbzhKYUduSTllN192aXNmR1NIeTY2QmFiQTE2RkNEMTI3dmlYMUR1Zldka0x2WENRM1NYa1dpZjZIWExvbXI2WXlyU0xnR2hERnVQbTF3TDBVNVAzUUgyYlZYRGt1dXByMWI1U2xBVlU1ZkliMTl4Y0h2NENXdzE5UE5jd21ETU5Ca3pMNUc2enRaeUNCSlVaY2NkWWNCTnY3c25sWnc?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "72": {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbjlVLWdFR1V1eE5fbTZheFk3SUVjbVVNUFVJTjNGVFpvM1hNemtwVDJEZ3IweGs1RTVKOFZzeThJR19xU2RZT25fNnFkaEN4Wl9oeFB5UDc0dU11d1dnUGRnVkhZODV1XzJ2UktWNjZHeW9YTnRneVhYekVGdTVybmJoaEhvMFUtMDFNcE1UR29hMnpISVJmMWJYZElVc0JqNDNxaU9OV0I5TVJSNDJ2aHVrUzlPVTNTSkpUZEFmZ1V5UGs0SEw4QVN1TnZpV09lUVc1StIB2gFBVV95cUxNcWVUUXRwMkxuRTZVckxwSXMtbGRadU9ldGlzNXlibDJMZVhaaFFEWmI0M3Bla0t2VTY2VFhia2U5cDhiWWhyX2wzb29NU0FjNjNxbjJVZ1BxZ1RxaEs4bmtLRWZCMmpsUzU1OFJqekszYkpmaU44YmwtX3o0N1dLYlZORVBZTXh3bmtpclZPTnhaaWNNOGtNTEpaMWFMX3JPQTJHamowY2FYdl8xcGxZWEtWQmcyOTNyRjRCd21pRGN6NXlnVmtUdFN1WFUtcW5BV0gtcWJaWWd0UQ?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "73": {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeDg2UkxSVlRKMmpia3JNR04ycHFjLWNjWXRZTkNfZW41YlN2dlFuV0FsdzlOX3UweWdoSEdoQy1GU1MtRVdYVktidVlqVkVMYTB6RWd3MmpCaWRWMjQ4RDQxcmdWNURmbnpZMnBUdVIySE1SVU9OLTY5YmFGT0pyV1c5eDBiNEZMdk9OanFlVU1OQWNNSXg5UEtya3Jzd2FjcjE2dWxfbVhtaVE1SUVoWTg1ZTVINDlEbDVtbmRQQ0l6ckoxUk1COV9Iak1vdXZ4WE5UZXJuRFhIYjjSAeABQVVfeXFMTWw0WFVab0xuQTRfNGZDTVByZ0c2Y21GeThMcW5XYV9oTEkxaEI0MG13bTEtSVBGTmhhbjBEVXh1QnlvRE5QMTdYaWZfekFsTXZJd0J0RmRpUUJSR0Jnam51ekVXZWk5NG0xbzh5b2oxSGdWeVNGR3BfZVZoR19kQjN5VWVRWXpqVzdrdEZXWkxUM044eWZxUTAwRW5jLUNyY0x1aWo3SlAxUGgxcjR2cEJfR01Kc2d6b0tpMmdHN3NvcmxHRjNiZUZuLVNKcDd5NkJ0c0FrejdhYTNUOXRnbmU?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "74": {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanUyUmgzcmJDQTN1MlRhNG9KLWp6SHA1UlFCMXBYV1BlNklaUnIyamQ3ZkQ3NzVuc1FJSnEwQVlGeEYyUnZYRXdIb0JuQVBISXRhREJ5MmZaM0UzSEhJeVpwRlVMRDh4bHg4VjNZZXhSVWI1TW1rNlhNR3lBbHBja1hTc0QwbjRfZkNuSmxxRXdnT1kzVTF3aUJncjdkUkRFUXMtN0ZDVWpaNVQxS2JfOUp0eVR3MnRSdmdxa1B2a1FZLURWbUJqZTBLS3BvTlJIRFJ0a0ZB0gHbAUFVX3lxTE5ieDdFNGdFY180ZzhFWS1iTmRrNXVSVUlWWEJJRHpHTHZjMHFLaFo3bHIwR2FkSmF2OHYxNklYZkV3ZHd3R0Yzc1lRMGIySkdwNzh2czJwbmJjSVpVWHR3R284ZHJ3WEZLUnhvNGRZRG9EQ1VFQ2FXUzNTQ2dqRXRUNXV1Sm5USTJtUlRzMEpQeVR4SGNqbHpWcmRNeEJIcXg5X19lOVhrUDVJU1l4RGdoYUJPbzlJR01Sd1BNQkJoVFFadTc1X1NCYXBTWkEzLW9jYVQ2aVMybE1zSQ?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "75": {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkNrMUxILWNDalpfTTRQQ2dUVXRLRXljM0lGcGxidlA3Qjh0ZktDUkw0MkJFMVM3MW1oTVNjMl9pdXRrMlQ4OWg0T0VsaVUwcEFUZEVnLXNFWnJoY1dlQnMxZlQ1VHZXQ3k5ZVRKLW5jaXJXWktjWndEUVZtSE9lbTFTY1FFMGdsSW80cDEzbjFpRkxNMUQ4dVY4ZExsRlk4SHV2ZkFOWmJybUNvMXUwZlRORFpwVjJmOUFWVmZabGV5WkdLTVlQa3ltSEFscWZKamJXdkZFTTlXMUNN0gHiAUFVX3lxTE5oY2VpUDVUcUNrV19fTk02ZXExNmxFZUpIc0hsLUdwSXIydlZRNFVtdVhKX1ByMkotYlk4d1lzanp3Rm9qRXVwcjByOWFZQzZVNEt6MVJsb0steTFkYXVPTEV1LVdObGl0cENNczhWbjBlOUg0c0U2Wl9mVlVzdmhOX1RiNGVwSFRxQTJDeWxfY09zU2NpT213TzdRM29GaFYweW9QUjJOT0J6TERxVTd1Qm9LQTBRdDZreWRFVWpoTklhV2k4S2dyTHNKbVdRMDNTeWJIaEQwSG11ejRkTlN0LWc?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "76": {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkVUWWhKS29lQ0U5N3otMWZ6ejEtbTBYdjNGRzdvLWY5UlN0cnA1WnVHOWxHZG5KNXZ3TV8yN0JpaGZtVFlUVTRQR2NWcFhTSDRuX0VBdmlJYWNHU3JycW5PLVhwTWItMFcxbGVuSGZ2LVBPRjRWUTZWdm5jcmFzdVRqSzJuVlFiMjVmQmZBWW9KSDZsMFYyNEsxWnJYdXVnVkxCSGliRHNlWkxkdFpSaGxDSkpTX2M4aE95Z0g4aUt4Zmo0SGRwTjFiSnkzd0hza3fSAdcBQVVfeXFMUFVyV0JTOXhDN0pmVUlJdDBWNF96cHBncGRDcmJDd2VLRW11ODY5cWFMYTE5Tml4aUFHNTRaZllFcGVrby14RFhjY2wzTEV1QkRvSE16aGVVSGtIOEgxV3FWM0Q0NVprYlo5YTZNY25WdG9xcXJXYk9jb3Z2NlNCb2ZkNGlqOXJySmtPNGVRU0hadHl3QWp2RkpMRFliQ1ZGdTBwRXExOWw0YW90MlNkNlhmWGRMX0k3a2FGOWtfaUdsb2E1bWZ4TjQtWWhEUGNGTXU2c0E1dlE?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "77": {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQenpjVHF3LUQ3d0ZfRFA1ZVZ6cmJfOVUtX0tPTUJvc1RZdDFScGVzanp0eEczT0tZVkJBcjZCZk94MkY0cl82dnd5Q3daWmdyUkNUdnJURzhmOTh0VDlFMFh5SUtmM3B0MW1vcEZlRExxckNRdW1RamFDaGNuSzFOQ1d1bFozcmJ3eFlObHBNNjFPOTFvMjRBQ1ZxNHdaQ0t0MmpfWmtwVjBhbDNKQzFILV9XcU1FM3hGLXoxc293TVBqbUp5aGk0bzZ0cF84V1BGWmo3Tm9B0gHbAUFVX3lxTE9fVkdKVGpRQnZwVVZXd0txTWxVbWZ3YkVKcUUwTWFrclZ4aXJwZnZZdmJhdGtsUFhqY0ZieExMQ0ZSY3hZeVlaN29LUnljR2xMSHRuTXBVLXZuVFRQYTBIX2RTV0dQY0tURnpmQ0FaZUVKd1JLVDRROEQ5VF9RajFhSjU1OFFJY3IyWXgzX1pnZkVJbk5pUDA3QVh4bVR0el9ueUFqcDFSMWZZbHZ6WW9YY1o0S1hERGdfRkpQdlJoZHU3eWlxQ0NjMndyN0hMLXZvUXVnM05Na3ltaw?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "78": {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3UzX201WmZROEZLdXhrdE1vTE9RSXVvcGN0UDk4QWpyV3k4RGhRaS13SENTTGt4V2NINm94Z0trY2JlNUVJLW5lb2xVd3E2aVpnUUNXcENYLVFiZ1g5a2IxRmVDNGx1N2puYVEzZzdiRVAwNGhkRkhCZnRqS0I1enRsTkEyUUdVTDYtZ2tMeWxTV053UUpTWk5GbEk4MldtRjRrdUxQUG5DQlg5SzdhUzI0MnlnczUzUm5SUjg0OVAyVnBWaUpGRldqb2LSAdIBQVVfeXFMT2hYX0cya180MlUwazV2NjVlSWJONktqUUpSRkNGNEltUTdkWV9xSDRudWtEMDkwYlJCZ19Id2RKYWJoUkZXSjlhbC1mdjlwXy1DWG9DTkNXWDRkeGtvZHhZZzhWZl9EcDBDbWl2dVpNYkM1ZU1vOVhLOTZ3aDdJVXNJejJXZ2NMTmU0Yno3LTRMbm1OVEpONElJMFdRZ2NfNVBfSmZiVnhMWDN3VmpKWURDc3J3b2ZxWmxEUXEwUFh1eDhWX3BfNGFNRUpKZHlvOUtB?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "79": {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHdubVI1QUpKRmYwbjdOSmpJTEgxMXA5SEdQSm1KQjR2ZGZBYlNqcnFlMGZMRnlVUElBUGVuYnJiVmxvdWpMZXd1NHB3eVlfRWxvdlRJWGRUVGFvclZadS1XRnBBUmtHQ0pGd0xYaEIzZi0wRzVBS2dQY3RWZF9sbTZaMnpyZ2gwMVIyQVNvQ0g1V2hxdkpvN1U4N3hhV00yVElHWjF6OVcwM002NW4wcG1yQTV5aWdyMTBNaENUT3A1SFFZY1RKVTNldnRkN3d3QTRZ0gHYAUFVX3lxTE4tQ2pKelgxcEVOTDRKNGt6UFNJc25ucDJTOXBSbG95a0lpTlZXWmd2SnV6d3RTUnFveGg2M082QWo1bnpSQTBKekFDNkFjRk5McVVJZTVlRlE3c1NLblR0d0J1LU9SXzVOT1MtMC1CYzA4b2hTZFRPMHNxYWJocXdrbWgyelVKVnJFM0V2c2tBSkYxNkQ0aENHbmt5UC1oWHN6WUFEeWhZV3V0Z3pIeWpVWjBtSUowSkhQa2dxWjN2Qk1zU1hjY0k2UVBmQldvSmx1YUFBRDVJaw?oc=5",
+   "source": "Business Standard (via Google News)"
+  },
+  "80": {
+   "url": "https://www.thehindu.com/business/Industry/dr-reddys-ceo-erez-israeli-resigns-effective-march-31-2027/article71854372.ece",
+   "source": "The Hindu"
+  },
+  "81": {
+   "url": "https://www.thehindu.com/business/sebi-notice-puts-tvs-governance-under-spotlight-sundaram-clayton-director-quits-on-promoter-feud/article71853672.ece",
+   "source": "The Hindu"
+  },
+  "82": {
+   "url": "https://www.thehindu.com/business/panacea-biotec-stock-surges-on-350-cr-unicef-vaccine-order/article71853552.ece",
+   "source": "The Hindu"
+  },
+  "83": {
+   "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
+   "source": "The Hindu"
+  },
+  "84": {
+   "url": "https://www.thehindu.com/business/lupins-denosumab-biosimilar-gets-approval-in-japan/article71852705.ece",
+   "source": "The Hindu"
+  },
+  "85": {
+   "url": "https://www.thehindu.com/sci-tech/technology/technology-development-board-approves-second-cohort-of-23-firms/article71853388.ece",
+   "source": "The Hindu"
+  },
+  "86": {
+   "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+   "source": "The Hindu"
+  },
+  "87": {
+   "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
+   "source": "The Hindu"
+  },
+  "88": {
+   "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+   "source": "The Hindu"
+  },
+  "89": {
+   "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+   "source": "The Hindu"
+  },
+  "90": {
+   "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+   "source": "The Hindu"
+  },
+  "91": {
+   "url": "https://www.thehindu.com/business/sbi-life-flags-suspected-cyber-security-event-blocks-ip-addresses/article71853946.ece",
+   "source": "The Hindu"
+  },
+  "92": {
+   "url": "https://www.thehindu.com/business/Industry/nasscom-urges-us-to-consider-wider-benefits-of-global-technology-operations/article71852917.ece",
+   "source": "The Hindu"
+  },
+  "93": {
+   "url": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece",
+   "source": "The Hindu"
+  },
+  "94": {
+   "url": "https://www.thehindu.com/business/Industry/bondada-bags-5601-cr-order-for-bharatnet-phase-iii-project-in-gujarat/article71853256.ece",
+   "source": "The Hindu"
+  },
+  "95": {
+   "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+   "source": "The Hindu"
+  },
+  "96": {
+   "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+   "source": "The Hindu"
+  },
+  "97": {
+   "url": "https://www.thehindu.com/news/international/sri-lanka-says-no-talks-with-india-on-proposed-land-bridge-since-2024/article71854189.ece",
+   "source": "The Hindu"
+  },
+  "98": {
+   "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece",
+   "source": "The Hindu"
+  },
+  "99": {
+   "url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
+   "source": "The Hindu"
+  },
+  "100": {
+   "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+   "source": "The Hindu"
+  },
+  "101": {
+   "url": "https://www.thehindu.com/news/international/amid-soaring-living-costs-sri-lanka-mulls-fresh-imf-deal/article71852935.ece",
+   "source": "The Hindu"
+  },
+  "102": {
+   "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+   "source": "The Hindu"
+  },
+  "103": {
+   "url": "https://www.thehindu.com/news/international/cambridge-university-chiefs-face-calls-to-resign-over-inappropriate-behaviour-accusation/article71853062.ece",
+   "source": "The Hindu"
+  },
+  "104": {
+   "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+   "source": "The Hindu"
+  },
+  "105": {
+   "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+   "source": "The Hindu"
+  },
+  "106": {
+   "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+   "source": "The Hindu"
+  },
+  "107": {
+   "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+   "source": "The Hindu"
+  },
+  "108": {
+   "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+   "source": "The Hindu"
+  },
+  "109": {
+   "url": "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders-part-2/article71848044.ece",
+   "source": "The Hindu"
+  },
+  "110": {
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "111": {
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "112": {
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "113": {
+   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "114": {
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "115": {
+   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "116": {
+   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "117": {
+   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "118": {
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "119": {
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "120": {
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "121": {
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "122": {
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "123": {
+   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "124": {
+   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "125": {
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "126": {
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "127": {
+   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "128": {
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "129": {
+   "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "130": {
+   "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "131": {
+   "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "132": {
+   "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "133": {
+   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC"
+  },
+  "134": {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZTBBSEo1TFBUS3l1SjMzbTluZzluc0VaeVdmSlZ6czZvZXFGVEJ6V2NuZTQ3aGNtalBqWlZ2WGNPSllsNXJCS0ZwQVZoU1BTaGVTYXdNNUFLX194cEh5QlN3bkFrb205SHdkbkFXdUd6S2ZJdnJQSmxyM3JTMjJtQnIyLXVidlVmV1BLZzRyNHp3SmNTYlBWMmx0d1ZIQTZOWjREN2NjLWhINnlLVHcwZFVrTVZOUGF4OE9FZDRlWG1VMmlmSnkxUk1kcG52MndNZWtWQw?oc=5",
+   "source": "Google News"
+  },
+  "135": {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzVURldZTUlnRHNQZW1QS1BQMEJyVjZ2dVZQTG9GTEp0Y1p6NWVOVnFjZ183VW9zb1VJai10TmRwN3RFekc5RjdlcjctN28tZTNWb3RLT3FrbEJvV0pLOHFYdG1pVVA1NzFVY0tjYjZrRlFMODBLSmlwMEVyVWJSTnBGdWtaelRTVnFyUW5kYlh6c2k4RkZVMDJqc1NCbmNRTDJMZXBBcExXcWszT1VkeTA3LTY1cTZyMk45ZnYwSUxPZmFhODRoM0N30gHPAUFVX3lxTE8xQUlUTmp5d3drelRacE1xR1lXY3FmOUVCak52TkRsTmt4RTRwVWx5ZHJSOGpxVjhmNnJwZEg0TzJBMFpJV0d6d2dPMmlNUUVBZHdUb2UyLUFsODZpLUtCU2hpYVZLT25ISTNWRmpVcnFKVTRTWURCWHFjWkw0bkZENGljSnlHMHF6X1psbG5MS2lwQUZuVU84bUhWTjJQX2t5dUZsVHBaZUZadmpHaVh2S3o2RUU3OG5EOFRud2RiV09nWkZuZi1ZSnppTGh2QQ?oc=5",
+   "source": "Google News"
+  },
+  "136": {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWtGVTNrUTByNGVVYjlBOEJ3aDhSd0JSdmZ5T0V1RXVMdUNoVzQ4WFhiTUJVU3hydWxJWTRjdE9jQ2pJTHN5MURweHJOTTdST0hpMEhMZXdrVDJjVks4azBJdmJHc1ZGNEJKcUdzXzBnSkVISXhMTEJmX3EzSkptT2wzQ1l2Zkc1ck1YZU41T1FKRFUzejhFdG0zSHN6RjFyc2dBOVU2ZGhWMVBDZ3JjN2U3d0hNVHZKV1RIUkJSU1VEZVVzMk9N0gHUAUFVX3lxTFBSdWJGcm9yeWthMnR3Zjg3S1o5cHZ3ODVWSWkzRnhTaWlwTE9oWHBKS2NiVFNlNjdfVFNEZTd6Y1dDaEVfdEtHZ0xzS3A5Z2RTT2RJRnhGcWE5c3R1R2J1ak5sOWFuMHBCSnBRZVZZZUN4bVdCT094VFk0RHZ5SVBmenhuYXRCVGR3dXdCcXlBMXpPV2lPRVRZX1ZCdTZRWnVDX2FyWkliOHVkX0dtNnBDc1NGd0NCS2RUXzFMR0lFWWlEMHd0ZG8zUHFTUGVxeEdnU2Zo?oc=5",
+   "source": "Google News"
+  },
+  "137": {
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQjl6ajBoRHdwQWFlbG1oelVIY2V1emxrWENBdzVqNzh1N2NqT1pzdFpnSTJHYTNmYXJZU212M3Z4bVd6SVoybVI3OXJiNUFhR1pXQWdSWmZRZV8wck05VDdQZHdlVFpzRVEzUVN0NGVyVnZMTlJESDRwTm41d29sSkl4dnowc01fNlN2S2duUHlaNktCLXA2Z0lhbDA5Z2Q5aDYyQ19KNVF2VEhhT1FaeElqSkZlQkNneE1LbkpnQjBDdEszTlRZTzF6aHRxdGVvWkw1cTlmNGhYVmR2a0V2VDk5cko4TEhPRURfN2liTi1oOUVR0gH7AUFVX3lxTE1OS0syYTlmejZjVkN2Y0ZUSVZhcmFNUWY0Z1k5Q0NXM2s0N090ZXBwY1IxTUJNVVZidVhrbzRYTmtQTlNicDlSNEVWLTl4MjNlWG1tclYwTTgtZ2ltVHZpR2htOWtrcVlqY05qVzRDUXpYekRqWmYtZ0tXZXhxWk5QTkdnelpZZGJmQ2QxNXh4U21CR0NfaFZ5WTZMTkZTUmx5YXN3WXZyeVkwTXhfajEtWU5hNmdTZk9lSUI5enJjTnJ2UDBQVTFVNUx1UzNLU051Z2o2R3MyeWo1czZSVHRNNTVISEpwV25valR6Si1sdzZLbV9JNktOeGZV?oc=5",
+   "source": "Google News"
+  },
+  "138": {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdkJGajlwZW1pZ0V2b0JraHhLVEpHdFNLaUZrRlgxblhxVXRwYnByODlWdjRrb0RWSVdHZlg5eWZTbnFyNEVqeWxjSHAzSjBILUhZOG5wTVZxaVdIMFlKRXdKV3liZEc1WE1qLWpSZXR3V2NweVBEX0NIQTJfVlVJQ2xEeTI0YTdidjdfN1hPaWk1Q1Q0dE5aVDljUVR6ZDBKSEVsU3V0eWNEdW1tVlBPMW12b0hGdXdoTHNhSjV1ZklmQ2JuZ1E?oc=5",
+   "source": "Google News"
+  },
+  "139": {
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOXo3cVVTb2lSMlFxN1p1QmpLZU1oWGJDQldrX0VaLXMtSnZ6N1NmczAxUjVqSm43RUVkWjUxUlNfdnRBNkVrOTNQWnA0YmtQSGRCVTNvMGhnRjkyMGR5OUxkcHlockRMbE9lWEE3NG5yRnFQTDVHRWthaGlTYzJTSzZzUXRkUDdDM29DY3o5aF9MdEdRQ0QxWlJyZGQ0UHV0a3NBclBGZXdEWkJBS2tkSnJoWkdTZWlIYVQ0dTViZHJmSlBWS2NmaHJ6RjVldWwxdDBSRWRMc0tZb3p1WjVmaVJQQUpTMEUzMGMzOTlJSlRSUWPSAfgBQVVfeXFMUEZaNDltRWlnZXU4VmF3TEV1Z0lOcFhmTklVRUlIY0xybXE1RXBvMVBoWjVTRGtrZ2ZPU244RTNtdUt3T3o0ZThaNjU4SlB4ZF9UYURkVkoxZ3FCZklkcUwzNjdaX1pMSWFDVTRZMUpXMzJYdzJ6UW01b052dmpkZzVKblBiY0QxQ1NKZWlZUmZJYy1WOWpsdkNqRzZBaEFLQVlNV0lhWElxbi14bWtjeWZ5Z1ZrYWZWOU8wRnVOa0dybTdRRG5VdVRYQmxaQ2lCZlVKd1JvTURRUDNWMFozQVZ4Tmwta0tBOEk0eTVVUWhxVlViWUhVbC0?oc=5",
+   "source": "Google News"
+  },
+  "140": {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFFjYWZlWVVqQ0VIZWpoYV90YWFiN1BxNG9EOGk2cm5HVW5mTFZYQUJXbmFRU01mTEpRRzIyc3VWNXMxcG83cWNXTWx2M2VlcnJVUkJHRENUUE1HSmZZS2NoUUEwOE14RTdLNnduZ2RNWUowZXpMNmRxUXQ0QlRFYmZhNUQ?oc=5",
+   "source": "Google News"
+  },
+  "141": {
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPU21WaHJrZDQ3SzRLVzloUmI0eUQ2bzI2S3BFVkk2MDVsUGNKbm01dTFLTWpISFNUSEM0eVBDYmxkSjJScDQ4WUEySHVoalBjVV9PcUVhdFNNa2RNWHNvTFZadnFVRjdVMF9VVDhVYXRMTG9SWklHT0doWlFuMnRZNHZuV25KS2hVUUlvQkNOV2d4NDRveFJBREZyOG9TY3BOQlV3czZIcllpWl9MX1U0ZS16Z2hxU0FTekY4T0tndEVTRWZkQlVYem9qOU5QRGh6Z252XzBqYzkzWXlQSHd6ODVWOVZQSEF4aV9zamNHYlF6bldReFhZTjdYaXk2VUQw0gGGAkFVX3lxTFBXVE9LQTNYcnYzX1psVFBfZnNvT1U2Ql9TT19VaHpCUTc2SUJxMTdoN1F4YzVVNjcwSXpSMHlWcnhCZmtYNmFSQy1wS21yd01OYlk2WHAyeXdwdWJYb080aWE4aXRtb05ZaG1qeXc2XzdNYkdyOHFPbHEtWU5vZzR5T24yOW5vVWN3UGtwVk90czNNQ2xOZy1JWDBxaEVaMlJydXFsZTEzMlplLUY3QlRtZU1DMEt1WVFhcEJ3ZGRObVZEZlhzQ0xsQlJweXd3bWFNU0l3YzE0ekpuYWVxMXNRZS1KR09NblZQLXZwNW0zNWZBZDkwWEIzd0hYTUZGSmVRcEVhVlE?oc=5",
+   "source": "Google News"
+  },
+  "142": {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjhYTzEyelJ3dzJkMVBOeWFrajgtekhDSjU4bUpZZU9ITkNsN0czR0VGZ2hCVWtqbk5fYkphT0pOc2VMS1ZVRm9lUnJWUjdrbmo5RnRfbFdNc2dkRmtnVldEc0tDalgyUWE1TjdhRWpJTW9WTTdCWlVGZURyTXRWTXZyMGptX29SajNma3lvY1lrQkFjaEtMbVdxSXRmTGVCSEh5bTk5R3VUT05JcHNOcnY3Tk1zY1BtVDIzY3dPd2hjVkl3OWJWS1UwVm5KbFM3?oc=5",
+   "source": "Google News"
+  },
+  "143": {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTb0ZvdzVoaHNBTUcwUklJX1gzWUdqdEtBQk5QVzZ2Ykhpcm0tQ1ZZWVhtRXlKbG1IWlhESmFzbnZTaGc1Y19WRjMzMkZvcW5iQUZaNXdzaUkwR0VMREJiN2dqbGlwQzIwOUNlYjV6dUZiYzBF?oc=5",
+   "source": "Google News"
+  },
+  "144": {
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMmx4ajhOZDdoWnBwUzFSLXRzWUJScHFnbFVXdUhQUlRzMVNpWDAxZUh2LVJqdk1JaUxNS0ZwQUZjMVFOb25uQXQ5RkRKM3YyS00tNHdGcnMzUHo4ckI5ek90MEhLa0NDc2loN3ZTa0tLYW9VY3NNQ2trV2piQmR3UjRzSW1qRkZfN0lQc0tvYWpOZldGUGx1amE0RjcycHI2Q1BDY1huYWcydEdpRE1LX2d1cXY3MkFiclktclNjZk1zTlZNNXpRYlZrdnVaYXYzUDBSb3hQOVhzeFlaQmoxX1ZBX0FySFlsbzZaNXNn0gHzAUFVX3lxTE84ZUJTcDI5TGlkRy02MXBjMlgxUzQ5N3FWV3M4R2dESTRiQWlyYjh4XzNqU2xIdl9oUUdVbkpoTllGc2lzRDJqSVQ4U0I3VHRmYVBOU2Q5Yzl2Ukh6YVgxZHkwOVJnTEJlQXRkaDRsWjlhMk5VLXFSTzhoOVg4OFJPUUJuMFBCS3NfV0FaRkhHdmRPTm9XY0REVzhXdTlNUnB5Umg5N3VzU3p3c2hrV1g0TXdyc21LVzFmZzNXRExkZk9KSkxRd3ZoUHlYUXNxZ2M0REQtcVo2UjJibC1DWVVJV2NyV1hsUl8xUG5Cbm9qWnVWSQ?oc=5",
+   "source": "Google News"
+  },
+  "145": {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVhTVDR5b1JOOGQ4OFI5aTN1LW1RQzlYaWJUZUdQTlI2eldFR2g3Q19yWlFvVFRxWjNIalVKazBqLVR1NjN3b0pTQkFuX0ZCazVfMzJaR0xwUENZUGZ0alQ4bklIYlRaeUVody1CXzV4OEpjUS14aVM1bUZpTWxBYm1NdThzMFptbzZnYVN2dVNpczc4eUdSMUtmTXVjdjhfQ0ktNXVlR1lsTVh4aEwzbzNfMF9fZGJubU1qa2NqbmRaZ9IByAFBVV95cUxQWmZJbVkwLW4zbFEyR2ZjUDlXdWY0M0JXbjA0MlV6UElPV2dPWkQ5R0diUm5XODNzR0NZUUI5NEo0SXJ4QTd2TjZNM0pLM3E0TlVwU2UyTDV2NWNBRGNXXzY1MW9HSExyNlJveUVFRmotQTFaRnk0eFBFdi1mdm5ZcWpobHR6ZllIbDNfVmpBN18zeks1Rms1TzdJR0RZbWYySkx3ZVNoX2RzcVNSUmNwX2N0NC05WXlGZTE1eHFXWkF1UzRIUkRrWg?oc=5",
+   "source": "Google News"
+  },
+  "146": {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajY4YjBLZ1B5Mkd5d3kzc0xmV2hNUmhFWkd4U3QzQnhDQnJIQW5nOWlja1h2SUNwV2JxTmVhQkhOVlBiNGJRd3R6SXBNZVIyMVZCS2RCT2pHMDV5ZHZoVnc1SEd1clduRlM0Q001T3BLU054REhBOHFmTmR1TC1BUURXeDdlWHB1YjFHSGFiNWVfUWlHZ0NPVWVsbnNNQUhia0RTNFI4ajVUdjRNcHV4aTV6YkF6cnl0WEFnN1o3NEJpRm4wQXRic1poYUk4eFlqa0dxYtIB2gFBVV95cUxQSVl5cDduWUpTVXlDblY4bXhuZHNDdHFhbUFRTF9IRVZGVU0waTcwMEVmc3BxenRaQXlXcDg5UGQ4cXdVUUlXbkZEUlBZcjU3djlUU2hGdUdvREY3YVdYZjRDUWYzRnJPbjVHRUx2VGJQdmRlUkFuZkpIVzYzb0k4ZVZKQllyd3lSVGhuTTJFcWtSS1Zub3hoT083NU9NYjkzMGpNRkZYd0p3TW1hVnRJVkdDWEpFdE5hQld2TWVRRzFHc0N1ai1veUY2LWEwRmg3ZGtIZU5kZWJ5UQ?oc=5",
+   "source": "Google News"
+  },
+  "147": {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUREMXRZdjczYTlIVFJUVVhMUXpMSnVKN1d2R0lOeUx0YXdGdDlCTG1zeFRrWUtWTEw1aC15Q3dlRUZmbjltZXlBRzB2NUR2QWw2cno5Yzc3Tmpxc1RycGhjaktjZ3Q3YXhMekxLa2FCaC1uUDdKS2djengtWlBoVE1uQXVyMkdkUi1SUW15MEl3ZlhWMUNDM18yeEhBUkV2UTdPdzRtRVdwZlVUQWRoY0pGN3lsSE0zcF82OUxobXVid2lx0gHKAUFVX3lxTFBWMU9LcTlCVVp5bUtVUTFHRU9UTWN0R3hrMG9OZzlIV3haQlptZFMxV0l2ZFZQVHVjQ08tM05kV05wNzNXSk5xWEd3Y1pnX3M5ZXh3dTM4TGo1S3lzY3NMZkJ3dEQzdWtlZTduUkpqdHhZRXhpSkttTVZ4ckpxRUJMdUNBSXBXZHg4Vjc4dnBKaThZNVFMSmFadUgwb1N5eHVUamFEVlpWaTQwMXJjTWVsMlVtUkZlYWw1UHpEUmp0SjBaUEpsWnQyaXc?oc=5",
+   "source": "Google News"
+  },
+  "148": {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjNtaUJFdkpnWkQ2R2FKUFp1Y2xSaW1maFhZeG9pQWNOVnJoYml5QzJRb0ZYYm1NRlVjV3FGVGZaRzk0My1lRjdEa1hNT1ozYWQ5T3lxZVJKRnBya21zR2dFT3BUV1oyVGVrdFdMeWFReG5rakxBYmxFVWlNMFBqVXBPeG9HNFVLTzRsakVHUS0ya0xwUmZxS0NjNjBPT3o5TF8yNklwN2xwTUNuYkMwVjVkMnRTbVV1eDVrRFVFOTVxdFRqQVJZ0gHOAUFVX3lxTE4tNExXbDRnaUtfMTF0ZjR1dUhHeTZ0VVlaenRsb2l0UnRTYzAxeFloR0M4dGNXY0FVU2VMU1JHdUJRdXNhUk1YRXhUNTkwcF9uTExFa0dWcHZ5UzFZM3FjWnA2dkJ6WGpkd2k3OE5iTnhZdDk0anZRQllGV0R5UWRkOE5JaXQzTzhycGk3VnJNZVM2TzVkdmNBMjlpaS1kWHpYak1tbFVnS1NXekFXWC0zNlZoTlVpa1l2QWNGMExzeS1oOW5LaUxjN3FZSEN3?oc=5",
+   "source": "Google News"
+  },
+  "149": {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdERHOWhrdmJuVno1YTFRd2NQZEpHUVI0LWwyV0JGbWVEdzZ1X3liaENTLUdibkZaLTNxVkhnVFZSd3NKVlhVa3RiZ2VnVURZdE13X0R1cEQ4aGxjM3FXXzF3TWNoemVJc0FlTDNQZURJQm1yTXd2b3lYUE5xUUc4ZVE5VFZyVllFOG5wN3VOWTlBZDNJ?oc=5",
+   "source": "Google News"
+  },
+  "150": {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
+   "source": "Google News"
+  },
+  "151": {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1o5ekdja3cwY21HUmpOOEZGZk1ab3VFanNWQ0lmQVMtWWlnMkcxYnIxT19XUk1Tczc2c3V2NUo0YUVmaDhCamlrUTRDSUVENWEzTHFwRHU3N3M3elc0UU1jTEtuVjBZTkw1Zl9YVVNodGRKWmVYalFGMENTaXNHTFZtaFNyMjJ3RkVtODl2S0QzTVVHekY2bVVma3RMZzd4RkFIQ3RYT0RBSWtqZ1pLTGFxWk50X1NNSU5MbXZOUF96YlM1U2VoN2JoNTVRMlhuR2dj?oc=5",
+   "source": "Google News"
+  },
+  "152": {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczJwazFldWZBcWlwYlIwQk9HVWhKcmRfcEtBcEpySGR6VlpOazhkcWpHVUxic2RNM0FNd3RtV1pLNnBucHBsUTJ5VjlMSUpQLTFXVC1sQU9OamQ4ZFhkMDBTVUVYN2p0SVJUVTB6MUR0UkV0QUEwTE55emduLXZBcjlZajU5VGlSQUlYRDNNOTk1YXFiaGRaRzM0TnhvNHprLV9iZkl2Y29oakMxS2oyWVd1T0dOQkc5?oc=5",
+   "source": "Google News"
+  },
+  "153": {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5",
+   "source": "Google News"
+  },
+  "154": {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVA4ZTViVGZwX2lBLVBTeC05alB5ZVVoemttWTZPQmNnWERYa2lJS0tNR1JTbUs4TE03RnQ3OFkwWkhCR3BuZS1zRkI1NlB3WnY3Q1Fib0dvRnI2Ny1WaWVhOXJ6cVBVamZRSDR2QS1VbXc0TmhROFZiVWZZbHlaT1Mta0tUMUdCMTNtQVJDVjI4UWdvWklFaS14bFdEd3lNZVdiY0p3Q3JtVFJZbTZGMlB6YnFLT3c?oc=5",
+   "source": "Google News"
+  },
+  "155": {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+   "source": "Google News"
+  },
+  "156": {
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSVnV6QWRuS0h5bjFOT0M1ZGVPaEhtUnQ1ZTRBUHJKU2hrM2NqczZyalFQamEzQzJtRkpfRUpxU2swelhCZm80aTVMdTJBRTJ6RC0yUC1oNjVnT0FBRmlHOHhmMC1oUWpXTnc?oc=5",
+   "source": "Google News"
+  },
+  "157": {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0doZmFyOFRxR0ZqRkh2eU5fR1NkcEl4NW9jM21HTUpYa3dVX0pPeTlLY1J3NURFZHRGMmJUcUZjLXdUSmM5NmJvanVudHd4cHFpZENFWXVpa3hDLWsxR0hUaWdadUJsUXpUUGIwdGtLcE12emlSSzVEUWZTYlBqWmxPTm5tdTUwMUVnYi03ZjNlY2tzbmN0LTZiT0dfdnJ2bnlQMTNfcVZHUQ?oc=5",
+   "source": "Google News"
+  },
+  "158": {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVwN3Vuck1UUW5fRF80d3YyOWNxdm9EQ3FTNy03aEtKNTJ2UTZwNWlSc1VROGdSM001SDViZ3JLRFh0VWtQN1NjdEEyWjR2R3NyemZ1NjFyelR5X21FZGxQOF85Z016eHhFMWxjVDZjX3ZyNm43QTQyc0tfV3NPbUxBMFpKTG1QUU9jSE84ajc4YVlpendpUjRNRlNwN0ZmdWpIQU1valN3bkREZGVzM0Zfc1lQU2ZtOTRSZjQ4em1ZV0x4N3hLMnBxZm1NQVVSZ2l5aFBiMmt5dw?oc=5",
+   "source": "Google News"
+  },
+  "159": {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm4xSnEwc1dmbVZnOW1GMmF1d3FsQlk5SnJ6YmIySTNIbXkybEZpbWQzTXRLbmpTX0t4VmZIandtM05MYnhuVEItSGNWRTNpVkt6cm9pc2VZdGgySmN2MUFxNmFwbkFoTGJsZHgtY0pqblZnVjBfdkRrWEpqYWgzNFloMDBXZkZJWl90UVR5ckZfb0lOSFlNc0dnTlUzR1U?oc=5",
+   "source": "Google News"
+  },
+  "160": {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5",
+   "source": "Google News"
+  },
+  "161": {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc09FTjR3OExoam9TVW12QTRPRy1QTzFFbi14YzJOT1VlVGFDVk8yM1kyWVh2ZjBpUmZKYVdBV3o0OXNsYUNHSlZyTFpQMTJjemx3YjJhcmFqS0ZfTzhJNlRDc3dNVXdDQ1NfelpIbzRMaTRUUzJaUkRILW5hQVZYQWd3dmY0UQ?oc=5",
+   "source": "Google News"
+  },
+  "162": {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ29kSHVRazNMVlpsR1FITnZqS1N5VHQtalFfaVd6bC1uQkdiRjVwM04ydVpkaWxVcG5EamxDV3FIbTUwYjNrYThkU25lNUNDMkswcVdsdzg0d0czZGNMYXZSdXhacXhoWk9EYjlfOWh3aWxlbnc0dHp6TEdOQ3ZTbzdpWkdMSjU1Q2ttV1RCLWQ2eklY?oc=5",
+   "source": "Google News"
+  },
+  "163": {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVEVjS2JnMW5LWi1pZzFJT2VSOTk1cDhYMmwxSzNFandaOG9iNS1SaHZYUUFkRzU2ZjZsUU8yVENCS0lMNmhuZ1Z6Yy03MmlJdnJJdWp0MC1rdXVhN3lod0hFb1lfX2swaHVIUEN0OFYtczRaTldyS1hZNWRCbGZ4S19lcw?oc=5",
+   "source": "Google News"
+  },
+  "164": {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0RlTDlGaFhIYUlRMWZXMnJRM0dYd2RDUjJEYzJseGRDRFBFTDJzWEdHRnZoQ2x3SVEtN1I4TmEyOEFuUnlOTjBzSG1CR2VwWklBcmR4X0pjMm8xelphTnBEMGZ4aWFTU29aZVRULVdJVnUxa3I4NHJzUzB0eS1WTFk4bVgyMURGeDVUanl2UnI2djhCZVdsTllFd0RpWlB2RElKQXBmZGJiWmhyeVBvc1ZaVdIBvgFBVV95cUxQalNpb01pT2t5aEZSV2JMZGdpdU52NWF5d1QxbHMwaFBUa2txYzdWOFhzRXNkNzFmYkNqaFZDLVZSbE52Y2RQVDZvS214c21aYU91WW1VaFJiSmZ2SnNFOGxTLUFkRm14RTVwVFVvVGRYWGdjN3dpOTRKY1JkbTB4MUtLbXZPaWQ4SlBPX0M1bEpSX25YbUU2THFiWFJZX201MDJSQS1Qakdla0V1bVJmSnBlR2plRkZfaVdpMUp3?oc=5",
+   "source": "Google News"
+  },
+  "165": {
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbS00b053d19BRy1aSTFvYldQb0trY1gtakYwdWhNUWJwUlBCc0M3VVdGUFphbWtTSUJmWXJNbEJJYWhzYm41RU1aRm40TWt0XzQwY1NwWHE3VFJfX2JrMGVtS0J4Q0JyMDBITWQzTllqYWs5U0hKd1ptU2NoOEpvREE0NWdmQVpqdXVsWGI4OTRrMk5FWC1FVFFMcGk0d3hlLUE2QTFINjNXTTFuaXVRODFzdkR3bm1tMW1waEJodXNJSm1XTURDX1RWMktJaHlGUHBrYzVtRmF3c3NLVW91cG82R0Q5ZzllRkFGN9IB8gFBVV95cUxNME1iM0pvdU5MbFcybmpyZlQ5ZnZCT2NMOXk1V2NtYXRRZnhmNzBSa2xWSkM0Q3BSTmdpeFl0QVplcVJmT0hXbG1fblJ4a1dQRmdfNko2NDQtX0I2RDE0YklET0JjMTd0b1pMTUt3eFBZbnJWZFhRb0xuelNacGtWTVg5YXg4Q1dtbFV1SWh3Sy1udTZZMVJSVGxKTVVTLUdITVF1NXFWR0ZFYWZ6aVUyNHdSTG93N2oxMGdxODRtWHJpZlZjbi1Zd2RWd3NDQjhUNEFLbXZNMzI1Z0NCUVdOWmJxYWJpNzRPRE1rZXJxWUVBUQ?oc=5",
+   "source": "Google News"
+  },
+  "166": {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSEFMdmpMSF9XUVc2QVhaWUlaaFlsbGFHSHRSLV9RUXpFTDNHdVRFLV9ueFgtb0JwRGhBVEZpbkdzeWtoMktnamVBZzRaV092bE5vYnNndXNJUGM2VGVCa3R5aE9uUVE4T01uUWdfdFNRTGlfQmozOFgtZV9teXNYdW9obHFXSGg5dldKTVdBN2k4QWZ1MG5SWV9BYWtMREJOVUFjanY3Y200UUhhaS0wdXU1Wmx0OFNSUDA3QVBmZEc3amZzdmZzaTBYTHRRUTBDTUNzQWcxMzRWcGpyd3BWMUw0TkxLSDDSAewBQVVfeXFMTU1zVFVaLWhmNWtjcXRsTEJDZnJKaDl2MW5iTFRiX1dDNEE3RzB1YUNDR2Fubm93dG01WVo2VFo3SVFieGJPSDF1ZDFJN0p0blY4cDQyV1oySVZGVGs0UjdvVnBKb2pPVEZQLXpJN2JNejdnZUwzQzItSW5lWHVNa05ZM1RhWmV2cVFtX2J4Rnh5MkI5a2ljVDJ2SUlBeUVmaVFwTmFQYkFsak9CQTdCSEZkWjJrV0VPUl9GY1lmNGRGT2VVdThfeFpNaFVkbFllcUlObFdhNmhMU3liS3o0WElHR1pWRnQyLUdUTGM?oc=5",
+   "source": "Google News"
+  },
+  "167": {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDB3dU91N09xWU5FR3NZakhYQ2hIXzV5c0t6eDBqWkcyby1RQTRDOTNybjN1NVAybUl5dFRvdmZjXy10cTlXdThQNzVRWTFPZnlKYnlEY19XQkNjQWJoQTgzNlFlNHZoeUlCNkxscWx4QnNzV1RxbDdWWU1ZR09RaHhkVXJVbWFkVV9mczM2RjRRZHU2VHV1UjVnLWlxNGx6WkdlajBGNlJKQWFkc3h4aTRvTFdBZw?oc=5",
+   "source": "Google News"
+  },
+  "168": {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZXl4Y3pSVWo4ZlRtN0l6eGJtV0g5ak0wdzVma2JUdDdxempuaVZONXRaTElHQmo3VklfWGhFTUpkU19Kai01WXo5b1dpQk50YWZWV1JYUHM2aFZNUGtWNkhpS285WXdydElrLTZxMGRhM0t0YWc?oc=5",
+   "source": "Google News"
+  },
+  "169": {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHNZanF6Q3RkanpzdFpZSG9wbTNTNWNjQmh4TWV3RDBpS0ViMXJ4ZmZsYlJuejZDOEU3a2ZvanNabHRWQVZKbWRVTjRiamZPT3M3Y0hHbTRFNFZ5Ym1HaWREM2tId3F0ZnFLSjdDbW9WNG9Gekh3YWFtdEE5WWxMc3ZiTE9VcUtXeW9NQTA3ZUNXV0dhcG1raTlRSGw2Wl9XUFloZFdubGd0bmFNczdGTmtqVzVNSWdsN1UxaEpYejVENVQ3OTM0?oc=5",
+   "source": "Google News"
+  },
+  "170": {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaTJ1dHVVOXRWcWhjRkJ1N3M0d191dEFsTV9SdHQwWklnX0dqTTl0VXN2Z1V4R0NmdFoyOFVWbnVkU0dVX3F3a093emJYam4wbEo2TGFCZmRZQjdRUWZ3bVU2VDZHTE1jS2VIWHJ6UG12WFZRdFluakVNS1RGeTVSUG1JNld3WUdvWFJsQ3g3NS1aLWF2cklfS0MwVXZ4X2MyQTQwV0tRVHc0YU9rVFJsTmpac09zRHJVMVA1RFBMUE1qNUNhMnJIRk9xWldGWGFBeGctWEZGSVdaUdIB3wFBVV95cUxQTTgzVnltVGdUYkdpdmo4aDNVN25CNmE0Tmx6OFl1UjlQZzFkQVlROGtTMkN1NzgwcXpia2NyeFZsYjV1SjJkVzFtX2RETlBVSFhFdGZ4OXBsdHE3R2JsaXhLV3RiRW00VkRsang5VEliS2FfWVlJWk1tdGRpaUFkaVpXOWJDLWo2UUpHd0lQTTJRZVpQejJ0bGdjSHRzX1JJeWpRZF9KX2NiSE1aYTBiNUpGWU5qeFZmd19hSGEtU3ZlR2R5dzFyQnNqdndLY0pCZ2JQMVEyVVZNTnVHaldv?oc=5",
+   "source": "Google News"
+  },
+  "171": {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUlJDNXotZVYtVHdBLUpXc3RZaWtVT0Ffc0xjSkl6QTJSYTE1ZVNZLUxNQlY5MlVRcnR2OThLcDlIbDdGMUtIdDNVSG1EaUFxeWJWNFVHeWFpa0xRdjdmTnNaOW5WRnRVTEhlSG1XbkNJUnF2MEttazFnQ1JJYjQ1MU5ya3Z1Qjk1elVkVmtvQ1FaeWkyRmJNNEd5NV9qZXd6VmREV1cxeUF4UDZrRGZrNHA1cUI5NnBMU016RnZTV0liNDU0dWZNbG41a0p1YWhlbTkzazFnNXXSAdgBQVVfeXFMTlJSQzV6LWVWLVR3QS1KV3N0WWlrVU9BX3NMY0pJekEyUmExNWVTWS1MTUJWOTJVUXJ0djk4S3A5SGw3RjFLSHQzVUhtRGlBcXliVjRVR3lhaWtMUXY3Zk5zWjluVkZ0VUxIZUhtV25DSVJxdjBLbWsxZ0NSSWI0NTFOcmt2dUI5NXpVZFZrb0NRWnlpMkZiTTRHeTVfamV3elZkRFdXMXlBeFA2a0RmazRwNXFCOTZwTFNNekZ2U1dJYjQ1NHVmTWxuNWtKdWFoZW05M2sxZzV1?oc=5",
+   "source": "Google News"
+  },
+  "172": {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2cxWVhtMFdRS1l2UmhiU1ZsMGo5ZzJUNDF4bDdlRUtEMGtqNVJLZlVrOEY3dkVOVF9MdzdISUtCYWxLWUpIUGk4bjlkeHpiTWlYMVVmN3lEdUMwM2tDYXljX3RUNTNlZW1JT1FpbWhJbnBwVW9BWS0xMl93VGQtaVkwUmNxU2xveVNUV2FxMGdxc0xkcTJDZ01rY2tQVmI1WF9RQ2pLSnE0TXdyb2xIazNHQWw1MThuRnhSN3NoTDFmVWVP0gHSAUFVX3lxTE9IZEh5empNUFVGdy1POXlYZktaQ19ZZ3g1cU1maUMzSXBTRHJDc1VZeVJ3UE13TzBhZUoyeVc0VXlhM0ROajFDVzZjX0pVVWoyMUVDMDdjdTZFY1U1aVkzLWdxSV9yREJBV3NvX0s3TlVRZ3JjNnN2aHcyaEdoal9SejhIbllxdFE1YzdqRWNnWVdvXzRzZGRZS2FXWm41WFZYOUE2cmJHY09Sdi1xdHBSV1pMSldOeUpZLUNTak9adXpEZS1uMllYZGVpLVAxV2FYUQ?oc=5",
+   "source": "Google News"
+  },
+  "173": {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazlyUmV4aWVDT1lvM3ZzNWdoWndrRDdCdXVDSUVfUEJoNjdfZDFWbzFjSE1SQVlDSUFET2t6U0c4OTEwQlJWMlhTSlBUZ2c4T3lOVEZyVzZYQm1PQ1lJVW5SdTdTd1VRSFJqTmdJRHRXUG82VklQV0JqeU5FdGI2eTJPU0lablItNGl5OVlwT2NrSkJXQndFbUpKOGdnN0MydzdR0gG3AUFVX3lxTFBQeHlNMzRnck5vSm10WE5HRVE0dDMxbW1DX21sN2VxeUN2R19Jd3ZKSVlNS3hNd1ZnaWV1VjBYUU9HUElRTGVpU05uSTEyVWNDbTBYTVhJbjU2VkFFZHNucDhZOFdsMHNHeUswUEt4bmZUOC1ncnNzNGxhRjBkWDVrTW5JTzdpNzNfR0ZKdFV0Y3hSSDhqU2FhME5zYS1HZUpNRmtsOExCQUl6Ui1DOVFReHk0QjJfUQ?oc=5",
+   "source": "Google News"
+  },
+  "174": {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWUtoOXRXcDhoaDJIM0FfTUdTdzFEVUVySGhzR2E1R2hFUjItT3NLOUZhUGl1aVgyVnVpNFNHZ054eVI2MDk2bS14alVPeGxKOGRXMFo3c2lzOGxiLU9IT2Q3RGItellzNkZnRFpmakVMTEZZUm1HR0w5WGo4dUpYZ3AxS1JpR09KamhhaVY1bV94bTdPbUROUG9jMlh3Y1BVak81LVJ1MEdwVWl1a2R3N2RhZDh4dy1uVlFXbGE1Qk82bXAxUW5mYWgycHRPOGliQ1JWNV84N3p4LUlQc1cwc0NDdFZjLXdQR2NN?oc=5",
+   "source": "Google News"
+  },
+  "175": {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXE3cldKNmVsR2JzclZIZ0ttR3JXYUFkcHFreG8yVGZYMzNlY0E4ZnotOTE1MVhmcDNMeEhoWjVCS2NaS2VoN3NCR1ZkcjdmOUtnMV9ZTUVMdWtXN2FJaTZpNjhuclI2NzJnU1B3cjFJY3Axd1loYXlBNmxUTmRZdlFEWlFqRi1pMUxVamRSdVdJT29ucVptNjZQaW5MbGZX?oc=5",
+   "source": "Google News"
+  },
+  "176": {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbmM0Z3ZKdEp6RlRfUUpjVmsyMVJlMTZ0d2ZuYmo4M3RiS1NPWkxybk03Vy1qa0JoUUtRaURibURrcUZrNGVBRUZURzRiNGYyMXZYdVNDRFJkOFQ3Qzd1Wko0dmQybnpWUTRDQU1sQndjNC1VQkNGNW11RENzMnpCSE1XNTZZSkNNaVJLbzA0el9vS29Tam95c2RiQlVPUWRMV3Y0YklURUJ0MEFqNHp4UENrb2UzRUYzVDgybjVrTGkyV1otSDROc3RmQ2Vla2xZ0gHWAUFVX3lxTE9hXzhtSk94TlRtVWx1QVk0ck5fTjl3cFlydFRqVWpzcE5qeEZBYlRPZ0RHZml2azFwcHJPU3NHWURZbmRhcFZzSGpLbjlSdFhnYk1FNmxpMXNDZ0ZsdThsNENpaDZFT1g0cW0yZXBZLVljMk5ZZ2hJVF9xNUlFZHNESDlnWmEzM0JFWlAyeG0wSGl5Mm9uc242eDhNTkNVemdYMjBXSW9KVG5jbEpNaWFwSXdNeDdHbTUyczNWMldnTFVIR05pdzRjbHVRYzk5c2dNcThiR1E?oc=5",
+   "source": "Google News"
+  },
+  "177": {
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRXRyZnFTSHd4Rm1lYXQxZnVybHo3RU9XeTJCNjRDVlpmMjloQUdNWEljc1hzOERENGl1a2pGNDY0cnFoNnpJTzB4NnNLd3g3eTFWRjdVSzk1Y0FoT1VCLWZtUWdNRDRvT1BEOEs5Wk0zeWdvTktTeG1jV2JWcktwVHRfS2VyZWI5dnh2T2RBSDJNQXloQ0tiNnc1Umc3b01yVzlXUk54b1FKYlFlMEg5ZVdJY281NkpEY3pkOWxISmRRdG1MMl9vZGpuR0FNQWJURmFkUVFkYTlWSVVERlJXY2szajlUQlFlbDdKVDZiSG1rZlh4WDJBNXR30gH_AUFVX3lxTE9pYkFQYkhzbnhyWXFEZ1JZWWx5ZU5ReWs3amJ5WlVpeDB2N19OblFlbmhmX3lpRlItVzZtM2xFcnhKcjRZNGNCQmM5VEJpZ2Rrb1dJQmRoQkpWSS1xaUdOc01uMkc0RExMRF9aVlo2a2h2WXpYS3gwYVlBbVFEbkNqUmE1ZVE3V1dZQnZrMUVDODdIUkFBUjJZRmQxbWNoLUNCSkxFNkF4YTFNcktqS3JGSDVHbTJSejZWb0swOFBQS1JFR2Uya2ZXZVNGNURUVzRrTFROVmFDS2Zjd3JrbHlBYUltNFRBdUtrcXpWenJ6SWdqY3pKQW12TnVjaTJzTQ?oc=5",
+   "source": "Google News"
+  },
+  "178": {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2w5c0FmS21SbDJCUk5DSnBLVUcycVJpWEc4eEw1NjluRUFiQ2Nra0xZNkdHSkdGVzh4MFJzMkppdWRVR3FLSDRMTVBwVkdjNC1PeUFQMGZDVnowMnFKaTBhU25FWjlmQ0Y5U1R3YjMzazJ1S1lyNjFldDNmZE9QV1FMaTh2am8zUGYxblFqYkRWZmxzWEw0eE0zZVpQUVNlMzhSVE5uU1o2YlFfZC1ENkdqZl9DTlpQb2thVWVveFI?oc=5",
+   "source": "Google News"
+  },
+  "179": {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYnIyNkVDUTRlSmJJV1NDWnhtZFFxZURxRlJXNkxnc2NfNUNwdHBscmNZbVJmVFltQzFadVhmNjdUVWhOUzZLRUdvajdvSVo2cEF3dlV6ck5XS3ZTRHRzOFN4OFlncENTTGVOT0t1NmZtMVBvOWE4NThUNV8wRkVnSU5jdF93elVNQk96N1NOanBVTmJjaHlVcWx0MVIzdVRWWUltQ3VIb2xycnhqaU1la2ZtSl9BN25RUUFET3V4ZEZzdGhGaHR1bi0zbW44T2ZQRmdpRTlkdXQxcEhoWEtkV0FHMGxhRUU?oc=5",
+   "source": "Google News"
+  },
+  "180": {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcUk1S1NfMjk4NnBWMnR2TmRJSnhIY1FHQ0szV2RzY2YtZ0lqTi1FYnJUQUs0dmtPWERRaU5MbjBqRW9rU1ZxLXBjYWdQX3ZDbV9qWlBpSDlIWThqR2cxY3Rsd3FUaUVZZTNvQkkxTlBiMTlFVU5QT1loWVdMcTIwNVZJbXRaWVpUQTB3bXdhR3F5RndjMldZWmxUMGhJOHRBZXBLV0duOFJzWG9Vczl4aTM5YWlGWXQ3TUwydEJyam00OHZKc09LRFlRQ0dDZUd6Nmlj0gHTAUFVX3lxTE9xSTVLU18yOTg2cFYydHZOZElKeEhjUUdDSzNXZHNjZi1nSWpOLUViclRBSzR2a09YRFFpTkxuMGpFb2tTVnEtcGNhZ1BfdkNtX2paUGlIOUhZOGpHZzFjdGx3cVRpRVllM29CSTFOUGIxOUVVTlBPWWhZV0xxMjA1VkltdFpZWlRBMHdtd2FHcXlGd2MyV1labFQwaEk4dEFlcEtXR244UnNYb1VzOXhpMzlhaUZZdDdNTDJ0QnJqbTQ4dkpzT0tEWVFDR0NlR3o2aWM?oc=5",
+   "source": "Google News"
+  },
+  "181": {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnNvbkxQYUZicGZxel95UW1NbUkzdGxhM3FaemNvbjFqRnZ3M0VpYVRmbDNCRWdRV2toQWEtR19ZaFZXWXBHRURGR3BOcEVVYlB4MThaSTVjdEFWZE55Y1loS3V5YTFSU3ZfNlJaaV93UnlmZkhkVURvTXVJRFFLYm54a2gxdHpaM1R0SS1MVzZMc1FDQWVxaUlPRlMyR2h6VVl3bldwVVhPSVNsN0s1X1ZFYVNGYXZ1Zk5NVDl5VmZoZw?oc=5",
+   "source": "Google News"
+  },
+  "182": {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2t5dnVMYThHeFdYejA2TXRwYUZVMlFsSFNpTGYxZGZleUNYU3Ixa3JwbGhiOVF5d19FRDJsS19YZ3hqcU1YSEZUMTQyYTI4MTVsMkFFUHVmNUE3MjV1NWZLSWx5TEU1YWlnTjdONjhHUjJyOUxuWkVQRGZfbUlqQkR4eXF2eFlMMTFyczYxbUR2UmJWQzM2eXFUT0NuUXRHYjV4bzRtMUZCa0ZIeVRUZFl4TVRTdlAyejBraWEyWdIBxAFBVV95cUxQZ3hlZndETWEzSEhJMWVGMmRWTHlWdFN2a3B6Q08xbmMtOXFRcEZvTkRGaEhCVU8zMm1oVFI3dDJYenRhcjdUMkhGUjdvUFM3ZFJZcE8ya0w1ek42UnpUZEZhWHNKSkhPWV9tZDM3UWhHTWpTTWluSVFNU0JWcjNWeXRUTmxEY3dIS1NjdnhLREVCRm1PYk16aUxwcVhtNkJIVnNPM1JWRjFRSndKR3ZORnBiVDZyRVFsOVVZSVJuc1hyOWs0?oc=5",
+   "source": "Google News"
+  },
+  "183": {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYm96M1FYbDQxdVhlaU9fVXZzS3dDZ0dIQmdEMFdjcUZBZEc0VFYtWDNMZnFsbnM4T0g1R3ZjUnVRQmtacDc1NXBRakNueTR1UEtQOHB1YkxpVThMdHpWaDVtT0lITGtGei1oT09uZktMUGxoNW9lQ0J4a2RLeGI2ZnlEM1M4R0hBLVlrN2FOdGpTOExqNGRwdDNTR1duc1ktTDg4S2ZRa3hKMFVEdUd0WFJIanUyTmxVMlhtRzVOODl1Zi1xVmc?oc=5",
+   "source": "Google News"
+  },
+  "184": {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkotMXZjMGxWeHc4VC1xZExNcXo0dkNfOWU2ZEpkdXVPcGxjZm9INl94V1JYLVMzMkJ3cmg1cXd6ZkhwQTdNRTZwTlhRcHZJWjdzYTY1Uk5qVXFYQ0FSYWlZbnFOdWNaYTI3LUNfenNWcWRvZTI0VkpLdzVweXNaZzc2Qk03Nk9zYURtRG4zWFFFMUlURlVLeHpZT2FjQ1JHVXhIczYwRUlOTmVoYzZmeXFsMWNYeEhTRzJJ0gG7AUFVX3lxTE02Si0xdmMwbFZ4dzhULXFkTE1xejR2Q185ZTZkSmR1dU9wbGNmb0g2X3hXUlgtUzMyQndyaDVxd3pmSHBBN01FNnBOWFFwdklaN3NhNjVSTmpVcVhDQVJhaVlucU51Y1phMjctQ196c1ZxZG9lMjRWSkt3NXB5c1pnNzZCTTc2T3NhRG1EbjNYUUUxSVRGVUt4ellPYWNDUkdVeEhzNjBFSU5OZWhjNmZ5cWwxY1h4SFNHMkk?oc=5",
+   "source": "Google News"
+  },
+  "185": {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlMtQW9YVklFVFBiNkExT25MOVd1R2hPdU5QbmhEYW5xM0tEVjdPNGIzM3QwNmEzcFBkdkJ4QjJ3VUE1MVFfZF8tS1lMWmx6MFBYWktLVi1DTFpYNHQweVRuLTRqQVM0SnNCY05xWUctazhMVndLWXE3VFI5VDJRcHRtNFF3MEhOM2pDTDN3OEVFYWR0dW12a2lKcEx1YzctTFpmZU9XdFRsSDY0SGJj?oc=5",
+   "source": "Google News"
+  },
+  "186": {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13OGJIa2hZYkVTY05IMnJkc1NjTTJ6QVN4NkZEVk5ScjlLdUZTb2xkVGExQWxvTDEyOHJfSUV4T3Fhck5zd3hjbk1fMXlpNURnNXRLWE9kRWppT1ByTEFQV0dYbnZCY192dC1abHppTWVad2VfeFVpRVdJWVY5QjA?oc=5",
+   "source": "Google News"
+  },
+  "187": {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUjdRdTQ2Qy1zSFlIZkJYcHpwNlAzY2lVNkszR0t3blFxbHU2R2dYUVdXeDUycXd3bkxQTFJ1OEFjR3VlZm9xc3h0d1drTEt5QjlXb2hGNVJQWTRMZkRhRXpseThOdUtxeXBUS0RsVTZ6M1JEaTdSVE1VSjkxMHpmSC0xaVJQUDZLUnhtd1dxWndSdjRQdllSZFRMMU40NUxkS1VxM0ZVc0FDVkxaYVVyb2ZVbkQ3dWRRZW5qYVRpTy1nVGZxVFE?oc=5",
+   "source": "Google News"
+  },
+  "188": {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkRlTG1zSUtJUGVqZW1nVkp6dy1pMjh6ZnIzbnRVRWlqUk12bjY5OTlZY05XZGJuMHdXdUpsUVNxSEVIaVlfRE02QTl1ZlFMZ3czei1vS0NiVkx6MklKbWNDX1ZlblJFMlNlMjhrQS1Fb2ZsTlZwY2hOU0FMMkZOU25KTGVlVk1fMDlKNFRNMXdxdm40QzVXTjM1b1drSXFQZm9oNnVpSmhma2hBT0ZzZWNfY2U1b0hBQ0FhX3ZFVDk5U0xYaXRET2xzRzBFeHpqdXdHX2ZqQQ?oc=5",
+   "source": "Google News"
+  },
+  "189": {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOanZsOFRqWXJsMUJVMnZncmtYZWZwTFZNd1lwZWVUYUVzbnU0T2NxMkNIZnVLRGhOc2htOEZ0MU9JM1pRNEtCMUJIaENtSHNQQmJPV09HdzZTS3FtVVQwMmU1bkdTWlZiZ1JQY1VkQ0thQ19ZbTdwS0RnTlpYM0NPZHctanN6d2JYcWFESElDd1FBelFhZm5hcXpiSllkUzZEZjVUZlQ0Mlp2RHFyeThNMlNYTFBHVEJ3OFdlcHVscFhDUmJEMHJoUXR6Z9IB0AFBVV95cUxNS1A3S1U0TzkyblFpWXNTbnN2bUtqRm5SbktUV0hNeUI5QkVnRnlSc0FneEcteWtiVkRJRldwOVlzQ0pzVk5XOG1UU3BYY283WF9zWWlGbzlwbUlOdUp4Q204RWtid1JxcDltNVFSR1BjdEh3MG9xNVlCRHotZEl2T1B0OGFZRFB1SHJROFg3NDdjc1QzVVBYdWZXMFNPV1NNRzRmQy02bTlvRjlsUjZWM3dscjRjYmFNaXZLdEhrUFFrT2RSQ0kxQjFMMl8yaWpi?oc=5",
+   "source": "Google News"
+  },
+  "190": {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVJJR2NDdmhVMnd2MXdUZ3ZSQmlxQWF1UEZpMUJNZjgwTVF4OGxfb19nUndnZVctOTJKM2FRSjJBeXZvX055Q2lhN0c0cjlDZUtzMjhaYUFrNlUyMnpBR1pXcVY0Ykt6cEJtZDlYVEpTRXc4NGp2cDV6VnNnbzl5ZTd2alo3MnJHdEVwdVdhMDc3eDlBUHF1V29HZEpwOGR0OU5Z?oc=5",
+   "source": "Google News"
+  },
+  "191": {
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXkycFk1a09EdmltZXR6ZHlDZHhKWjYxRHJER1RpWmF0R3NlSmRvVnJ3djExeF9fajR6OTZYbmZWZ09zZzd4RjBPY3p1THNfMGlNcHhuOGFyR3RFbm44QTRucmo4Vnl6UW1nbC1xd0FYZkpiYU9LY2paZ0F4ZWlvZ0ZId2lESXJNdjUzYm1ObWR6d1RpcmM4X19nRF9KTlRNNzIxVEVlODJVT2VhWlNYazBJWE4zRDNIZkhlVXEwWndvSEVJMWRPazdKdUdHdEl3YkJfZlFFQ1dSUF93aG5Ud0JZOXRCSUY4UUdYOUhaMmQzQdIB9wFBVV95cUxQVk1OOGdHTDFBZVAwSzNld2NRdS00OXRUVERBU0pyWDBRc2ZJel9YUFpFU1NkMlBOd3pWQ3hCemV5Z3dVUGtBMGtvYzh4ak9vSWdfRnA1dDl0SmRfc1VyZGtXS0oxS0pYZ2d4ZGNVU19wR01wMmJieVBINy1JcEhuQ1Bxem1IbWZZNDRJaEJ2WWtPWUh0Vzhjb1NNQVRISTBCc3E2bDVXelBMSDFiVFAxaXVGQU5QLVNGWWZiREY0WFlqQUp4dDZOVFF2UXhLMjFpV2JfZWc4NFNyeVZHMnFUTU5oU0FEbEVfOWdNTDgzRF9qY0JMZjc0?oc=5",
+   "source": "Google News"
+  },
+  "192": {
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXpQOGZBbzBoWTNtYWUtamIwOFVuWDdVTFJ1TFdFSXJfcjc4SmFfdGRNMnFBZkQzRXdYMzhQSnZvNjU0YnExNnRkU1VoS3JKTkJwa1NhazlPVTZQaDRvYzFjVGR6ZXBXYU9fdS1mbTZVUlBpcnlpdlZjZVRrMmdCM2pTTGVDVUM5eHIyLTRWZWV2S2g4T0g5OHhLT09mY1JxYjA0MElYRzZOcmFQMUs4UjdzZFBLUTFMbHRGQzlZY1V0UzRqUlNfRno0Z2d3bVE2MFFFeEo4WEZoNnpJVXpzWXQ4MmR2OTFVSEdmRENEby1DbDNibXQ4SdIB_gFBVV95cUxPYzRxUEVRbHNiWXZ5dDN6ZjlQN2Y1aXJ2Rm8zZ0RkYmZpWTlkTDNYVHBkRXR2OG5Qd3NiLXpoTi0xazRSWGRoWml1bjM1dUV3SnUzM0lMaDgxdlIzX2tuMTFjZHBnamFaR0FtVkl1NnlVWG5TekluQ2Y2aG9vZXl5Ml83b01oU2VTV2RWWkpZWkVKcTR3ejRQbEpIZXNuZVlOY3BnQVM5ZzdENFJScHlpWVBQcTJRU2wxek5LaXBlcUFxMEdnVDdzVGVnYlJMSHhtZkpJUlBWTENLeDhvYndTZW9DMGhyTTczN2F4aDRBSHF0c3hjRFVfbVJsX1FoZw?oc=5",
+   "source": "Google News"
+  },
+  "193": {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaC1pb1ZvQktLVXJtTC05UDFGcnB2VUNDODk1S2prT251QlZWTVUyQ194Sl95cDRGbWxqb1JZcDRLa19UYV81RVZONzl1R2RsTVViZ2FrTFB3UzhPSHhTQjdkbzVqdFRkQWowbEhhQjNzMUJMeGZjUGt0TkZmOGJhS29kVlRlbUdLbkFJN3U2d2l6SWFqQkROMTlDd2JfT3RjaTMtV0NLV180NFF5NWUtdEotNE8xS2doX2tYMVp3dVgyeVVianNacEg1Nlgya0k?oc=5",
+   "source": "Google News"
+  }
+ }
+}
